@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" viewBox="0 0 880 1405" width="880" height="1405" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title id="title">Record changes and consent</title><desc id="desc">Both routes compare facts. Only a confirmed selection can change the saved record.</desc>
+<rect x="0" y="0" width="880" height="1405" rx="22" fill="#fbfcfe"/>
+<rect x="0" y="0" width="880" height="138" rx="20" fill="#122c46"/>
+<rect x="0" y="100" width="880" height="38" rx="0" fill="#122c46"/>
+<text x="40" y="36" font-size="16" font-weight="700" fill="#93e3d1" data-fit="800" text-anchor="start">MEDIRAG    /    ONE QUERY</text>
+<text x="840" y="38" font-size="20" font-weight="700" fill="#93e3d1" data-fit="120" text-anchor="end">03   /   03</text>
+<text x="40" y="78" font-size="32" font-weight="700" fill="#ffffff" data-fit="800" text-anchor="start">Record changes and consent</text>
+<text x="40" y="114" font-size="18" font-weight="400" fill="#e0edff" data-fit="800" text-anchor="start">Both routes compare facts. Only a confirmed selection can change the saved record.</text>
+<defs>
+<marker id="arr0" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#466785"/></marker>
+<marker id="arr1" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9a6228"/></marker>
+</defs>
+<path data-from="asked" data-to="diff" d="M250 277 V313" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="301" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">In turn</text>
+<path data-from="periodic" data-to="diff" d="M696 277 V296 H412 V313" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<rect x="673.05" y="284" width="45.900000000000006" height="24" rx="8" fill="#fbfcfe"/>
+<text x="696" y="301" font-size="15" font-weight="700" fill="#466785" data-fit="200" text-anchor="middle">Due</text>
+<path data-from="diff" data-to="guard" d="M450 370 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="358" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">Policy</text>
+<path data-from="diff" data-to="items" d="M250 425 V461" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<path data-from="items" data-to="none" d="M450 518 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="506" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">None</text>
+<path data-from="items" data-to="proposal" d="M250 573 V609" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="597" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">Propose</text>
+<path data-from="edit" data-to="proposal" d="M852 962 H866 V740 H472 V697 H452" fill="none" stroke="#9a6228" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr1)" stroke-dasharray="6 5"/>
+<rect x="611.2" y="728" width="129.60000000000002" height="24" rx="8" fill="#fbfcfe"/>
+<text x="676" y="745" font-size="15" font-weight="700" fill="#9a6228" data-fit="144" text-anchor="middle">Review again</text>
+<path data-from="proposal" data-to="cancel" d="M450 666 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="654" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">Cancel</text>
+<path data-from="proposal" data-to="verify" d="M250 721 V757" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="745" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">Submit selection</text>
+<path data-from="verify" data-to="stale" d="M450 791 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="782" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">Stale</text>
+<path data-from="verify" data-to="request" d="M250 869 V905" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="893" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">Valid</text>
+<path data-from="request" data-to="edit" d="M450 962 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="950" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">Edit</text>
+<path data-from="request" data-to="write" d="M250 1017 V1053" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="1041" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">Confirm without edits</text>
+<path data-from="write" data-to="recover" d="M450 1110 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="1098" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">Partial</text>
+<path data-from="write" data-to="done" d="M250 1165 V1201" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="1189" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">Recorded</text>
+<path data-from="recover" data-to="done" d="M696 1165 V1184 H412 V1201" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<rect x="645.15" y="1172" width="101.7" height="24" rx="8" fill="#fbfcfe"/>
+<text x="696" y="1189" font-size="15" font-weight="700" fill="#466785" data-fit="200" text-anchor="middle">Recovered</text>
+<g id="asked" data-role="M" transform="translate(50,167)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#e6f7f2"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#006b62"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#006b62" data-fit="112" text-anchor="start">MODEL</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">Route A · in-turn comparison</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Declare a record task. The host supplies</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">the message and the model lists changes.</text>
+</g>
+<g id="periodic" data-role="H" transform="translate(540,167)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">Route B · after a reply</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">No in-turn check. Verify interval,</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">identity and record eligibility.</text>
+</g>
+<g id="diff" data-role="M" transform="translate(50,315)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#e6f7f2"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#006b62"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#006b62" data-fit="112" text-anchor="start">MODEL</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">Change chain · compare facts</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Compare the saved record and portrait.</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Route A adds the message and key points.</text>
+</g>
+<g id="guard" data-role="H" transform="translate(540,315)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">Block direct writes</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">The model cannot authorize</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">a write by calling a tool.</text>
+</g>
+<g id="items" data-role="H" transform="translate(50,463)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">Any valid changes?</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Check permitted fields and values.</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Keep repeated readings in order.</text>
+</g>
+<g id="none" data-role="E" transform="translate(540,463)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#eaf0f6"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#32465f"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#32465f" data-fit="112" text-anchor="start">RESULT</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">No proposal, no write</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Keep no change and failure apart.</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Dropped points mean failure.</text>
+</g>
+<g id="proposal" data-role="U" transform="translate(50,611)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#f3edff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#6939a2"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#6939a2" data-fit="112" text-anchor="start">USER</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">Review each proposed edit</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Select which changes to consider.</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Seeing a reply does not imply a save.</text>
+</g>
+<g id="cancel" data-role="E" transform="translate(540,611)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#eaf0f6"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#32465f"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#32465f" data-fit="112" text-anchor="start">RESULT</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">No write</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Cancel to discard the proposal.</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Unchecked items are not saved.</text>
+</g>
+<g id="verify" data-role="H" transform="translate(50,759)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">Is the proposal still current?</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Check the active session, operation ID</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">and selected labels for the request.</text>
+</g>
+<g id="stale" data-role="X" transform="translate(540,759)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#fff3df"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#985415"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#985415" data-fit="112" text-anchor="start">BRANCH</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">Reject stale requests</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Refresh and check the proposal</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">before trying again.</text>
+</g>
+<g id="request" data-role="H" transform="translate(50,907)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">Did the user request edits?</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Leave the edit box empty to save the</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">selected items after confirmation.</text>
+</g>
+<g id="edit" data-role="M" transform="translate(540,907)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#e6f7f2"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#006b62"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#006b62" data-fit="112" text-anchor="start">MODEL</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">Revise selected items</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Redraft only selected fields.</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Ask for confirmation again.</text>
+</g>
+<g id="write" data-role="H" transform="translate(50,1055)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">Save only confirmed items</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Write in proposal order and retain the</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">operation ID for session feedback.</text>
+</g>
+<g id="recover" data-role="H" transform="translate(540,1055)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">Saved, feedback pending</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Recover missing feedback.</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Do not append saved items twice.</text>
+</g>
+<g id="done" data-role="E" transform="translate(50,1203)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#eaf0f6"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#32465f"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#32465f" data-fit="112" text-anchor="start">RESULT</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">Verify the saved result</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Review the saved fields. Confirm or</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">cancel any remaining suggestions.</text>
+</g>
+<rect x="40" y="1345" width="800" height="1" rx="0" fill="#ccd8e3"/>
+<text x="40" y="1379" font-size="16" font-weight="500" fill="#425975" data-fit="800" text-anchor="start">Periodic checks require an eligible reply and pause while a temporary record is active.</text>
+</svg>

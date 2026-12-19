@@ -6,7 +6,7 @@ An external agent manages the library. The user controls permissions, budget and
 
 ![MediRAG](assets/architecture.svg)
 
-[PNG](assets/architecture.png) · [SVG](assets/architecture.svg)
+[PNG](assets/architecture.png) · [SVG](assets/architecture.svg) · [Query flow diagrams](11-agent-and-modes.md)
 
 Chat and Pixel clinic share a sign-in service and user process. The web proxy forwards /home-api to sign-in and the separate /api to the debug service. Sign-in owns the user list and process. The main loop requests tools. The host validates permissions, mode, evidence identifiers and output, performs retrieval and commits changes.
 

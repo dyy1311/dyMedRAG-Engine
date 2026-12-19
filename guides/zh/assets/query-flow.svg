@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh" viewBox="0 0 880 1405" width="880" height="1405" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title id="title">从提问到回答</title><desc id="desc">“请记下我对花粉过敏，再解释教材模型中的蓝色标记。”</desc>
+<rect x="0" y="0" width="880" height="1405" rx="22" fill="#fbfcfe"/>
+<rect x="0" y="0" width="880" height="138" rx="20" fill="#122c46"/>
+<rect x="0" y="100" width="880" height="38" rx="0" fill="#122c46"/>
+<text x="40" y="36" font-size="16" font-weight="700" fill="#93e3d1" data-fit="800" text-anchor="start">MEDIRAG    /    一次查询</text>
+<text x="840" y="38" font-size="20" font-weight="700" fill="#93e3d1" data-fit="120" text-anchor="end">01   /   03</text>
+<text x="40" y="78" font-size="32" font-weight="700" fill="#ffffff" data-fit="800" text-anchor="start">从提问到回答</text>
+<text x="40" y="114" font-size="18" font-weight="400" fill="#e0edff" data-fit="800" text-anchor="start">“请记下我对花粉过敏，再解释教材模型中的蓝色标记。”</text>
+<defs>
+<marker id="arr0" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#466785"/></marker>
+<marker id="arr1" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9a6228"/></marker>
+</defs>
+<path data-from="receive" data-to="repeat" d="M450 222 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="210" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">重发</text>
+<path data-from="receive" data-to="intent" d="M250 277 V313" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="301" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">新请求</text>
+<path data-from="intent" data-to="other" d="M450 370 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="358" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">无任务</text>
+<path data-from="intent" data-to="select" d="M250 425 V461" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="449" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">本例选自动模式</text>
+<path data-from="compare" data-to="select" d="M540 548 H452" fill="none" stroke="#9a6228" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr1)" stroke-dasharray="6 5"/>
+<text x="495" y="541" font-size="15" font-weight="700" fill="#9a6228" data-fit="82" text-anchor="middle">状态</text>
+<path data-from="pending" data-to="select" d="M50 813 H22 V518 H48" fill="none" stroke="#9a6228" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr1)" stroke-dasharray="6 5"/>
+<text x="34" y="745" font-size="15" font-weight="700" fill="#9a6228" data-fit="126" text-anchor="start">有，继续</text>
+<path data-from="select" data-to="compare" d="M450 495 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="486" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">对照</text>
+<path data-from="select" data-to="answer" d="M250 573 V609" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="597" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">需要回答</text>
+<path data-from="answer" data-to="unavailable" d="M450 666 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="654" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">中断</text>
+<path data-from="answer" data-to="pending" d="M250 721 V757" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<path data-from="pending" data-to="budget" d="M450 814 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="802" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">达上限</text>
+<path data-from="pending" data-to="draft" d="M250 869 V905" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="893" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">任务已尝试</text>
+<path data-from="draft" data-to="gate" d="M250 1017 V1053" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<path data-from="rewrite" data-to="gate" d="M540 1140 H452" fill="none" stroke="#9a6228" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr1)" stroke-dasharray="6 5"/>
+<text x="495" y="1133" font-size="15" font-weight="700" fill="#9a6228" data-fit="82" text-anchor="middle">再审</text>
+<path data-from="gate" data-to="rewrite" d="M450 1087 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="1078" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">拒绝</text>
+<path data-from="gate" data-to="visible" d="M250 1165 V1201" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="1189" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">通过</text>
+<path data-from="visible" data-to="due" d="M450 1258 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="1246" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">到期</text>
+<g id="receive" data-role="H" transform="translate(50,167)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">核对账号、会话和发送回执</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">对话和像素诊疗室共用入口。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">同一会话中核对发送编号与请求内容。</text>
+</g>
+<g id="repeat" data-role="E" transform="translate(540,167)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#eaf0f6"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#32465f"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#32465f" data-fit="112" text-anchor="start">结果</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">不要重复执行</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">能核对最近结果就回显。</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">结果不明时刷新核对。</text>
+</g>
+<g id="intent" data-role="M" transform="translate(50,315)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#e6f7f2"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#006b62"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#006b62" data-fit="112" text-anchor="start">模型</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">识别意图与本轮目标</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">分清医学回答、档案变更或两者。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">非急速模式首次声明后锁定目标。</text>
+</g>
+<g id="other" data-role="E" transform="translate(540,315)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#eaf0f6"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#32465f"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#32465f" data-fit="112" text-anchor="start">结果</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">可以不做医学分析</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">闲聊可直接回复。需要补充时，</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">可缓存问题并追问。</text>
+</g>
+<g id="select" data-role="H" transform="translate(50,463)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">下一步允许做什么？</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">按模式、剩余任务和次数检查模型选择。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">可先回看会话，再决定下一步。</text>
+</g>
+<g id="compare" data-role="M" transform="translate(540,463)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#e6f7f2"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#006b62"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#006b62" data-fit="112" text-anchor="start">模型</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">变更链 · 图 03</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">对照档案，生成提案或状态。</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">只把状态交给回答环节。</text>
+</g>
+<g id="answer" data-role="H" transform="translate(50,611)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">执行医学回答任务 · 图 02</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">先整理个人画像，再按模式检索。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">返回本轮材料，尚未向用户放行。</text>
+</g>
+<g id="unavailable" data-role="X" transform="translate(540,611)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#fff3df"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#985415"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#985415" data-fit="112" text-anchor="start">分支</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">库不可用</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">返回服务错误。恢复后重试，</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">不能把中断当成零命中。</text>
+</g>
+<g id="pending" data-role="H" transform="translate(50,759)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">还有未尝试的任务吗？</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">回答和档案对照各至多尝试一次。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">失败要保留，不能以重跑掩盖。</text>
+</g>
+<g id="budget" data-role="X" transform="translate(540,759)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#fff3df"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#985415"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#985415" data-fit="112" text-anchor="start">分支</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">标记未完成</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">保留已取得的结果，</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">记录遗漏，不用周期对照替代。</text>
+</g>
+<g id="draft" data-role="M" transform="translate(50,907)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#e6f7f2"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#006b62"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#006b62" data-fit="112" text-anchor="start">模型</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">按受众和语言起草</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">依据本轮材料作答。执行失败时，</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">只说明这次未能完成。</text>
+</g>
+<g id="gate" data-role="H" transform="translate(50,1055)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">正文可放行吗？</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">检查空文、确诊或开药措辞。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">有编号限制时，核对本轮允许的编号。</text>
+</g>
+<g id="rewrite" data-role="M" transform="translate(540,1055)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#e6f7f2"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#006b62"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#006b62" data-fit="112" text-anchor="start">模型</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">只重写一次</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">沿用原材料，重新过出口。</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">再次拒绝就不展示该稿。</text>
+</g>
+<g id="visible" data-role="E" transform="translate(50,1203)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#eaf0f6"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#32465f"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#32465f" data-fit="112" text-anchor="start">结果</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">记录放行正文，逐段显示</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">必要时前置急症提示，并附生成标识。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">回答状态与档案状态分别展示。</text>
+</g>
+<g id="due" data-role="H" transform="translate(540,1203)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">回答后对照 · 图 03</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">本轮未主动对照且满足条件时，</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">可补做变更链。</text>
+</g>
+<rect x="40" y="1345" width="800" height="1" rx="0" fill="#ccd8e3"/>
+<text x="40" y="1379" font-size="16" font-weight="500" fill="#425975" data-fit="800" text-anchor="start">默认最多执行 6 次工具，最多回看 3 次。虚线表示回到前一步。</text>
+</svg>

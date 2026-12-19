@@ -14,7 +14,7 @@ Start at 01 for the empty interface. For a real query follow 03 and 06–10, the
 8. [Parsing and review](08-parsing-and-review.md)
 9. [Indexes and Wiki](09-index-and-wiki.md)
 10. [Retrieval and evidence](10-retrieval.md)
-11. [Agent and answer modes](11-agent-and-modes.md)
+11. [How a query becomes a reply](11-agent-and-modes.md)
 12. [Updates, migration and rollback](12-maintenance.md)
 13. [Troubleshooting and diagnostics](13-troubleshooting.md)
 14. [Project glossary](14-glossary.md)

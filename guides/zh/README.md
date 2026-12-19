@@ -14,7 +14,7 @@
 8. [解析与审核](08-parsing-and-review.md)
 9. [索引与知识目录](09-index-and-wiki.md)
 10. [检索与文献依据](10-retrieval.md)
-11. [主循环与回答模式](11-agent-and-modes.md)
+11. [一次查询如何得到回答](11-agent-and-modes.md)
 12. [更新、迁机与回退](12-maintenance.md)
 13. [排错与诊断](13-troubleshooting.md)
 14. [项目词典](14-glossary.md)

@@ -6,7 +6,7 @@
 
 ![MediRAG](assets/architecture.svg)
 
-[PNG](assets/architecture.png) · [SVG](assets/architecture.svg)
+[PNG](assets/architecture.png) · [SVG](assets/architecture.svg) · [一次查询流程图](11-agent-and-modes.md)
 
 对话与像素诊疗室共用登录壳和用户服务。网页把 /home-api 交给登录壳，独立调试请求 /api 交给调试服务。登录壳管理名单和用户进程。主循环决定请求哪些工具，宿主验证授权、模式、证据编号和输出，执行检索与写入。
 
