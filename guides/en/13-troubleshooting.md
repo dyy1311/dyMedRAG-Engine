@@ -10,6 +10,8 @@
 
 **Diagnostics**  Open /lab for the console or /debug for the current session in another tab. Refresh call history and include failed and cancelled steps. Raw content and retrieval details require prior authorization and may be sensitive. Avoid sharing traces or screenshots. All seven named demo profiles start empty.
 
+Signed-in board, job, run and cancel requests require the page account in X-MediRAG-User. Event streams use page_user. If a previous tab receives 403 after switching accounts, close it and reopen /debug from the current account. On shared machines close tabs displaying personal information before switching.
+
 ---
 
 [Updates, migration and rollback](12-maintenance.md) · [Project glossary](14-glossary.md)

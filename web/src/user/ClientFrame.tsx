@@ -73,7 +73,7 @@ function OpenedClient({ userId }: { userId: string }) {
   useEffect(() => {
     let cancelled = false;
     setUserApiPrefix("/home-api", userId);
-    setDebugApiBase("/home-api");
+    setDebugApiBase("/home-api", userId);
     void openUser(userId)
       .then((next) => {
         if (!cancelled) setPerson(next);

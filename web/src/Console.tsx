@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
 import {
-  debugApiBase,
+  debugEventsUrl,
   fetchBoard,
   fetchJob,
   fetchOptions,
@@ -107,7 +107,7 @@ export function Console({ userId: fixedUserId, sessionId }: { userId?: string; s
   useEffect(() => {
     document.title = "dyMed 操作台";
     if (typeof EventSource === "undefined") return;
-    const source = new EventSource(`${debugApiBase()}/api/events`);
+    const source = new EventSource(debugEventsUrl());
     sourceRef.current = source;
     source.onmessage = (message) => {
       const event = JSON.parse(message.data) as { kind: string; text?: string };

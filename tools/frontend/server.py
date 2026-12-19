@@ -2114,20 +2114,21 @@ class Handler(BaseHTTPRequestHandler):
             raise FrontendConfigError("请求体必须是 JSON 对象")
         return data
 
-    def _stale_user_page(self) -> bool:
+    def _stale_user_page(self, *, required: bool = False) -> bool:
         """在实际接收请求的用户进程核对旧标签页。进度流只能在地址中带账号。"""
         if not USER.get("bound"):
             return False
         names = self.headers.get_all("X-MediRAG-User", [])
         names.extend(parse_qs(urlparse(self.path).query, keep_blank_values=True).get("page_user", []))
-        if names and names != [USER["user_id"]]:
+        if (required or names) and names != [USER["user_id"]]:
             self._json(403, {"error": "登录账号已切换，请关闭旧页面"})
             return True
         return False
 
     def do_GET(self) -> None:  # noqa: N802
         path = urlparse(self.path).path
-        if path.startswith("/api/user/") and self._stale_user_page():
+        required = path in {"/api/board", "/api/events", "/api/job"}
+        if path.startswith("/api/") and self._stale_user_page(required=required):
             return
         if path == "/api/board":
             self._json(200, current_board())
@@ -2308,6 +2309,8 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:  # noqa: N802
         path = urlparse(self.path).path
+        if path in {"/api/run", "/api/cancel"} and self._stale_user_page(required=True):
+            return
         if path == "/api/cancel":
             self._cancel_job()
             return

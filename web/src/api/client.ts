@@ -10,18 +10,23 @@ export type OptionsPayload = {
 };
 
 let debugBase = "";
+let debugUser = "";
 
 /** 监测某个用户时，调试请求走登录壳，再转到那个人的服务。 */
-export function setDebugApiBase(base: string): void {
+export function setDebugApiBase(base: string, userId = ""): void {
   debugBase = base;
+  debugUser = userId;
 }
 
-export function debugApiBase(): string {
-  return debugBase;
+export function debugEventsUrl(): string {
+  const suffix = debugUser ? "?page_user=" + encodeURIComponent(debugUser) : "";
+  return debugBase + "/api/events" + suffix;
 }
 
-function debugUrl(path: string): string {
-  return debugBase + path;
+function debugFetch(path: string, init: RequestInit = {}): Promise<Response> {
+  const headers = new Headers(init.headers);
+  if (debugUser) headers.set("X-MediRAG-User", debugUser);
+  return fetch(debugBase + path, { ...init, headers });
 }
 
 async function readJson(res: Response): Promise<Record<string, unknown>> {
@@ -33,21 +38,21 @@ async function readJson(res: Response): Promise<Record<string, unknown>> {
 }
 
 export async function fetchOptions(): Promise<OptionsPayload> {
-  const res = await fetch(debugUrl("/api/options"));
+  const res = await debugFetch("/api/options");
   const payload = await readJson(res);
   if (!res.ok) throw new Error(String(payload.error || `选项 ${res.status}`));
   return payload as OptionsPayload;
 }
 
 export async function fetchBoard(): Promise<BoardPayload> {
-  const res = await fetch(debugUrl("/api/board"));
+  const res = await debugFetch("/api/board");
   const payload = await readJson(res);
   if (!res.ok) throw new Error(String(payload.error || `画面 ${res.status}`));
   return payload as BoardPayload;
 }
 
 export async function fetchJob(): Promise<{ state: string; error: string }> {
-  const res = await fetch(debugUrl("/api/job"));
+  const res = await debugFetch("/api/job");
   const payload = await readJson(res);
   if (!res.ok) throw new Error(String(payload.error || `任务 ${res.status}`));
   return {
@@ -57,7 +62,7 @@ export async function fetchJob(): Promise<{ state: string; error: string }> {
 }
 
 export async function postRun(body: unknown): Promise<Response> {
-  return fetch(debugUrl("/api/run"), {
+  return debugFetch("/api/run", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body),
@@ -65,13 +70,13 @@ export async function postRun(body: unknown): Promise<Response> {
 }
 
 export async function postCancel(): Promise<void> {
-  const res = await fetch(debugUrl("/api/cancel"), { method: "POST" });
+  const res = await debugFetch("/api/cancel", { method: "POST" });
   const payload = await readJson(res);
   if (!res.ok) throw new Error(String(payload.error || `终止失败 ${res.status}`));
 }
 
 export async function fetchPatient(userId: string): Promise<Record<string, string>> {
-  const res = await fetch(debugUrl(`/api/patient?user_id=${encodeURIComponent(userId)}`));
+  const res = await debugFetch(`/api/patient?user_id=${encodeURIComponent(userId)}`);
   const payload = await readJson(res);
   if (!res.ok) throw new Error(String(payload.error || `固定档案 ${res.status}`));
   const slots = payload.slots;
