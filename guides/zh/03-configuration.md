@@ -24,6 +24,8 @@ runtime.audit.enforce_cloud_fields 默认 false。设 true 会拒绝命中禁键
 
 tools/frontend/frontend_config.yaml 的 port、shell_port、user_port 默认 8765、8766、8767。调试端口变化同步修改 web/console.config.json。Vite 启动时读取登录端口，换端口后重启。用户数据在 ${XDG_DATA_HOME:-$HOME/.local/share}/medirag。保护整个目录、密钥和备份。脚本日志 /tmp/medirag-run 和诊断记录可能敏感。
 
+[本地数据目录与导出范围](assets/local-storage.svg) · [健康档案图解](05-health-records.md)
+
 ---
 
 [系统架构](02-architecture.md) · [账号、问答与像素诊疗室](04-accounts-and-chat.md)

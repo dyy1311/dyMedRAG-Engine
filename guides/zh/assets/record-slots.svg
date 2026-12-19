@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh" viewBox="0 0 880 1405" width="880" height="1405" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title id="title">档案字段与追踪槽</title><desc id="desc">29 个基础字段分为 5 组，另外 7 个追踪槽按规则显示。</desc>
+<rect x="0" y="0" width="880" height="1405" fill="#f7fafd" rx="22" stroke="none"/>
+<rect x="0" y="0" width="880" height="138" fill="#122c46" rx="20" stroke="none"/>
+<rect x="0" y="100" width="880" height="38" fill="#122c46" rx="0" stroke="none"/>
+<text x="38" y="36" font-size="16" fill="#93e3d1" font-weight="700" data-fit="600">MEDIRAG    /    健康档案</text>
+<text x="744" y="37" font-size="20" fill="#93e3d1" font-weight="700" data-fit="103">02   /   03</text>
+<text x="38" y="78" font-size="32" fill="#ffffff" font-weight="700" data-fit="798">档案字段与追踪槽</text>
+<text x="38" y="114" font-size="18" fill="#e0edff" font-weight="400" data-fit="798">29 个基础字段分为 5 组，另外 7 个追踪槽按规则显示。</text>
+<rect x="36" y="162" width="39" height="32" fill="#122c46" rx="9" stroke="none"/>
+<text x="55" y="186" font-size="17" fill="#ffffff" font-weight="700" data-fit="35" text-anchor="middle">1</text>
+<text x="89" y="186" font-size="23" fill="#122c46" font-weight="700" data-fit="745">保留有效时区，其他未知字段可留空</text>
+<g data-group="identity" data-keys="age_band sex timezone">
+<rect x="36" y="213" width="808" height="86" fill="#ffffff" rx="13" stroke="#c9d9e9"/>
+<rect x="36" y="213" width="217" height="86" fill="#e8f2ff" rx="13" stroke="none"/>
+<text x="53" y="245" font-size="20" fill="#16589a" font-weight="700" data-fit="188">基本信息  ·  3</text>
+<text x="53" y="275" font-size="17" fill="#456078" font-weight="400" data-fit="182" font-family="DejaVu Sans Mono, monospace">identity</text>
+<text x="273" y="263.0" font-size="19" fill="#233e58" font-weight="400" data-fit="551">年龄段、性别、时区（保存变更时必填）</text>
+</g>
+<g data-group="pe" data-keys="height_cm weight_kg vision_left vision_right hearing_left hearing_right left_upper_muscle_strength right_upper_muscle_strength left_lower_muscle_strength right_lower_muscle_strength skin pe_other">
+<rect x="36" y="311" width="808" height="142" fill="#ffffff" rx="13" stroke="#c9d9e9"/>
+<rect x="36" y="311" width="217" height="142" fill="#e8f2ff" rx="13" stroke="none"/>
+<text x="53" y="343" font-size="20" fill="#16589a" font-weight="700" data-fit="188">体格情况  ·  12</text>
+<text x="53" y="373" font-size="17" fill="#456078" font-weight="400" data-fit="182" font-family="DejaVu Sans Mono, monospace">pe</text>
+<text x="273" y="360.0" font-size="19" fill="#233e58" font-weight="400" data-fit="551">身高、体重，左右眼视力，左右耳听力</text>
+<text x="273" y="389.0" font-size="19" fill="#233e58" font-weight="400" data-fit="551">左右上肢与左右下肢的肌力，分别记录</text>
+<text x="273" y="418.0" font-size="19" fill="#233e58" font-weight="400" data-fit="551">皮肤情况、其他体格情况</text>
+</g>
+<g data-group="history" data-keys="past_history personal_history disclosed_symptoms past_meds surgery major_disease_treatment">
+<rect x="36" y="465" width="808" height="123" fill="#ffffff" rx="13" stroke="#c9d9e9"/>
+<rect x="36" y="465" width="217" height="123" fill="#e8f2ff" rx="13" stroke="none"/>
+<text x="53" y="497" font-size="20" fill="#16589a" font-weight="700" data-fit="188">既往情况  ·  6</text>
+<text x="53" y="527" font-size="17" fill="#456078" font-weight="400" data-fit="182" font-family="DejaVu Sans Mono, monospace">history</text>
+<text x="273" y="504.5" font-size="19" fill="#233e58" font-weight="400" data-fit="551">既往史、个人史、既往对话中提到的症状</text>
+<text x="273" y="533.5" font-size="19" fill="#233e58" font-weight="400" data-fit="551">既往用药、手术史</text>
+<text x="273" y="562.5" font-size="19" fill="#233e58" font-weight="400" data-fit="551">重大疾病与治疗史</text>
+</g>
+<g data-group="current" data-keys="chief_complaint recent_meds allergies diagnosis_anchor">
+<rect x="36" y="600" width="808" height="98" fill="#ffffff" rx="13" stroke="#c9d9e9"/>
+<rect x="36" y="600" width="217" height="98" fill="#e8f2ff" rx="13" stroke="none"/>
+<text x="53" y="632" font-size="20" fill="#16589a" font-weight="700" data-fit="188">近期情况  ·  4</text>
+<text x="53" y="662" font-size="17" fill="#456078" font-weight="400" data-fit="182" font-family="DejaVu Sans Mono, monospace">current</text>
+<text x="273" y="641.5" font-size="19" fill="#233e58" font-weight="400" data-fit="551">近期情况、近期用药、过敏史</text>
+<text x="273" y="670.5" font-size="19" fill="#233e58" font-weight="400" data-fit="551">医疗机构已给出的诊断</text>
+</g>
+<g data-group="investigations" data-keys="laboratory imaging ancillary pathology">
+<rect x="36" y="710" width="808" height="86" fill="#ffffff" rx="13" stroke="#c9d9e9"/>
+<rect x="36" y="710" width="217" height="86" fill="#e8f2ff" rx="13" stroke="none"/>
+<text x="53" y="742" font-size="20" fill="#16589a" font-weight="700" data-fit="188">检查资料  ·  4</text>
+<text x="53" y="772" font-size="17" fill="#456078" font-weight="400" data-fit="182" font-family="DejaVu Sans Mono, monospace">investigations</text>
+<text x="273" y="760.0" font-size="19" fill="#233e58" font-weight="400" data-fit="551">实验室检查、影像检查、辅助检查、病理检查</text>
+</g>
+<rect x="36" y="824" width="39" height="32" fill="#006960" rx="9" stroke="none"/>
+<text x="55" y="848" font-size="17" fill="#ffffff" font-weight="700" data-fit="35" text-anchor="middle">2</text>
+<text x="89" y="848" font-size="23" fill="#006960" font-weight="700" data-fit="745">哪些追踪槽会显示？</text>
+<g data-group="trackers" data-keys="glucose_log bp_log dyspnea_cough_sputum_log angina_log ejaculation_time_log erection_log intercourse_log">
+<rect x="36" y="873" width="808" height="72" fill="#def5ef" rx="15" stroke="none"/>
+<text x="55" y="918" font-size="21" fill="#006960" font-weight="700" data-fit="210">常开  ·  2 项</text>
+<text x="282" y="918" font-size="21" fill="#233e58" font-weight="400" data-fit="536">血糖记录、血压记录</text>
+<rect x="36" y="963" width="808" height="303" fill="#ffffff" rx="15" stroke="#bcdbd6"/>
+<text x="55" y="998" font-size="21" fill="#006960" font-weight="700" data-fit="302">按疾病谱匹配  ·  5 项</text>
+<text x="401" y="998" font-size="18" fill="#006960" font-weight="400" data-fit="422" font-family="DejaVu Sans Mono, monospace">current.diagnosis_anchor + history</text>
+<text x="55" y="1033" font-size="18" fill="#456078" font-weight="400" data-fit="766">从已给诊断和病史识别相关疾病谱。单独问一句话不会打开追踪槽。</text>
+<rect x="49" y="1050" width="782" height="36" fill="#edf7f5" rx="6" stroke="none"/>
+<text x="59" y="1076" font-size="18" fill="#233e58" font-weight="400" data-fit="329">慢阻肺</text>
+<text x="401" y="1076" font-size="21" fill="#006960" font-weight="700" data-fit="35">→</text>
+<text x="449" y="1076" font-size="18" fill="#006960" font-weight="700" data-fit="371">憋喘、咳嗽、咳痰记录</text>
+<text x="59" y="1116" font-size="18" fill="#233e58" font-weight="400" data-fit="329">冠心病</text>
+<text x="401" y="1116" font-size="21" fill="#006960" font-weight="700" data-fit="35">→</text>
+<text x="449" y="1116" font-size="18" fill="#006960" font-weight="700" data-fit="371">心绞痛发作记录</text>
+<rect x="49" y="1130" width="782" height="36" fill="#edf7f5" rx="6" stroke="none"/>
+<text x="59" y="1156" font-size="18" fill="#233e58" font-weight="400" data-fit="329">早泄</text>
+<text x="401" y="1156" font-size="21" fill="#006960" font-weight="700" data-fit="35">→</text>
+<text x="449" y="1156" font-size="18" fill="#006960" font-weight="700" data-fit="371">射精时间记录</text>
+<text x="59" y="1196" font-size="18" fill="#233e58" font-weight="400" data-fit="329">勃起功能障碍</text>
+<text x="401" y="1196" font-size="21" fill="#006960" font-weight="700" data-fit="35">→</text>
+<text x="449" y="1196" font-size="18" fill="#006960" font-weight="700" data-fit="371">勃起记录</text>
+<rect x="49" y="1210" width="782" height="36" fill="#edf7f5" rx="6" stroke="none"/>
+<text x="59" y="1236" font-size="18" fill="#233e58" font-weight="400" data-fit="329">早泄、勃起功能障碍或男性不育</text>
+<text x="401" y="1236" font-size="21" fill="#006960" font-weight="700" data-fit="35">→</text>
+<text x="449" y="1236" font-size="18" fill="#006960" font-weight="700" data-fit="371">性生活记录</text>
+</g>
+<rect x="36" y="1292" width="808" height="90" fill="#122c46" rx="15" stroke="none"/>
+<text x="56" y="1327" font-size="21" fill="#93e3d1" font-weight="700" data-fit="766">trackers   /   追踪槽隐藏后，原值仍保留</text>
+<text x="56" y="1359" font-size="18" fill="#ffffff" font-weight="400" data-fit="766">保存表单时，未开放的追踪槽保持原值。空白字段也不代表本人明确否认。</text>
+</svg>

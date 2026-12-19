@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh" viewBox="0 0 880 1405" width="880" height="1405" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title id="title">本地文件存在哪里？</title><desc id="desc">以下是注册用户的主要文件。路径相对于运行服务的电脑。</desc>
+<rect x="0" y="0" width="880" height="1405" fill="#f7fafd" rx="22" stroke="none"/>
+<rect x="0" y="0" width="880" height="138" fill="#122c46" rx="20" stroke="none"/>
+<rect x="0" y="100" width="880" height="38" fill="#122c46" rx="0" stroke="none"/>
+<text x="38" y="36" font-size="16" fill="#93e3d1" font-weight="700" data-fit="600">MEDIRAG    /    健康档案</text>
+<text x="744" y="37" font-size="20" fill="#93e3d1" font-weight="700" data-fit="103">03   /   03</text>
+<text x="38" y="78" font-size="32" fill="#ffffff" font-weight="700" data-fit="798">本地文件存在哪里？</text>
+<text x="38" y="114" font-size="18" fill="#e0edff" font-weight="400" data-fit="798">以下是注册用户的主要文件。路径相对于运行服务的电脑。</text>
+<rect x="36" y="166" width="808" height="100" fill="#122c46" rx="15" stroke="none"/>
+<text x="56" y="202" font-size="20" fill="#93e3d1" font-weight="700" data-fit="764">数据根目录   /   默认使用 ~/.local/share/medirag</text>
+<text x="56" y="241" font-size="21" fill="#ffffff" font-weight="400" data-fit="760" font-family="DejaVu Sans Mono, monospace">${XDG_DATA_HOME:-$HOME/.local/share}/medirag</text>
+<path d="M55 266V1108H82M55 309H82M55 391H82" stroke="#809bb5" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="82" y="281" width="762" height="56" fill="#fff0d8" rx="15" stroke="none"/>
+<text x="99" y="317" font-size="19" fill="#8a4a0a" font-weight="700" data-fit="263" font-family="DejaVu Sans Mono, monospace">users/keys.json</text>
+<text x="385" y="317" font-size="19" fill="#8a4a0a" font-weight="700" data-fit="439">本机档案密钥，切勿分享</text>
+<rect x="82" y="361" width="762" height="59" fill="#122c46" rx="15" stroke="none"/>
+<text x="99" y="398" font-size="20" fill="#ffffff" font-weight="700" data-fit="291" font-family="DejaVu Sans Mono, monospace">users/&lt;user_id&gt;/</text>
+<text x="385" y="398" font-size="19" fill="#ffffff" font-weight="700" data-fit="431">当前账号目录</text>
+<path d="M102 420V1006H128M102 470H128M102 668H128M102 828H128" stroke="#809bb5" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="128" y="436" width="716" height="160" fill="#fff0d8" rx="11" stroke="none"/>
+<text x="146" y="468" font-size="20" fill="#8a4a0a" font-weight="700" data-fit="679">账号与口令</text>
+<text x="146" y="502" font-size="17" fill="#233e58" font-weight="400" data-fit="241" font-family="DejaVu Sans Mono, monospace">profile.json</text>
+<text x="409" y="502" font-size="18" fill="#233e58" font-weight="400" data-fit="418">显示名、用户类型</text>
+<text x="146" y="534" font-size="17" fill="#233e58" font-weight="400" data-fit="241" font-family="DejaVu Sans Mono, monospace">login_password.json</text>
+<text x="409" y="534" font-size="18" fill="#233e58" font-weight="400" data-fit="418">设置登录密码后生成</text>
+<text x="146" y="566" font-size="17" fill="#233e58" font-weight="400" data-fit="241" font-family="DejaVu Sans Mono, monospace">passphrase.txt</text>
+<text x="409" y="566" font-size="18" fill="#233e58" font-weight="400" data-fit="418">恢复与导出用的口令，单独保管</text>
+<rect x="128" y="610" width="716" height="122" fill="#def5ef" rx="11" stroke="none"/>
+<text x="146" y="642" font-size="20" fill="#006960" font-weight="700" data-fit="679">固定档案与变更记录  ·  加密保存</text>
+<text x="146" y="676" font-size="17" fill="#233e58" font-weight="400" data-fit="241" font-family="DejaVu Sans Mono, monospace">health.json</text>
+<text x="409" y="676" font-size="18" fill="#233e58" font-weight="400" data-fit="418">当前档案内容</text>
+<text x="146" y="708" font-size="17" fill="#233e58" font-weight="400" data-fit="241" font-family="DejaVu Sans Mono, monospace">health_log.jsonl</text>
+<text x="409" y="708" font-size="18" fill="#233e58" font-weight="400" data-fit="418">历次变更记录</text>
+<rect x="128" y="746" width="716" height="225" fill="#e8f2ff" rx="11" stroke="none"/>
+<text x="146" y="778" font-size="20" fill="#16589a" font-weight="700" data-fit="679">sessions/&lt;session_id&gt;/   ·   每个会话单独保存</text>
+<text x="146" y="812" font-size="17" fill="#233e58" font-weight="400" data-fit="241" font-family="DejaVu Sans Mono, monospace">ledger.jsonl</text>
+<text x="409" y="812" font-size="18" fill="#233e58" font-weight="400" data-fit="418">问句、回答和执行事件</text>
+<text x="146" y="844" font-size="17" fill="#233e58" font-weight="400" data-fit="241" font-family="DejaVu Sans Mono, monospace">chain_log.jsonl</text>
+<text x="409" y="844" font-size="18" fill="#233e58" font-weight="400" data-fit="418">链路执行记录</text>
+<text x="146" y="876" font-size="17" fill="#233e58" font-weight="400" data-fit="241" font-family="DejaVu Sans Mono, monospace">session_page.json</text>
+<text x="409" y="876" font-size="18" fill="#233e58" font-weight="400" data-fit="418">会话槽位、召回和对照计数</text>
+<text x="146" y="908" font-size="17" fill="#233e58" font-weight="400" data-fit="241" font-family="DejaVu Sans Mono, monospace">dialog_summary.json</text>
+<text x="409" y="908" font-size="18" fill="#233e58" font-weight="400" data-fit="418">会话摘要与摘要进度</text>
+<rect x="128" y="983" width="716" height="55" fill="#f1ebff" rx="11" stroke="none"/>
+<text x="146" y="1018" font-size="17" fill="#624299" font-weight="700" data-fit="262" font-family="DejaVu Sans Mono, monospace">debug/history.sqlite3</text>
+<text x="409" y="1018" font-size="18" fill="#233e58" font-weight="400" data-fit="416">诊断记录，可能含敏感信息</text>
+<rect x="82" y="1060" width="762" height="113" fill="#def5ef" rx="15" stroke="none"/>
+<text x="99" y="1095" font-size="21" fill="#006960" font-weight="700" data-fit="711">exports/   ·   加密封包</text>
+<text x="99" y="1127" font-size="18" fill="#233e58" font-weight="400" data-fit="720">只包含固定档案与变更记录。会话和诊断文件另存。</text>
+<text x="99" y="1156" font-size="18" fill="#233e58" font-weight="400" data-fit="720">导入会覆盖当前档案和日志，成功后删除所选封包。先备份。</text>
+<rect x="36" y="1191" width="808" height="80" fill="#fff0d8" rx="15" stroke="none"/>
+<text x="54" y="1223" font-size="18" fill="#8a4a0a" font-weight="700" data-fit="769">会话文件可能含明文健康信息。请保护整个目录、口令和备份。</text>
+<text x="54" y="1253" font-size="18" fill="#233e58" font-weight="400" data-fit="769">不要把用户目录、密钥、封包或原始日志上传到公开仓库。</text>
+<rect x="36" y="1292" width="808" height="90" fill="#122c46" rx="15" stroke="none"/>
+<text x="56" y="1327" font-size="21" fill="#93e3d1" font-weight="700" data-fit="766">使用云端模型时，哪些信息可能离开本机？</text>
+<text x="56" y="1359" font-size="18" fill="#ffffff" font-weight="400" data-fit="766">对话、健康信息和资料片段可能随请求发送。出网字段检查默认关闭。</text>
+</svg>

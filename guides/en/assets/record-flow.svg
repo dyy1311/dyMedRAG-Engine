@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" viewBox="0 0 880 1405" width="880" height="1405" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title id="title">What does a conversation save?</title><desc id="desc">Synthetic example   “Record my pollen allergy. What are the contraindications for drug A?”</desc>
+<rect x="0" y="0" width="880" height="1405" fill="#f7fafd" rx="22" stroke="none"/>
+<rect x="0" y="0" width="880" height="138" fill="#122c46" rx="20" stroke="none"/>
+<rect x="0" y="100" width="880" height="38" fill="#122c46" rx="0" stroke="none"/>
+<text x="38" y="36" font-size="16" fill="#93e3d1" font-weight="700" data-fit="600">MEDIRAG    /    HEALTH RECORDS</text>
+<text x="744" y="37" font-size="20" fill="#93e3d1" font-weight="700" data-fit="103">01   /   03</text>
+<text x="38" y="78" font-size="32" fill="#ffffff" font-weight="700" data-fit="798">What does a conversation save?</text>
+<text x="38" y="114" font-size="18" fill="#e0edff" font-weight="400" data-fit="798">Synthetic example   “Record my pollen allergy. What are the contraindications for drug A?”</text>
+<text x="36" y="185" font-size="23" fill="#122c46" font-weight="700" data-fit="798">Check which profile is loaded</text>
+<rect x="36" y="209" width="258" height="146" fill="#def5ef" rx="15" stroke="none"/>
+<text x="55" y="243" font-size="22" fill="#006960" font-weight="700" data-fit="220">Fixed record</text>
+<text x="55" y="276" font-size="19" fill="#233e58" font-weight="400" data-fit="220">Read this account’s</text>
+<text x="55" y="305" font-size="19" fill="#233e58" font-weight="400" data-fit="220">saved record across</text>
+<text x="55" y="334" font-size="19" fill="#233e58" font-weight="400" data-fit="220">sessions.</text>
+<rect x="311" y="209" width="258" height="146" fill="#f1ebff" rx="15" stroke="none"/>
+<text x="330" y="243" font-size="22" fill="#624299" font-weight="700" data-fit="220">Custom profile</text>
+<text x="330" y="276" font-size="19" fill="#233e58" font-weight="400" data-fit="220">Form stays in memory.</text>
+<text x="330" y="305" font-size="19" fill="#233e58" font-weight="400" data-fit="220">Periodic checks pause.</text>
+<text x="330" y="334" font-size="19" fill="#233e58" font-weight="400" data-fit="220"></text>
+<rect x="586" y="209" width="258" height="146" fill="#e8f2ff" rx="15" stroke="none"/>
+<text x="605" y="243" font-size="22" fill="#16589a" font-weight="700" data-fit="220">No profile</text>
+<text x="605" y="276" font-size="19" fill="#233e58" font-weight="400" data-fit="220">Skip profile input.</text>
+<text x="605" y="305" font-size="19" fill="#233e58" font-weight="400" data-fit="220">Earlier messages</text>
+<text x="605" y="334" font-size="19" fill="#233e58" font-weight="400" data-fit="220">remain in the session.</text>
+<path d="M165 355V376H715V355" stroke="#456078" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440 355V398m-6 -7l6 7 6 -7" stroke="#456078" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="36" y="402" width="808" height="102" fill="#122c46" rx="15" stroke="none"/>
+<text x="440" y="441" font-size="23" fill="#ffffff" font-weight="700" data-fit="760" text-anchor="middle">Message  +  available profile information  +  session context</text>
+<text x="440" y="477" font-size="18" fill="#d6eaff" font-weight="400" data-fit="766" text-anchor="middle">The app can save the conversation while a record change awaits approval.</text>
+<path d="M231 504V546m-6 -7l6 7 6 -7" stroke="#456078" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M649 504V546m-6 -7l6 7 6 -7" stroke="#456078" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="36" y="550" width="390" height="151" fill="#e8f2ff" rx="15" stroke="none"/>
+<text x="55" y="584" font-size="22" fill="#16589a" font-weight="700" data-fit="352">Session history</text>
+<text x="55" y="617" font-size="19" fill="#233e58" font-weight="400" data-fit="352">The session logs messages, replies</text>
+<text x="55" y="646" font-size="19" fill="#233e58" font-weight="400" data-fit="352">and events. Stepwise analysis also</text>
+<text x="55" y="675" font-size="19" fill="#233e58" font-weight="400" data-fit="352">updates session slots.</text>
+<rect x="454" y="550" width="390" height="151" fill="#def5ef" rx="15" stroke="none"/>
+<text x="473" y="584" font-size="22" fill="#006960" font-weight="700" data-fit="352">Record proposal</text>
+<text x="473" y="617" font-size="19" fill="#233e58" font-weight="400" data-fit="352">An explicit or periodic comparison</text>
+<text x="473" y="646" font-size="19" fill="#233e58" font-weight="400" data-fit="352">may propose a change, such as</text>
+<text x="473" y="675" font-size="19" fill="#233e58" font-weight="400" data-fit="352">adding the pollen allergy.</text>
+<path d="M231 701V735m-6 -7l6 7 6 -7" stroke="#16589a" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M649 701V735m-6 -7l6 7 6 -7" stroke="#006960" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="36" y="739" width="390" height="174" fill="#e8f2ff" rx="15" stroke="none"/>
+<text x="55" y="773" font-size="22" fill="#16589a" font-weight="700" data-fit="352">Portrait · 12 fact slots</text>
+<text x="55" y="806" font-size="19" fill="#233e58" font-weight="400" data-fit="352">Organize reported facts.</text>
+<text x="55" y="835" font-size="19" fill="#233e58" font-weight="400" data-fit="352">A can be a name to look up.</text>
+<text x="55" y="864" font-size="19" fill="#233e58" font-weight="400" data-fit="352">A question alone does not show</text>
+<text x="55" y="893" font-size="19" fill="#233e58" font-weight="400" data-fit="352">that the person takes A.</text>
+<rect x="454" y="739" width="390" height="174" fill="#fff0d8" rx="15" stroke="none"/>
+<text x="473" y="773" font-size="22" fill="#8a4a0a" font-weight="700" data-fit="352">Review the allergy entry</text>
+<text x="473" y="806" font-size="19" fill="#233e58" font-weight="400" data-fit="352">current.allergies</text>
+<text x="473" y="835" font-size="19" fill="#233e58" font-weight="400" data-fit="352">Select the proposed change.</text>
+<text x="473" y="864" font-size="19" fill="#233e58" font-weight="400" data-fit="352">Revision instructions produce a</text>
+<text x="473" y="893" font-size="19" fill="#233e58" font-weight="400" data-fit="352">new draft for you to approve.</text>
+<path d="M231 913V947m-6 -7l6 7 6 -7" stroke="#16589a" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M649 913V947m-6 -7l6 7 6 -7" stroke="#006960" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="36" y="951" width="390" height="145" fill="#e8f2ff" rx="15" stroke="none"/>
+<text x="55" y="985" font-size="22" fill="#16589a" font-weight="700" data-fit="352">Analysis · 15 + 3 slots</text>
+<text x="55" y="1018" font-size="19" fill="#233e58" font-weight="400" data-fit="352">15 core slots organize analysis.</text>
+<text x="55" y="1047" font-size="19" fill="#233e58" font-weight="400" data-fit="352">3 drug slots run when needed.</text>
+<text x="55" y="1076" font-size="19" fill="#233e58" font-weight="400" data-fit="352">No automatic diagnosis entry.</text>
+<rect x="454" y="951" width="390" height="145" fill="#def5ef" rx="15" stroke="none"/>
+<text x="473" y="985" font-size="22" fill="#006960" font-weight="700" data-fit="352">Approve the change?</text>
+<text x="473" y="1018" font-size="19" fill="#233e58" font-weight="400" data-fit="352">Confirm to save selected items.</text>
+<text x="473" y="1047" font-size="19" fill="#233e58" font-weight="400" data-fit="352">Cancel to discard pending items.</text>
+<text x="473" y="1076" font-size="19" fill="#233e58" font-weight="400" data-fit="352">Saved changes remain in place.</text>
+<path d="M231 1096V1130m-6 -7l6 7 6 -7" stroke="#16589a" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M649 1096V1130m-6 -7l6 7 6 -7" stroke="#006960" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="36" y="1134" width="390" height="126" fill="#e8f2ff" rx="15" stroke="none"/>
+<text x="55" y="1168" font-size="22" fill="#16589a" font-weight="700" data-fit="352">session_page.json</text>
+<text x="55" y="1201" font-size="19" fill="#233e58" font-weight="400" data-fit="352">Reopen this session to reload slots.</text>
+<text x="55" y="1230" font-size="19" fill="#233e58" font-weight="400" data-fit="352">Messages go to ledger.jsonl.</text>
+<rect x="454" y="1134" width="390" height="126" fill="#def5ef" rx="15" stroke="none"/>
+<text x="473" y="1168" font-size="22" fill="#006960" font-weight="700" data-fit="352">health.json</text>
+<text x="473" y="1201" font-size="19" fill="#233e58" font-weight="400" data-fit="352">Approved changes update the record.</text>
+<text x="473" y="1230" font-size="19" fill="#233e58" font-weight="400" data-fit="352">Changes go to health_log.jsonl.</text>
+<rect x="36" y="1292" width="808" height="90" fill="#122c46" rx="15" stroke="none"/>
+<text x="56" y="1327" font-size="21" fill="#93e3d1" font-weight="700" data-fit="766">You can also edit the fixed record directly</text>
+<text x="56" y="1359" font-size="18" fill="#ffffff" font-weight="400" data-fit="766">Select Save in Health archive. Start a new chat before discussing another person.</text>
+</svg>

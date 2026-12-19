@@ -8,7 +8,7 @@ MediRAG 是本机运行的医学资料解释工具。你选定可用资料，外
 
 **仅供学习与解释。** 模型可能漏掉限定条件、误引或混淆版本。不要据此诊断、开药或分诊。默认云端调用可能计费并发送对话、健康信息及资料片段，字段检查默认关闭。先使用合成资料。仅在可信个人电脑上通过回环地址运行。
 
-[首次运行](guides/zh/01-quick-start.md) · [配置与隐私](guides/zh/03-configuration.md) · [空库与建库技能](guides/zh/06-library-setup.md) · [账号、问答与像素诊疗室](guides/zh/04-accounts-and-chat.md) · [健康档案](guides/zh/05-health-records.md) · [排错与诊断](guides/zh/13-troubleshooting.md)
+[首次运行](guides/zh/01-quick-start.md) · [配置与隐私](guides/zh/03-configuration.md) · [空库与建库技能](guides/zh/06-library-setup.md) · [账号、问答与像素诊疗室](guides/zh/04-accounts-and-chat.md) · [健康档案、槽位与本地存储图解](guides/zh/05-health-records.md) · [排错与诊断](guides/zh/13-troubleshooting.md)
 
 ### 像素诊疗室
 

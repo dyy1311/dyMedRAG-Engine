@@ -24,6 +24,8 @@ runtime.audit.enforce_cloud_fields defaults to false. Setting it to true rejects
 
 Defaults for port, shell_port and user_port in tools/frontend/frontend_config.yaml are 8765, 8766 and 8767. Match the debug port in web/console.config.json. Restart Vite after changing the sign-in port. Protect the entire ${XDG_DATA_HOME:-$HOME/.local/share}/medirag directory, keys and backups. Treat script logs in /tmp/medirag-run and diagnostic records as sensitive.
 
+[Local data directory and export contents](assets/local-storage.svg) · [Illustrated health records guide](05-health-records.md)
+
 ---
 
 [Architecture](02-architecture.md) · [Accounts, chat and Pixel clinic](04-accounts-and-chat.md)

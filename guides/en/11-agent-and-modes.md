@@ -42,7 +42,9 @@ The default window shows four turns. If summarization fails, recent dialogue may
 
 - **In-turn comparison** uses the original message, the model's key points, the portrait available at that moment and the saved record. It can read this message even if the portrait has yet to refresh. Existing facts can yield `keep`. Dropping all requested points counts as failure.
 - **Periodic comparison** compares the saved record with the portrait. By default, two eligible successful replies accumulate first. The check then runs after the **next** eligible reply if no in-turn comparison was attempted. Running a comparison resets the count. A temporary record pauses counting and periodic checks.
-- **Confirmation.** In this example select the allergy entry, leave the edit box empty and confirm. If you enter instructions, the system revises only the selected suggestions and asks you to confirm again. Canceled and unchecked items stay unwritten. If a save succeeds but session feedback is interrupted, recovery restores just the feedback. [Manage and recover records](05-health-records.md)
+- **Confirmation.** In this example select the allergy entry, leave the edit box empty and confirm. If you enter instructions, the system revises only the selected suggestions and asks you to confirm again. Canceled and unchecked items stay unwritten. If a save succeeds but session feedback is interrupted, recovery restores just the feedback.
+
+[How the app saves slots and records](assets/record-flow.svg) · [Illustrated health records guide](05-health-records.md)
 
 ## 04　When does the drug branch run?
 

@@ -60,7 +60,11 @@
 {"query":"HEARTAX42","answer_mode":"rapid","answer_lang":"zh","reasoning_effort":"low","patient":"","patient_custom":null,"keep_patient_live":false}
 ```
 
-固定档案字段可留空，保存在用户目录 health.json。日志在 health_log.jsonl。每个会话使用 ledger.jsonl、chain_log.jsonl、session_page.json 和 dialog_summary.json。诊断另存 debug/history.sqlite3。
+## 固定档案字段
+
+[29 个基础字段与 7 个追踪槽](assets/record-slots.svg) · [本地文件图](assets/local-storage.svg) · [保存与恢复](05-health-records.md)
+
+保存变更时保留有效的 `identity.timezone`。其他未知字段可留空。下表中 `always` 表示常开，`spectrum` 表示按档案中的已给诊断和病史匹配。
 
 | patient_config.yaml | 字段 | 用途 |
 | --- | --- | --- |
@@ -100,6 +104,18 @@
 | trackers | ejaculation_time_log | spectrum premature_ejaculation |
 | trackers | erection_log | spectrum erectile_dysfunction |
 | trackers | intercourse_log | spectrum erectile_dysfunction, premature_ejaculation, male_infertility |
+
+## 本地文件
+
+相对于数据目录 `users/<user_id>/`，下表列出档案与会话的主要文件。会话目录为 `sessions/<session_id>/`。
+
+| 位置 | 文件 | 内容 |
+|---|---|---|
+| 账号目录 | `health.json`、`health_log.jsonl` | 固定档案、变更记录，均加密保存 |
+| 账号目录 | `debug/history.sqlite3` | 诊断记录 |
+| 会话目录 | `ledger.jsonl`、`chain_log.jsonl` | 问答与执行事件、链路记录 |
+| 会话目录 | `session_page.json` | `portrait` 存会话槽位，另有召回结果和周期对照计数 |
+| 会话目录 | `dialog_summary.json` | 摘要与已覆盖的对话进度 |
 
 ## 画像链槽位
 

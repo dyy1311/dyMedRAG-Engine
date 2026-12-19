@@ -60,7 +60,11 @@ Signed-in clients use GET /home-api/api/user/session and POST /home-api/api/user
 {"query":"HEARTAX42","answer_mode":"rapid","answer_lang":"zh","reasoning_effort":"low","patient":"","patient_custom":null,"keep_patient_live":false}
 ```
 
-Fixed record fields may be left blank. The user directory stores health.json and health_log.jsonl. Sessions use ledger.jsonl, chain_log.jsonl, session_page.json and dialog_summary.json. Diagnostics use debug/history.sqlite3.
+## Fixed record fields
+
+[29 fields and 7 tracking logs](assets/record-slots.svg) · [Local files](assets/local-storage.svg) · [Saving and recovery](05-health-records.md)
+
+Keep a valid `identity.timezone` when saving changes. Leave unknown facts blank. In the table, `always` means the log is always available. For `spectrum`, availability depends on diagnoses and history in the record.
 
 | patient_config.yaml | Field | Meaning |
 | --- | --- | --- |
@@ -100,6 +104,18 @@ Fixed record fields may be left blank. The user directory stores health.json and
 | trackers | ejaculation_time_log | spectrum premature_ejaculation |
 | trackers | erection_log | spectrum erectile_dysfunction |
 | trackers | intercourse_log | spectrum erectile_dysfunction, premature_ejaculation, male_infertility |
+
+## Local files
+
+Account paths start at `users/<user_id>/` under the data directory. Each session has its own `sessions/<session_id>/` subdirectory.
+
+| Location | File | Contents |
+|---|---|---|
+| Account | `health.json`, `health_log.jsonl` | Encrypted record and encrypted change log |
+| Account | `debug/history.sqlite3` | Diagnostics |
+| Session | `ledger.jsonl`, `chain_log.jsonl` | Messages and events, chain activity |
+| Session | `session_page.json` | Session slots under `portrait`, retrieval results and the periodic review counter |
+| Session | `dialog_summary.json` | Summary and the last turn it covers |
 
 ## Portrait slots
 

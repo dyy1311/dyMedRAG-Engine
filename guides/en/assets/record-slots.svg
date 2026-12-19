@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" viewBox="0 0 880 1405" width="880" height="1405" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title id="title">Record fields and tracking logs</title><desc id="desc">The record has 29 fields in five groups and 7 tracking logs with separate visibility rules.</desc>
+<rect x="0" y="0" width="880" height="1405" fill="#f7fafd" rx="22" stroke="none"/>
+<rect x="0" y="0" width="880" height="138" fill="#122c46" rx="20" stroke="none"/>
+<rect x="0" y="100" width="880" height="38" fill="#122c46" rx="0" stroke="none"/>
+<text x="38" y="36" font-size="16" fill="#93e3d1" font-weight="700" data-fit="600">MEDIRAG    /    HEALTH RECORDS</text>
+<text x="744" y="37" font-size="20" fill="#93e3d1" font-weight="700" data-fit="103">02   /   03</text>
+<text x="38" y="78" font-size="32" fill="#ffffff" font-weight="700" data-fit="798">Record fields and tracking logs</text>
+<text x="38" y="114" font-size="18" fill="#e0edff" font-weight="400" data-fit="798">The record has 29 fields in five groups and 7 tracking logs with separate visibility rules.</text>
+<rect x="36" y="162" width="39" height="32" fill="#122c46" rx="9" stroke="none"/>
+<text x="55" y="186" font-size="17" fill="#ffffff" font-weight="700" data-fit="35" text-anchor="middle">1</text>
+<text x="89" y="186" font-size="23" fill="#122c46" font-weight="700" data-fit="745">Keep a valid time zone. Leave unknown facts blank.</text>
+<g data-group="identity" data-keys="age_band sex timezone">
+<rect x="36" y="213" width="808" height="86" fill="#ffffff" rx="13" stroke="#c9d9e9"/>
+<rect x="36" y="213" width="217" height="86" fill="#e8f2ff" rx="13" stroke="none"/>
+<text x="53" y="245" font-size="20" fill="#16589a" font-weight="700" data-fit="188">Basics  ·  3</text>
+<text x="53" y="275" font-size="17" fill="#456078" font-weight="400" data-fit="182" font-family="DejaVu Sans Mono, monospace">identity</text>
+<text x="273" y="263.0" font-size="19" fill="#233e58" font-weight="400" data-fit="551">Age band, sex and time zone (required to save changes)</text>
+</g>
+<g data-group="pe" data-keys="height_cm weight_kg vision_left vision_right hearing_left hearing_right left_upper_muscle_strength right_upper_muscle_strength left_lower_muscle_strength right_lower_muscle_strength skin pe_other">
+<rect x="36" y="311" width="808" height="142" fill="#ffffff" rx="13" stroke="#c9d9e9"/>
+<rect x="36" y="311" width="217" height="142" fill="#e8f2ff" rx="13" stroke="none"/>
+<text x="53" y="343" font-size="20" fill="#16589a" font-weight="700" data-fit="188">Physical exam  ·  12</text>
+<text x="53" y="373" font-size="17" fill="#456078" font-weight="400" data-fit="182" font-family="DejaVu Sans Mono, monospace">pe</text>
+<text x="273" y="360.0" font-size="19" fill="#233e58" font-weight="400" data-fit="551">Height, weight, vision in each eye and hearing in each ear</text>
+<text x="273" y="389.0" font-size="19" fill="#233e58" font-weight="400" data-fit="551">Strength of each arm and leg, recorded separately</text>
+<text x="273" y="418.0" font-size="19" fill="#233e58" font-weight="400" data-fit="551">Skin and other physical findings</text>
+</g>
+<g data-group="history" data-keys="past_history personal_history disclosed_symptoms past_meds surgery major_disease_treatment">
+<rect x="36" y="465" width="808" height="123" fill="#ffffff" rx="13" stroke="#c9d9e9"/>
+<rect x="36" y="465" width="217" height="123" fill="#e8f2ff" rx="13" stroke="none"/>
+<text x="53" y="497" font-size="20" fill="#16589a" font-weight="700" data-fit="188">History  ·  6</text>
+<text x="53" y="527" font-size="17" fill="#456078" font-weight="400" data-fit="182" font-family="DejaVu Sans Mono, monospace">history</text>
+<text x="273" y="504.5" font-size="19" fill="#233e58" font-weight="400" data-fit="551">Past history, personal history and earlier reported symptoms</text>
+<text x="273" y="533.5" font-size="19" fill="#233e58" font-weight="400" data-fit="551">Past medicines and surgery</text>
+<text x="273" y="562.5" font-size="19" fill="#233e58" font-weight="400" data-fit="551">Major illnesses and their treatment</text>
+</g>
+<g data-group="current" data-keys="chief_complaint recent_meds allergies diagnosis_anchor">
+<rect x="36" y="600" width="808" height="98" fill="#ffffff" rx="13" stroke="#c9d9e9"/>
+<rect x="36" y="600" width="217" height="98" fill="#e8f2ff" rx="13" stroke="none"/>
+<text x="53" y="632" font-size="20" fill="#16589a" font-weight="700" data-fit="188">Current  ·  4</text>
+<text x="53" y="662" font-size="17" fill="#456078" font-weight="400" data-fit="182" font-family="DejaVu Sans Mono, monospace">current</text>
+<text x="273" y="641.5" font-size="19" fill="#233e58" font-weight="400" data-fit="551">Recent concerns, recent medicines and allergies</text>
+<text x="273" y="670.5" font-size="19" fill="#233e58" font-weight="400" data-fit="551">Diagnosis already given by a medical institution</text>
+</g>
+<g data-group="investigations" data-keys="laboratory imaging ancillary pathology">
+<rect x="36" y="710" width="808" height="86" fill="#ffffff" rx="13" stroke="#c9d9e9"/>
+<rect x="36" y="710" width="217" height="86" fill="#e8f2ff" rx="13" stroke="none"/>
+<text x="53" y="742" font-size="20" fill="#16589a" font-weight="700" data-fit="188">Tests  ·  4</text>
+<text x="53" y="772" font-size="17" fill="#456078" font-weight="400" data-fit="182" font-family="DejaVu Sans Mono, monospace">investigations</text>
+<text x="273" y="760.0" font-size="19" fill="#233e58" font-weight="400" data-fit="551">Laboratory tests, imaging, ancillary tests and pathology</text>
+</g>
+<rect x="36" y="824" width="39" height="32" fill="#006960" rx="9" stroke="none"/>
+<text x="55" y="848" font-size="17" fill="#ffffff" font-weight="700" data-fit="35" text-anchor="middle">2</text>
+<text x="89" y="848" font-size="23" fill="#006960" font-weight="700" data-fit="745">Which tracking logs appear?</text>
+<g data-group="trackers" data-keys="glucose_log bp_log dyspnea_cough_sputum_log angina_log ejaculation_time_log erection_log intercourse_log">
+<rect x="36" y="873" width="808" height="72" fill="#def5ef" rx="15" stroke="none"/>
+<text x="55" y="918" font-size="21" fill="#006960" font-weight="700" data-fit="210">Always visible  ·  2</text>
+<text x="282" y="918" font-size="21" fill="#233e58" font-weight="400" data-fit="536">Blood glucose and blood pressure</text>
+<rect x="36" y="963" width="808" height="303" fill="#ffffff" rx="15" stroke="#bcdbd6"/>
+<text x="55" y="998" font-size="21" fill="#006960" font-weight="700" data-fit="302">Conditional logs  ·  5</text>
+<text x="401" y="998" font-size="18" fill="#006960" font-weight="400" data-fit="422" font-family="DejaVu Sans Mono, monospace">current.diagnosis_anchor + history</text>
+<text x="55" y="1033" font-size="18" fill="#456078" font-weight="400" data-fit="766">The app checks recorded diagnoses and history. A new question alone cannot open a log.</text>
+<rect x="49" y="1050" width="782" height="36" fill="#edf7f5" rx="6" stroke="none"/>
+<text x="59" y="1076" font-size="18" fill="#233e58" font-weight="400" data-fit="329">COPD</text>
+<text x="401" y="1076" font-size="21" fill="#006960" font-weight="700" data-fit="35">→</text>
+<text x="449" y="1076" font-size="18" fill="#006960" font-weight="700" data-fit="371">Breathlessness, cough and sputum</text>
+<text x="59" y="1116" font-size="18" fill="#233e58" font-weight="400" data-fit="329">Coronary artery disease</text>
+<text x="401" y="1116" font-size="21" fill="#006960" font-weight="700" data-fit="35">→</text>
+<text x="449" y="1116" font-size="18" fill="#006960" font-weight="700" data-fit="371">Angina episodes</text>
+<rect x="49" y="1130" width="782" height="36" fill="#edf7f5" rx="6" stroke="none"/>
+<text x="59" y="1156" font-size="18" fill="#233e58" font-weight="400" data-fit="329">Premature ejaculation</text>
+<text x="401" y="1156" font-size="21" fill="#006960" font-weight="700" data-fit="35">→</text>
+<text x="449" y="1156" font-size="18" fill="#006960" font-weight="700" data-fit="371">Ejaculation time</text>
+<text x="59" y="1196" font-size="18" fill="#233e58" font-weight="400" data-fit="329">Erectile dysfunction</text>
+<text x="401" y="1196" font-size="21" fill="#006960" font-weight="700" data-fit="35">→</text>
+<text x="449" y="1196" font-size="18" fill="#006960" font-weight="700" data-fit="371">Erection log</text>
+<rect x="49" y="1210" width="782" height="36" fill="#edf7f5" rx="6" stroke="none"/>
+<text x="59" y="1236" font-size="18" fill="#233e58" font-weight="400" data-fit="329">Either condition above or male infertility</text>
+<text x="401" y="1236" font-size="21" fill="#006960" font-weight="700" data-fit="35">→</text>
+<text x="449" y="1236" font-size="18" fill="#006960" font-weight="700" data-fit="371">Intercourse log</text>
+</g>
+<rect x="36" y="1292" width="808" height="90" fill="#122c46" rx="15" stroke="none"/>
+<text x="56" y="1327" font-size="21" fill="#93e3d1" font-weight="700" data-fit="766">trackers   /   Hidden logs retain their values</text>
+<text x="56" y="1359" font-size="18" fill="#ffffff" font-weight="400" data-fit="766">Saving the form preserves hidden logs. A blank field does not mean the person denied it.</text>
+</svg>

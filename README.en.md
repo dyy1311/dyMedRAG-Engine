@@ -8,7 +8,7 @@ MediRAG helps readers explore medical sources on a local machine. Choose materia
 
 **For learning and explanation.** Models can omit qualifications, misattribute sources or confuse versions. Do not rely on responses for diagnosis, prescribing or triage. Cloud calls may incur charges and transmit conversation, health data and passages. Outbound field checks default to off. Start with synthetic inputs on a trusted personal machine and use loopback only.
 
-[Quick start](guides/en/01-quick-start.md) · [Configuration and privacy](guides/en/03-configuration.md) · [Library setup and skills](guides/en/06-library-setup.md) · [Accounts, chat and Pixel clinic](guides/en/04-accounts-and-chat.md) · [Health records](guides/en/05-health-records.md) · [Troubleshooting and diagnostics](guides/en/13-troubleshooting.md)
+[Quick start](guides/en/01-quick-start.md) · [Configuration and privacy](guides/en/03-configuration.md) · [Library setup and skills](guides/en/06-library-setup.md) · [Accounts, chat and Pixel clinic](guides/en/04-accounts-and-chat.md) · [Health records, slots and storage diagrams](guides/en/05-health-records.md) · [Troubleshooting and diagnostics](guides/en/13-troubleshooting.md)
 
 ### Pixel clinic
 

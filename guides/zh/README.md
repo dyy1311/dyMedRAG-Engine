@@ -8,7 +8,7 @@
 2. [系统架构](02-architecture.md)
 3. [配置与隐私](03-configuration.md)
 4. [账号、问答与像素诊疗室](04-accounts-and-chat.md)
-5. [健康档案](05-health-records.md)
+5. [健康档案、槽位与本地存储图解](05-health-records.md)
 6. [空库与建库技能](06-library-setup.md)
 7. [来源与收件](07-source-intake.md)
 8. [解析与审核](08-parsing-and-review.md)

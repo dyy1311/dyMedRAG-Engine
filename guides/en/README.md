@@ -8,7 +8,7 @@ Start at 01 for the empty interface. For a real query follow 03 and 06–10, the
 2. [Architecture](02-architecture.md)
 3. [Configuration and privacy](03-configuration.md)
 4. [Accounts, chat and Pixel clinic](04-accounts-and-chat.md)
-5. [Health records](05-health-records.md)
+5. [Health records, slots and storage diagrams](05-health-records.md)
 6. [Library setup and skills](06-library-setup.md)
 7. [Sources and intake](07-source-intake.md)
 8. [Parsing and review](08-parsing-and-review.md)
