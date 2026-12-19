@@ -18,4 +18,6 @@ MediRAG 是本机运行的医学资料解释工具。你选定可用资料，外
 
 [系统架构](guides/zh/02-architecture.md) · [项目词典](guides/zh/14-glossary.md) · [字段与接口](guides/zh/15-field-reference.md) · [工具与命令](guides/zh/16-tool-reference.md)
 
+在完整克隆的根目录执行 `python .github/check_release.py`，检查当前提交及祖先中的文件路径、空模板和常见凭据模式。推送前还需人工复核内容和目标分支。可查看 [CI 配置](.github/workflows/ci.yml)，了解空库首装与网页构建检查。
+
 [Apache-2.0](LICENSE) · [Notices](NOTICE.md)

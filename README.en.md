@@ -18,4 +18,6 @@ Select a conversation after sign-in and open Pixel clinic. The two animated doct
 
 [Architecture](guides/en/02-architecture.md) · [Project glossary](guides/en/14-glossary.md) · [Fields and interfaces](guides/en/15-field-reference.md) · [Tools and commands](guides/en/16-tool-reference.md)
 
+Run `python .github/check_release.py` at the root of a full clone to check paths, empty templates and common credential patterns in HEAD and its ancestors. Review the contents and target branch before pushing. See the [CI workflow](.github/workflows/ci.yml) for the empty library and web build checks.
+
 [Apache-2.0](LICENSE) · [Notices](NOTICE.md)
