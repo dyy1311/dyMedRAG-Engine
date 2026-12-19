@@ -1,4 +1,4 @@
-# MediRAG
+# dyMediRAG
 
 [English](README.en.md) · [完整指南](guides/zh/README.md) · [Skills](.medrag/README.md)
 
