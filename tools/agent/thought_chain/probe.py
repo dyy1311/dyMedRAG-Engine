@@ -57,7 +57,7 @@ def build_parser() -> argparse.ArgumentParser:
         dest="answer_lang",
         help="覆盖 agent_config.loop.answer_lang。zh=中文提示词；en=全程英文提示词（召回原文不改）。缺省用 yaml",
     )
-    p.add_argument("--patient", type=Path, default=None, help="demos/*.yaml")
+    p.add_argument("--patient", type=Path, default=None, help="自备的个体档案 YAML 路径")
     p.add_argument(
         "--fill-mode",
         choices=("comprehensive", "detailed"),

@@ -2167,6 +2167,8 @@ class Handler(BaseHTTPRequestHandler):
                 self._json(400, {"error": str(exc)})
             return
         if path == "/api/patient":
+            from tools.agent.health.archive import ArchiveError
+
             qs = parse_qs(urlparse(self.path).query, keep_blank_values=True)
             users = qs.get("user_id") or [""]
             if len(users) != 1 or not users[0]:
@@ -2174,7 +2176,7 @@ class Handler(BaseHTTPRequestHandler):
                 return
             try:
                 shown = preview_user_archive(_read_user_id({"user_id": users[0]}))
-            except FrontendConfigError as exc:
+            except (FrontendConfigError, ArchiveError) as exc:
                 self._json(400, {"error": str(exc)})
                 return
             with LOCK:
@@ -2437,8 +2439,6 @@ HTTPD: dict[str, Any] = {"server": None}
 
 def main() -> None:
     from tools.retrieval.offsets import maintenance
-    from tools.agent.health.archive import ensure_demo_users
-    from tools.agent.session.kit import store_data_dir
 
     bound = ""
     if len(sys.argv) == 3 and sys.argv[1] == "--user":
@@ -2451,7 +2451,6 @@ def main() -> None:
         USER["user_id"] = bound
         listen = int(RUNTIME["user_port"])
     else:
-        ensure_demo_users(store_data_dir(), repo=ROOT)
         listen = int(RUNTIME["port"])
     httpd = ThreadingHTTPServer((RUNTIME["bind"], listen), Handler)
     HTTPD["server"] = httpd

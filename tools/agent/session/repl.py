@@ -123,7 +123,7 @@ def main() -> int:
                     f"2 思考强度 {effort}",
                     f"3 思维 {'开' if thinking else '关'}",
                     f"11 填槽步长 {'详细' if fill_mode == 'detailed' else '综合'}",
-                    f"5 个体档案 {patient_name or 'demos/ed_pe.yaml'}",
+                    f"5 个体档案 {patient_name or '（未载入）'}",
                     f"6 这一句 {query or '（空）'}",
                     "7 记账",
                     "8 执行",
@@ -154,7 +154,7 @@ def main() -> int:
             fill_mode = "detailed" if fill_mode == "comprehensive" else "comprehensive"
             continue
         if choice == "5":
-            patient_name = _ask("demos 下的文件名，空表示不载入: ")
+            patient_name = _ask("档案 YAML 路径或 demos 下的文件名，留空不载入: ")
             continue
         if choice == "6":
             query = _ask("这一句: ")

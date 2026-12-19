@@ -80,15 +80,15 @@ def ensure_demo_user(user_id: str, *, data_root: Path, repo: Path) -> None:
         _initialize(path, key, plain)
 
 
-def ensure_demo_users(data_root: Path, *, repo: Path) -> None:
-    for user_id in DEMO_USERS:
-        ensure_demo_user(user_id, data_root=data_root, repo=repo)
-
-
 def _seed_patient(path: Path) -> dict[str, Any]:
-    if not path.is_file():
-        raise ArchiveError(f"缺档案种子 {path.name}")
-    loaded = yaml.safe_load(path.read_text(encoding="utf-8"))
+    """开发样例可选。公开版首次使用调试身份时建立空档案。"""
+    try:
+        text = path.read_text(encoding="utf-8")
+        loaded = yaml.safe_load(text)
+    except FileNotFoundError:
+        return _empty_archive()
+    except (OSError, UnicodeError, yaml.YAMLError) as exc:
+        raise ArchiveError(f"无法读取演示档案 {path.name}") from exc
     if not isinstance(loaded, dict):
         raise ArchiveError(f"{path.name} 不是映射")
     patient = loaded.get("patient")
@@ -340,32 +340,43 @@ def audience_for(user_id: str, data_root: Path) -> str:
     raise ArchiveError(f"还没有这个用户 {user_id}")
 
 
+@contextmanager
+def _key_table(data_root: Path) -> Iterator[tuple[Path, list[dict[str, Any]]]]:
+    """注册、删除和调试首次建档跨进程共享一张表。锁文件不随表的原子替换而改变。"""
+    import fcntl
+
+    path = data_root / "users" / "keys.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.with_name(".keys.lock").open("a+b") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        rows = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else []
+        if not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows):
+            raise ArchiveError("keys.json 必须是对象数组")
+        yield path, rows
+
+
 def _ensure_key(user_id: str, data_root: Path) -> bytes:
     audience = audience_for(user_id, data_root)
-    path = data_root / "users" / "keys.json"
-    rows: list[dict[str, Any]] = []
-    if path.is_file():
-        loaded = json.loads(path.read_text(encoding="utf-8"))
-        if not isinstance(loaded, list):
-            raise ArchiveError("keys.json 必须是数组")
-        rows = [item for item in loaded if isinstance(item, dict)]
-    for item in rows:
-        if item.get("user_id") == user_id:
-            if item.get("audience") != audience:
-                raise ArchiveError(f"{user_id} 的受众不对")
-            key = base64.b64decode(str(item.get("key") or ""))
-            if len(key) != 32:
-                raise ArchiveError("用户密钥必须是 32 字节")
-            return key
-    key = os.urandom(32)
-    rows.append({
-        "user_id": user_id,
-        "audience": audience,
-        "key": base64.b64encode(key).decode("ascii"),
-    })
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
-    return key
+    with _key_table(data_root) as (path, rows):
+        for item in rows:
+            if item.get("user_id") == user_id:
+                if item.get("audience") != audience:
+                    raise ArchiveError(f"{user_id} 的受众不对")
+                key = base64.b64decode(str(item.get("key") or ""))
+                if len(key) != 32:
+                    raise ArchiveError("用户密钥必须是 32 字节")
+                return key
+        key = os.urandom(32)
+        rows.append({
+            "user_id": user_id,
+            "audience": audience,
+            "key": base64.b64encode(key).decode("ascii"),
+        })
+        try:
+            replace_bytes(path, json.dumps(rows, ensure_ascii=False, indent=2).encode("utf-8"))
+        except OSError as exc:
+            raise ArchiveError("无法确认密钥表同步，档案尚未写入") from exc
+        return key
 
 
 def _empty_archive() -> dict[str, Any]:
@@ -819,14 +830,10 @@ def _open_blob(blob: bytes, key: bytes) -> bytes:
 
 def drop_key(user_id: str, *, data_root: Path) -> None:
     """从密钥表去掉这一行。没有这一行也算完成。"""
-    path = data_root / "users" / "keys.json"
-    if not path.is_file():
-        return
-    loaded = json.loads(path.read_text(encoding="utf-8"))
-    if not isinstance(loaded, list):
-        raise ArchiveError("keys.json 必须是数组")
-    rows = [item for item in loaded if not (isinstance(item, dict) and item.get("user_id") == user_id)]
-    path.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
+    with _key_table(data_root) as (path, rows):
+        kept = [row for row in rows if row.get("user_id") != user_id]
+        if len(kept) != len(rows):
+            replace_bytes(path, json.dumps(kept, ensure_ascii=False, indent=2).encode("utf-8"))
 
 
 def replace_plain(user_id: str, *, data_root: Path, plain: dict[str, Any], rows: list[dict[str, Any]]) -> None:

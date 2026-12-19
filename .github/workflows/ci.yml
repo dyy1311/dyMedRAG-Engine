@@ -29,6 +29,16 @@ jobs:
           python -m compileall -q tools .medrag/skills
           bash -n run.sh
           python -m tools.retrieval.probe --help
+          test ! -e demos
+          XDG_DATA_HOME="$(mktemp -d)" python - <<'PY'
+          from tools.agent.health.local_user import list_users
+          from tools.agent.session.kit import store_data_dir
+          from tools.frontend.server import preview_user_archive
+
+          view = preview_user_archive("demo_cad_angina_normal")
+          assert view["slots"] == {}
+          assert list_users(store_data_dir()) == []
+          PY
           library="$(mktemp -d)/library"
           python -m tools.init_library "$library"
           test ! -e "$library"

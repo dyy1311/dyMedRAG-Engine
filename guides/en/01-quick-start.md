@@ -23,6 +23,8 @@ pnpm --dir web preview --port 4173 --strictPort
 
 Open http://127.0.0.1:4173/home . An empty list opens the form. Create a test account, save the recovery phrase, click 进入 (Enter), visit 健康档案 (Health records), then sign out. Questions may fail until you complete chapter 06. Use Ctrl+C in each terminal after sign-out.
 
+Startup requires no `demos/` directory. The debug service initializes a demo record only when you select that identity. It preserves existing records and starts with an empty record if no sample is available. Demo identities stay off the sign-in list.
+
 For development, activate the venv and run bash run.sh with ss, /proc, setsid and pnpm available. Without a venv it looks for Conda agent. It restarts development processes for this checkout. Open the URL Vite prints. Use one startup method at a time.
 
 ---
