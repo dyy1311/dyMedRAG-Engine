@@ -4,7 +4,7 @@
 <rect x="0" y="0" width="880" height="138" rx="20" fill="#122c46"/>
 <rect x="0" y="100" width="880" height="38" rx="0" fill="#122c46"/>
 <text x="40" y="36" font-size="16" font-weight="700" fill="#93e3d1" data-fit="800" text-anchor="start">MEDIRAG    /    一次查询</text>
-<text x="840" y="38" font-size="20" font-weight="700" fill="#93e3d1" data-fit="120" text-anchor="end">03   /   03</text>
+<text x="840" y="38" font-size="20" font-weight="700" fill="#93e3d1" data-fit="120" text-anchor="end">03   /   07</text>
 <text x="40" y="78" font-size="32" font-weight="700" fill="#ffffff" data-fit="800" text-anchor="start">变更链与用户确认</text>
 <text x="40" y="114" font-size="18" font-weight="400" fill="#e0edff" data-fit="800" text-anchor="start">两个入口都只产生对照结果。用户确认后，程序才会写入固定档案。</text>
 <defs>

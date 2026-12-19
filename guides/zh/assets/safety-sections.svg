@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh" viewBox="0 0 880 1405" width="880" height="1405" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title id="title">一份说明书，六个安全栏目</title><desc id="desc">合成示例。按同一 set_id 查询，四段有原文，两段未检索到。</desc>
+<rect x="0" y="0" width="880" height="1405" rx="22" fill="#fbfcfe"/>
+<rect x="0" y="0" width="880" height="138" rx="20" fill="#122c46"/>
+<rect x="0" y="100" width="880" height="38" rx="0" fill="#122c46"/>
+<text x="40" y="36" font-size="16" font-weight="700" fill="#93e3d1" data-fit="790" text-anchor="start">MEDIRAG    /    一次查询</text>
+<text x="840" y="38" font-size="20" font-weight="700" fill="#93e3d1" data-fit="120" text-anchor="end">05   /   07</text>
+<text x="40" y="78" font-size="32" font-weight="700" fill="#ffffff" data-fit="790" text-anchor="start">一份说明书，六个安全栏目</text>
+<text x="40" y="114" font-size="18" font-weight="400" fill="#e0edff" data-fit="790" text-anchor="start">合成示例。按同一 set_id 查询，四段有原文，两段未检索到。</text>
+<rect x="40" y="166" width="800" height="121" rx="14" fill="#e9f3ff"/>
+<text x="64" y="196" font-size="15" font-weight="700" fill="#14579a" data-fit="790" text-anchor="start">取证方法  /  本地 L2 说明书库</text>
+<text x="64" y="236" font-size="25" font-weight="700" fill="#122c46" data-fit="740" text-anchor="start" font-family="DejaVu Sans Mono, monospace">set_id  +  section_type</text>
+<text x="64" y="267" font-size="18" font-weight="400" fill="#243e58" data-fit="790" text-anchor="start">每段单独读取。一个栏目有多条非空原文时，按 ordinal 顺序拼接。</text>
+<path d="M440 287V305 M240 305H640 M240 305V324 M640 305V324" stroke="#537798" stroke-width="2.4" fill="none"/><path d="M234 320h12l-6 9z M634 320h12l-6 9z" fill="#537798"/>
+<g id="boxed_warning" data-field="boxed_warning" data-status="missing" transform="translate(40,331)">
+<rect x="0" y="0" width="390" height="198" rx="14" fill="#eaf0f6"/>
+<rect x="1" y="1" width="388" height="196" rx="13" fill="#ffffff"/>
+<rect x="18" y="16" width="46" height="32" rx="8" fill="#122c46"/>
+<text x="41" y="38" font-size="17" font-weight="700" fill="#ffffff" data-fit="40" text-anchor="middle">01</text>
+<rect x="177" y="16" width="195" height="32" rx="16" fill="#fff2da"/>
+<text x="274" y="38" font-size="15" font-weight="700" fill="#975214" data-fit="182" text-anchor="middle">missing   ·   未检索到</text>
+<text x="19" y="86" font-size="23" font-weight="700" fill="#122c46" data-fit="352" text-anchor="start">黑框警告</text>
+<text x="19" y="116" font-size="16" font-weight="500" fill="#14579a" data-fit="352" text-anchor="start" font-family="DejaVu Sans Mono, monospace">boxed_warning</text>
+<text x="19" y="151" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">突出可能致死或造成严重伤害的风险。</text>
+<text x="19" y="176" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">并非每份说明书都有黑框。</text>
+</g>
+<g id="contraindications" data-field="contraindications" data-status="ok" transform="translate(450,331)">
+<rect x="0" y="0" width="390" height="198" rx="14" fill="#eaf0f6"/>
+<rect x="1" y="1" width="388" height="196" rx="13" fill="#ffffff"/>
+<rect x="18" y="16" width="46" height="32" rx="8" fill="#122c46"/>
+<text x="41" y="38" font-size="17" font-weight="700" fill="#ffffff" data-fit="40" text-anchor="middle">02</text>
+<rect x="177" y="16" width="195" height="32" rx="16" fill="#dff5eb"/>
+<text x="274" y="38" font-size="15" font-weight="700" fill="#006b62" data-fit="182" text-anchor="middle">ok   ·   有原文</text>
+<text x="19" y="86" font-size="23" font-weight="700" fill="#122c46" data-fit="352" text-anchor="start">禁忌</text>
+<text x="19" y="116" font-size="16" font-weight="500" fill="#14579a" data-fit="352" text-anchor="start" font-family="DejaVu Sans Mono, monospace">contraindications</text>
+<text x="19" y="151" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">列出哪些情况下明确不应使用。</text>
+<text x="19" y="176" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">需要逐项核对原文列出的条件。</text>
+</g>
+<g id="warnings_and_cautions" data-field="warnings_and_cautions" data-status="ok" transform="translate(40,549)">
+<rect x="0" y="0" width="390" height="198" rx="14" fill="#eaf0f6"/>
+<rect x="1" y="1" width="388" height="196" rx="13" fill="#ffffff"/>
+<rect x="18" y="16" width="46" height="32" rx="8" fill="#122c46"/>
+<text x="41" y="38" font-size="17" font-weight="700" fill="#ffffff" data-fit="40" text-anchor="middle">03</text>
+<rect x="177" y="16" width="195" height="32" rx="16" fill="#dff5eb"/>
+<text x="274" y="38" font-size="15" font-weight="700" fill="#006b62" data-fit="182" text-anchor="middle">ok   ·   有原文</text>
+<text x="19" y="86" font-size="23" font-weight="700" fill="#122c46" data-fit="352" text-anchor="start">警告与注意事项</text>
+<text x="19" y="116" font-size="16" font-weight="500" fill="#14579a" data-fit="352" text-anchor="start" font-family="DejaVu Sans Mono, monospace">warnings_and_cautions</text>
+<text x="19" y="151" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">说明需要警惕的风险和监测措施。</text>
+<text x="19" y="176" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">需注意的情形不一定属于禁忌。</text>
+</g>
+<g id="adverse_reactions" data-field="adverse_reactions" data-status="ok" transform="translate(450,549)">
+<rect x="0" y="0" width="390" height="198" rx="14" fill="#eaf0f6"/>
+<rect x="1" y="1" width="388" height="196" rx="13" fill="#ffffff"/>
+<rect x="18" y="16" width="46" height="32" rx="8" fill="#122c46"/>
+<text x="41" y="38" font-size="17" font-weight="700" fill="#ffffff" data-fit="40" text-anchor="middle">04</text>
+<rect x="177" y="16" width="195" height="32" rx="16" fill="#dff5eb"/>
+<text x="274" y="38" font-size="15" font-weight="700" fill="#006b62" data-fit="182" text-anchor="middle">ok   ·   有原文</text>
+<text x="19" y="86" font-size="23" font-weight="700" fill="#122c46" data-fit="352" text-anchor="start">不良反应</text>
+<text x="19" y="116" font-size="16" font-weight="500" fill="#14579a" data-fit="352" text-anchor="start" font-family="DejaVu Sans Mono, monospace">adverse_reactions</text>
+<text x="19" y="151" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">记录已报告的反应、频率及资料来源。</text>
+<text x="19" y="176" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">不能单凭清单认定个人症状的原因。</text>
+</g>
+<g id="drug_interactions" data-field="drug_interactions" data-status="missing" transform="translate(40,767)">
+<rect x="0" y="0" width="390" height="198" rx="14" fill="#eaf0f6"/>
+<rect x="1" y="1" width="388" height="196" rx="13" fill="#ffffff"/>
+<rect x="18" y="16" width="46" height="32" rx="8" fill="#122c46"/>
+<text x="41" y="38" font-size="17" font-weight="700" fill="#ffffff" data-fit="40" text-anchor="middle">05</text>
+<rect x="177" y="16" width="195" height="32" rx="16" fill="#fff2da"/>
+<text x="274" y="38" font-size="15" font-weight="700" fill="#975214" data-fit="182" text-anchor="middle">missing   ·   未检索到</text>
+<text x="19" y="86" font-size="23" font-weight="700" fill="#122c46" data-fit="352" text-anchor="start">药物相互作用</text>
+<text x="19" y="116" font-size="16" font-weight="500" fill="#14579a" data-fit="352" text-anchor="start" font-family="DejaVu Sans Mono, monospace">drug_interactions</text>
+<text x="19" y="151" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">说明合用时药效或风险可能怎样变化。</text>
+<text x="19" y="176" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">没有列出某种组合不等于可以合用。</text>
+</g>
+<g id="use_in_specific_populations" data-field="use_in_specific_populations" data-status="ok" transform="translate(450,767)">
+<rect x="0" y="0" width="390" height="198" rx="14" fill="#eaf0f6"/>
+<rect x="1" y="1" width="388" height="196" rx="13" fill="#ffffff"/>
+<rect x="18" y="16" width="46" height="32" rx="8" fill="#122c46"/>
+<text x="41" y="38" font-size="17" font-weight="700" fill="#ffffff" data-fit="40" text-anchor="middle">06</text>
+<rect x="177" y="16" width="195" height="32" rx="16" fill="#dff5eb"/>
+<text x="274" y="38" font-size="15" font-weight="700" fill="#006b62" data-fit="182" text-anchor="middle">ok   ·   有原文</text>
+<text x="19" y="86" font-size="23" font-weight="700" fill="#122c46" data-fit="352" text-anchor="start">特殊人群用药</text>
+<text x="19" y="116" font-size="16" font-weight="500" fill="#14579a" data-fit="352" text-anchor="start" font-family="DejaVu Sans Mono, monospace">use_in_specific_populations</text>
+<text x="19" y="151" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">说明孕期、哺乳期、儿童或老人等差异。</text>
+<text x="19" y="176" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">需留意适用条件和数据不足的地方。</text>
+</g>
+<text x="40" y="1021" font-size="25" font-weight="700" fill="#122c46" data-fit="790" text-anchor="start">怎样读这次结果？</text>
+<rect x="40" y="1042" width="390" height="132" rx="13" fill="#e6f7f2"/>
+<text x="58" y="1080" font-size="21" font-weight="700" fill="#006b62" data-fit="352" text-anchor="start">有原文的 4 段</text>
+<text x="58" y="1115" font-size="17" font-weight="400" fill="#122c46" data-fit="352" text-anchor="start">保留对应的说明书编号和原文。</text>
+<text x="58" y="1144" font-size="17" font-weight="400" fill="#122c46" data-fit="352" text-anchor="start">查到内容仍需核对版本和适用条件。</text>
+<rect x="450" y="1042" width="390" height="132" rx="13" fill="#fff3df"/>
+<text x="468" y="1080" font-size="21" font-weight="700" fill="#975214" data-fit="352" text-anchor="start">未检索到的 2 段</text>
+<text x="468" y="1115" font-size="17" font-weight="400" fill="#122c46" data-fit="352" text-anchor="start">本例缺黑框警告和药物相互作用。</text>
+<text x="468" y="1144" font-size="17" font-weight="400" fill="#122c46" data-fit="352" text-anchor="start">不能据此认定无警告、无相互作用。</text>
+<rect x="40" y="1198" width="800" height="115" rx="14" fill="#122c46"/>
+<text x="62" y="1235" font-size="21" font-weight="700" fill="#93e3d1" data-fit="790" text-anchor="start">先确认查询是否真的完成</text>
+<text x="62" y="1267" font-size="18" font-weight="400" fill="#ffffff" data-fit="750" text-anchor="start">说明书层未启用、药名无法定位或本地库不可用时，先排查查询条件。</text>
+<text x="62" y="1295" font-size="18" font-weight="400" fill="#ffffff" data-fit="750" text-anchor="start">这些情况与查询成功后某一栏没有原文不同。</text>
+<rect x="40" y="1345" width="800" height="1" rx="0" fill="#ccd8e3"/>
+<text x="40" y="1379" font-size="16" font-weight="500" fill="#425975" data-fit="790" text-anchor="start">六段按项目字段顺序排列。示例仅演示返回状态，不代表任何实际药品。</text>
+</svg>

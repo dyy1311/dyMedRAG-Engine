@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh" viewBox="0 0 880 1405" width="880" height="1405" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title id="title">医学链 · 15 个常规槽位与 3 个药物槽位</title><desc id="desc">使用本轮画像和可见证据。下列顺序对应分步分析，不代表每轮都会重填全部槽位。</desc>
+<rect x="0" y="0" width="880" height="1405" rx="22" fill="#fbfcfe"/>
+<rect x="0" y="0" width="880" height="138" rx="20" fill="#122c46"/>
+<rect x="0" y="100" width="880" height="38" rx="0" fill="#122c46"/>
+<text x="40" y="36" font-size="16" font-weight="700" fill="#93e3d1" data-fit="798">MEDIRAG    /    一次查询</text>
+<text x="753" y="38" font-size="20" font-weight="700" fill="#93e3d1" data-fit="100">07   /   07</text>
+<text x="40" y="78" font-size="32" font-weight="700" fill="#fff" data-fit="798">医学链 · 15 个常规槽位与 3 个药物槽位</text>
+<text x="40" y="114" font-size="18" font-weight="400" fill="#e0edff" data-fit="798">使用本轮画像和可见证据。下列顺序对应分步分析，不代表每轮都会重填全部槽位。</text>
+<rect x="40" y="166" width="800" height="41" rx="9" fill="#e6f1fd"/>
+<text x="58" y="193" font-size="19" font-weight="700" fill="#14579a" data-fit="752">01   机制分析</text>
+<g data-slot="mechanism.symptoms" data-evidence="id">
+<text x="55" y="234.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">mechanism.symptoms</text>
+<text x="412" y="234.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">从症状定位可能的病理生理起点</text>
+<text x="771" y="234.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="248" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="mechanism.system" data-evidence="id">
+<text x="55" y="276.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">mechanism.system</text>
+<text x="412" y="276.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">涉及的器官或系统</text>
+<text x="771" y="276.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="290" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="mechanism.process" data-evidence="id">
+<text x="55" y="318.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">mechanism.process</text>
+<text x="412" y="318.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">连接表现的变化过程</text>
+<text x="771" y="318.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="332" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="mechanism.basis" data-evidence="id">
+<text x="55" y="360.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">mechanism.basis</text>
+<text x="412" y="360.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">解释机制的基础医学依据</text>
+<text x="771" y="360.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="374" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="389" width="800" height="41" rx="9" fill="#e6f1fd"/>
+<text x="58" y="416" font-size="19" font-weight="700" fill="#14579a" data-fit="752">02   工作假设与复核</text>
+<g data-slot="diagnosis.primary" data-evidence="id">
+<text x="55" y="457.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">diagnosis.primary</text>
+<text x="412" y="457.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">主要工作假设，仍需医师确认</text>
+<text x="771" y="457.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="471" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="diagnosis.differential" data-evidence="id">
+<text x="55" y="499.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">diagnosis.differential</text>
+<text x="412" y="499.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">需要鉴别的其他解释</text>
+<text x="771" y="499.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="513" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="diagnosis.suspected" data-evidence="none">
+<text x="55" y="541.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">diagnosis.suspected</text>
+<text x="412" y="541.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">仍待核实的可能性</text>
+<rect x="52" y="555" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="diagnosis.review_notes" data-evidence="none">
+<text x="55" y="583.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">diagnosis.review_notes</text>
+<text x="412" y="583.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">复核发现与疑点</text>
+<rect x="52" y="597" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="612" width="800" height="41" rx="9" fill="#fff1dc"/>
+<text x="58" y="639" font-size="19" font-weight="700" fill="#975214" data-fit="752">03   有条件执行的药物支链 · 图 04</text>
+<g data-slot="clinical.drug_indentity" data-evidence="none">
+<text x="55" y="680.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">clinical.drug_indentity</text>
+<text x="412" y="680.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">逐药核对药品身份</text>
+<rect x="52" y="694" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="clinical.drug_info" data-evidence="set_id">
+<text x="55" y="722.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">clinical.drug_info</text>
+<text x="412" y="722.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">说明书六段及缺失项</text>
+<text x="771" y="722.0" font-size="14" font-weight="700" fill="#975214" data-fit="66" font-family="DejaVu Sans Mono, monospace">set_id</text>
+<rect x="52" y="736" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="clinical.drug_guide" data-evidence="set_id">
+<text x="55" y="764.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">clinical.drug_guide</text>
+<text x="412" y="764.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">结合说明书解释原因</text>
+<text x="771" y="764.0" font-size="14" font-weight="700" fill="#975214" data-fit="66" font-family="DejaVu Sans Mono, monospace">set_id</text>
+<rect x="52" y="778" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="793" width="800" height="41" rx="9" fill="#e6f1fd"/>
+<text x="58" y="820" font-size="19" font-weight="700" fill="#14579a" data-fit="752">04   临床依据</text>
+<g data-slot="clinical.guideline_treatment" data-evidence="id">
+<text x="55" y="861.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">clinical.guideline_treatment</text>
+<text x="412" y="861.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">适用的指南治疗原则</text>
+<text x="771" y="861.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="875" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="clinical.frontier" data-evidence="id">
+<text x="55" y="903.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">clinical.frontier</text>
+<text x="412" y="903.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">前沿研究及证据局限</text>
+<text x="771" y="903.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="917" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="932" width="800" height="41" rx="9" fill="#e6f1fd"/>
+<text x="58" y="959" font-size="19" font-weight="700" fill="#14579a" data-fit="752">05   自审、汇总与下一问</text>
+<g data-slot="summary.self_review" data-evidence="none">
+<text x="55" y="1000.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">summary.self_review</text>
+<text x="412" y="1000.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">汇总前检查并提出修正</text>
+<rect x="52" y="1014" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="summary.disease_principle" data-evidence="id">
+<text x="55" y="1042.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">summary.disease_principle</text>
+<text x="412" y="1042.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">综合全链解释疾病原理</text>
+<text x="771" y="1042.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="1056" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="summary.judgment" data-evidence="none">
+<text x="55" y="1084.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">summary.judgment</text>
+<text x="412" y="1084.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">结合证据形成的综合判断</text>
+<rect x="52" y="1098" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="summary.final_summary" data-evidence="none">
+<text x="55" y="1126.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">summary.final_summary</text>
+<text x="412" y="1126.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">交给主循环的回答材料</text>
+<rect x="52" y="1140" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="summary.if_next" data-evidence="none">
+<text x="55" y="1168.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">summary.if_next</text>
+<text x="412" y="1168.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">下一条需要追问的个人事实</text>
+<rect x="52" y="1182" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="1222" width="800" height="142" rx="13" fill="#122c46"/>
+<text x="62" y="1260" font-size="21" font-weight="700" fill="#93e3d1" data-fit="798">怎样核对证据？</text>
+<text x="62" y="1298" font-size="18" font-weight="400" fill="#fff" data-fit="750">ID 要求本轮可见的证据编号。set_id 还要求说明书编号。程序指定的跳过文本除外。</text>
+<text x="62" y="1333" font-size="18" font-weight="400" fill="#fff" data-fit="750">未标记表示没有统一的必填编号要求。工作假设仍需医师核实。</text>
+</svg>

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" viewBox="0 0 880 1405" width="880" height="1405" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title id="title">Medical chain · 15 core slots and 3 drug slots</title><desc id="desc">Stepwise analysis uses personal facts and visible evidence. Only needed slots are revisited.</desc>
+<rect x="0" y="0" width="880" height="1405" rx="22" fill="#fbfcfe"/>
+<rect x="0" y="0" width="880" height="138" rx="20" fill="#122c46"/>
+<rect x="0" y="100" width="880" height="38" rx="0" fill="#122c46"/>
+<text x="40" y="36" font-size="16" font-weight="700" fill="#93e3d1" data-fit="798">MEDIRAG    /    ONE QUERY</text>
+<text x="753" y="38" font-size="20" font-weight="700" fill="#93e3d1" data-fit="100">07   /   07</text>
+<text x="40" y="78" font-size="32" font-weight="700" fill="#fff" data-fit="798">Medical chain · 15 core slots and 3 drug slots</text>
+<text x="40" y="114" font-size="18" font-weight="400" fill="#e0edff" data-fit="798">Stepwise analysis uses personal facts and visible evidence. Only needed slots are revisited.</text>
+<rect x="40" y="166" width="800" height="41" rx="9" fill="#e6f1fd"/>
+<text x="58" y="193" font-size="19" font-weight="700" fill="#14579a" data-fit="752">01   Mechanisms</text>
+<g data-slot="mechanism.symptoms" data-evidence="id">
+<text x="55" y="234.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">mechanism.symptoms</text>
+<text x="412" y="234.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Possible origins of the symptoms</text>
+<text x="771" y="234.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="248" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="mechanism.system" data-evidence="id">
+<text x="55" y="276.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">mechanism.system</text>
+<text x="412" y="276.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Organs or systems involved</text>
+<text x="771" y="276.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="290" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="mechanism.process" data-evidence="id">
+<text x="55" y="318.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">mechanism.process</text>
+<text x="412" y="318.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Processes linking the findings</text>
+<text x="771" y="318.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="332" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="mechanism.basis" data-evidence="id">
+<text x="55" y="360.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">mechanism.basis</text>
+<text x="412" y="360.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Basic science behind the mechanism</text>
+<text x="771" y="360.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="374" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="389" width="800" height="41" rx="9" fill="#e6f1fd"/>
+<text x="58" y="416" font-size="19" font-weight="700" fill="#14579a" data-fit="752">02   Working hypotheses and review</text>
+<g data-slot="diagnosis.primary" data-evidence="id">
+<text x="55" y="457.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">diagnosis.primary</text>
+<text x="412" y="457.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Leading hypothesis for clinical review</text>
+<text x="771" y="457.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="471" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="diagnosis.differential" data-evidence="id">
+<text x="55" y="499.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">diagnosis.differential</text>
+<text x="412" y="499.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Alternative explanations</text>
+<text x="771" y="499.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="513" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="diagnosis.suspected" data-evidence="none">
+<text x="55" y="541.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">diagnosis.suspected</text>
+<text x="412" y="541.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Possibilities still unconfirmed</text>
+<rect x="52" y="555" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="diagnosis.review_notes" data-evidence="none">
+<text x="55" y="583.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">diagnosis.review_notes</text>
+<text x="412" y="583.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Review notes and open issues</text>
+<rect x="52" y="597" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="612" width="800" height="41" rx="9" fill="#fff1dc"/>
+<text x="58" y="639" font-size="19" font-weight="700" fill="#975214" data-fit="752">03   Conditional drug branch · 04</text>
+<g data-slot="clinical.drug_indentity" data-evidence="none">
+<text x="55" y="680.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">clinical.drug_indentity</text>
+<text x="412" y="680.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Identity of each drug</text>
+<rect x="52" y="694" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="clinical.drug_info" data-evidence="set_id">
+<text x="55" y="722.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">clinical.drug_info</text>
+<text x="412" y="722.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Six label sections and any gaps</text>
+<text x="771" y="722.0" font-size="14" font-weight="700" fill="#975214" data-fit="66" font-family="DejaVu Sans Mono, monospace">set_id</text>
+<rect x="52" y="736" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="clinical.drug_guide" data-evidence="set_id">
+<text x="55" y="764.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">clinical.drug_guide</text>
+<text x="412" y="764.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Explanation grounded in the label</text>
+<text x="771" y="764.0" font-size="14" font-weight="700" fill="#975214" data-fit="66" font-family="DejaVu Sans Mono, monospace">set_id</text>
+<rect x="52" y="778" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="793" width="800" height="41" rx="9" fill="#e6f1fd"/>
+<text x="58" y="820" font-size="19" font-weight="700" fill="#14579a" data-fit="752">04   Clinical evidence</text>
+<g data-slot="clinical.guideline_treatment" data-evidence="id">
+<text x="55" y="861.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">clinical.guideline_treatment</text>
+<text x="412" y="861.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Applicable guideline principles</text>
+<text x="771" y="861.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="875" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="clinical.frontier" data-evidence="id">
+<text x="55" y="903.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">clinical.frontier</text>
+<text x="412" y="903.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Recent research and its limits</text>
+<text x="771" y="903.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="917" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="932" width="800" height="41" rx="9" fill="#e6f1fd"/>
+<text x="58" y="959" font-size="19" font-weight="700" fill="#14579a" data-fit="752">05   Self-review, synthesis and follow-up</text>
+<g data-slot="summary.self_review" data-evidence="none">
+<text x="55" y="1000.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">summary.self_review</text>
+<text x="412" y="1000.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Checks and corrections before synthesis</text>
+<rect x="52" y="1014" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="summary.disease_principle" data-evidence="id">
+<text x="55" y="1042.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">summary.disease_principle</text>
+<text x="412" y="1042.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Synthesis of disease mechanisms</text>
+<text x="771" y="1042.0" font-size="14" font-weight="700" fill="#14579a" data-fit="66" font-family="DejaVu Sans Mono, monospace">ID</text>
+<rect x="52" y="1056" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="summary.judgment" data-evidence="none">
+<text x="55" y="1084.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">summary.judgment</text>
+<text x="412" y="1084.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Assessment based on the evidence</text>
+<rect x="52" y="1098" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="summary.final_summary" data-evidence="none">
+<text x="55" y="1126.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">summary.final_summary</text>
+<text x="412" y="1126.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Answer material for the main loop</text>
+<rect x="52" y="1140" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="summary.if_next" data-evidence="none">
+<text x="55" y="1168.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">summary.if_next</text>
+<text x="412" y="1168.0" font-size="17" font-weight="400" fill="#25415d" data-fit="340">Next personal fact to ask about</text>
+<rect x="52" y="1182" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="1222" width="800" height="142" rx="13" fill="#122c46"/>
+<text x="62" y="1260" font-size="21" font-weight="700" fill="#93e3d1" data-fit="798">Reading the evidence markers</text>
+<text x="62" y="1298" font-size="18" font-weight="400" fill="#fff" data-fit="750">ID requires visible evidence. set_id requires a label ID. Host skip messages are exempt.</text>
+<text x="62" y="1333" font-size="18" font-weight="400" fill="#fff" data-fit="750">Unmarked slots have no general ID requirement. Hypotheses need clinical verification.</text>
+</svg>

@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" viewBox="0 0 880 1405" width="880" height="1405" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title id="title">Drug checks in the medical chain</title><desc id="desc">From 02. Asking about a medicine does not establish that the person takes it.</desc>
+<rect x="0" y="0" width="880" height="1405" rx="22" fill="#fbfcfe"/>
+<rect x="0" y="0" width="880" height="138" rx="20" fill="#122c46"/>
+<rect x="0" y="100" width="880" height="38" rx="0" fill="#122c46"/>
+<text x="40" y="36" font-size="16" font-weight="700" fill="#93e3d1" data-fit="800" text-anchor="start">MEDIRAG    /    ONE QUERY</text>
+<text x="840" y="38" font-size="20" font-weight="700" fill="#93e3d1" data-fit="120" text-anchor="end">04   /   07</text>
+<text x="40" y="78" font-size="32" font-weight="700" fill="#ffffff" data-fit="800" text-anchor="start">Drug checks in the medical chain</text>
+<text x="40" y="114" font-size="18" font-weight="400" fill="#e0edff" data-fit="800" text-anchor="start">From 02. Asking about a medicine does not establish that the person takes it.</text>
+<defs>
+<marker id="arr0" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#466785"/></marker>
+<marker id="arr1" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9a6228"/></marker>
+</defs>
+<path data-from="path" data-to="direct" d="M450 222 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="210" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">Direct</text>
+<path data-from="path" data-to="change" d="M250 277 V313" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="301" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">Stepwise</text>
+<path data-from="change" data-to="skip" d="M450 370 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="358" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">No</text>
+<path data-from="change" data-to="identify" d="M250 425 V461" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="449" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">Yes</text>
+<path data-from="identify" data-to="scope" d="M450 518 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="506" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">Order</text>
+<path data-from="identify" data-to="layer" d="M250 573 V609" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<path data-from="layer" data-to="disabled" d="M450 666 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="654" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">No</text>
+<path data-from="layer" data-to="resolve" d="M250 721 V757" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="745" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">Available</text>
+<path data-from="resolve" data-to="ambiguous" d="M450 814 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="802" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">Unclear</text>
+<path data-from="resolve" data-to="safety" d="M250 869 V905" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="893" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">Resolved</text>
+<path data-from="store" data-to="safety" d="M540 992 H452" fill="none" stroke="#9a6228" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr1)" stroke-dasharray="6 5"/>
+<text x="495" y="985" font-size="15" font-weight="700" fill="#9a6228" data-fit="82" text-anchor="middle">Results</text>
+<path data-from="safety" data-to="store" d="M450 939 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="930" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">Fetch</text>
+<path data-from="safety" data-to="why" d="M250 1017 V1053" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="1041" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">Findings</text>
+<path data-from="correct" data-to="why" d="M540 1140 H452" fill="none" stroke="#9a6228" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr1)" stroke-dasharray="6 5"/>
+<text x="495" y="1133" font-size="15" font-weight="700" fill="#9a6228" data-fit="82" text-anchor="middle">Revisit</text>
+<path data-from="why" data-to="correct" d="M450 1087 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="1078" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">Verify</text>
+<path data-from="why" data-to="resume" d="M250 1165 V1201" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="1189" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">Continue</text>
+<path data-from="resume" data-to="limits" d="M450 1258 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="1246" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">Gaps</text>
+<g id="path" data-role="H" transform="translate(50,167)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">Which answer path?</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">The portrait separates current treatment</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">from medicines mentioned in the question.</text>
+</g>
+<g id="direct" data-role="H" transform="translate(540,167)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">Direct label lookup</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Check recent and identified drugs.</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Use results without the three steps.</text>
+</g>
+<g id="change" data-role="H" transform="translate(50,315)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">New set of names, not empty?</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Compare drug_mention.names across turns.</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">A wording change alone is insufficient.</text>
+</g>
+<g id="skip" data-role="E" transform="translate(540,315)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#eaf0f6"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#32465f"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#32465f" data-fit="112" text-anchor="start">RESULT</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">Skip the three steps</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">If unchanged or now empty,</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">continue the main analysis.</text>
+</g>
+<g id="identify" data-role="M" transform="translate(50,463)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#e6f7f2"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#006b62"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#006b62" data-fit="112" text-anchor="start">MODEL</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">1 · Identify the drug</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Identify each generic or brand name.</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Do not infer a drug from a condition.</text>
+</g>
+<g id="scope" data-role="H" transform="translate(540,463)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">Where it runs</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">After hypothesis review, before</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">clinical analysis and self-review.</text>
+</g>
+<g id="layer" data-role="H" transform="translate(50,611)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">Are local labels available?</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">L2 needs a catalog and section database.</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">It starts in reserved mode.</text>
+</g>
+<g id="disabled" data-role="X" transform="translate(540,611)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#fff3df"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#985415"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#985415" data-fit="112" text-anchor="start">BRANCH</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">Evidence unavailable</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Check configuration and data.</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">No completed six-section check.</text>
+</g>
+<g id="resolve" data-role="H" transform="translate(50,759)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">Can the label be identified?</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Resolve a name or use a known set_id.</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Check name, salt and version for ties.</text>
+</g>
+<g id="ambiguous" data-role="X" transform="translate(540,759)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#fff3df"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#985415"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#985415" data-fit="112" text-anchor="start">BRANCH</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">Unresolved identity</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Verify the full name or ID.</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Do not guess a similar brand.</text>
+</g>
+<g id="safety" data-role="M" transform="translate(50,907)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#e6f7f2"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#006b62"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#006b62" data-fit="112" text-anchor="start">MODEL</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">2 · Review six sections</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Request fetch_safety and review the text.</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Mark each absent section as not found.</text>
+</g>
+<g id="store" data-role="H" transform="translate(540,907)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">Direct lookup · 05</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Read by set_id and section type.</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">No vector or full-text ranking.</text>
+</g>
+<g id="why" data-role="M" transform="translate(50,1055)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#e6f7f2"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#006b62"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#006b62" data-fit="112" text-anchor="start">MODEL</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">3 · Explain the evidence</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Explain why when asked. Do not fill gaps</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">with guesses from a textbook.</text>
+</g>
+<g id="correct" data-role="H" transform="translate(540,1055)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">HOST</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">Check label IDs</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Match IDs to retrieved drugs.</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Revisit within the step limit.</text>
+</g>
+<g id="resume" data-role="E" transform="translate(50,1203)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#eaf0f6"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#32465f"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#32465f" data-fit="112" text-anchor="start">RESULT</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">Return to medical analysis · 02</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">Continue clinical review, self-review and</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">reply checks. Keep evidence gaps visible.</text>
+</g>
+<g id="limits" data-role="X" transform="translate(540,1203)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#fff3df"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#985415"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#985415" data-fit="112" text-anchor="start">BRANCH</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">Safety is not established</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">Missing text cannot rule out risk</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">or justify a dose.</text>
+</g>
+<rect x="40" y="1345" width="800" height="1" rx="0" fill="#ccd8e3"/>
+<text x="40" y="1379" font-size="16" font-weight="500" fill="#425975" data-fit="800" text-anchor="start">Drug checks examine label evidence. Changing a saved record still requires consent in 03.</text>
+</svg>

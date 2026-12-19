@@ -4,7 +4,7 @@
 <rect x="0" y="0" width="880" height="138" rx="20" fill="#122c46"/>
 <rect x="0" y="100" width="880" height="38" rx="0" fill="#122c46"/>
 <text x="40" y="36" font-size="16" font-weight="700" fill="#93e3d1" data-fit="800" text-anchor="start">MEDIRAG    /    一次查询</text>
-<text x="840" y="38" font-size="20" font-weight="700" fill="#93e3d1" data-fit="120" text-anchor="end">02   /   03</text>
+<text x="840" y="38" font-size="20" font-weight="700" fill="#93e3d1" data-fit="120" text-anchor="end">02   /   07</text>
 <text x="40" y="78" font-size="32" font-weight="700" fill="#ffffff" data-fit="800" text-anchor="start">画像链与医学链</text>
 <text x="40" y="114" font-size="18" font-weight="400" fill="#e0edff" data-fit="800" text-anchor="start">两种医学回答路径都先更新会话画像。只有分步分析进入医学链。</text>
 <defs>
@@ -30,8 +30,8 @@
 <text x="264" y="893" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">开场证据</text>
 <path data-from="tools" data-to="medical" d="M540 992 H452" fill="none" stroke="#9a6228" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr1)" stroke-dasharray="6 5"/>
 <text x="495" y="985" font-size="15" font-weight="700" fill="#9a6228" data-fit="82" text-anchor="middle">观察</text>
-<path data-from="validate" data-to="medical" d="M50 1109 H22 V962 H48" fill="none" stroke="#9a6228" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr1)" stroke-dasharray="6 5"/>
-<text x="34" y="1041" font-size="15" font-weight="700" fill="#9a6228" data-fit="126" text-anchor="start">继续</text>
+<path data-from="validate" data-to="medical" d="M50 1109 H12 V962 H48" fill="none" stroke="#9a6228" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr1)" stroke-dasharray="6 5"/>
+<text x="46" y="1041" font-size="15" font-weight="700" fill="#9a6228" data-fit="126" text-anchor="start">继续</text>
 <path data-from="medical" data-to="tools" d="M450 939 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
 <text x="495" y="930" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">调用</text>
 <path data-from="medical" data-to="validate" d="M250 1017 V1053" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
@@ -79,7 +79,7 @@
 <rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
 <text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
 <text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">直接检索</text>
-<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">选库并检索，按需补说明书。</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">选库并检索，按需查说明书。</text>
 <text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">不运行分步医学链。</text>
 </g>
 <g id="prior" data-role="H" transform="translate(50,611)">
@@ -127,8 +127,8 @@
 <rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
 <text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
 <text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">按需补证</text>
-<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">查目录、原文、双路或单路索引，</text>
-<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">也可核对药品安全段。</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">查目录、原文或索引。药物支链</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">和说明书六段见图 04、05。</text>
 </g>
 <g id="validate" data-role="H" transform="translate(50,1055)">
 <rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>

@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh" viewBox="0 0 880 1405" width="880" height="1405" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title id="title">医学链中的药物支链</title><desc id="desc">接图 02。询问一种药和正在使用这种药，是两条不同的信息。</desc>
+<rect x="0" y="0" width="880" height="1405" rx="22" fill="#fbfcfe"/>
+<rect x="0" y="0" width="880" height="138" rx="20" fill="#122c46"/>
+<rect x="0" y="100" width="880" height="38" rx="0" fill="#122c46"/>
+<text x="40" y="36" font-size="16" font-weight="700" fill="#93e3d1" data-fit="800" text-anchor="start">MEDIRAG    /    一次查询</text>
+<text x="840" y="38" font-size="20" font-weight="700" fill="#93e3d1" data-fit="120" text-anchor="end">04   /   07</text>
+<text x="40" y="78" font-size="32" font-weight="700" fill="#ffffff" data-fit="800" text-anchor="start">医学链中的药物支链</text>
+<text x="40" y="114" font-size="18" font-weight="400" fill="#e0edff" data-fit="800" text-anchor="start">接图 02。询问一种药和正在使用这种药，是两条不同的信息。</text>
+<defs>
+<marker id="arr0" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#466785"/></marker>
+<marker id="arr1" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9a6228"/></marker>
+</defs>
+<path data-from="path" data-to="direct" d="M450 222 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="210" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">直答</text>
+<path data-from="path" data-to="change" d="M250 277 V313" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="301" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">分步分析</text>
+<path data-from="change" data-to="skip" d="M450 370 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="358" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">否</text>
+<path data-from="change" data-to="identify" d="M250 425 V461" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="449" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">满足条件</text>
+<path data-from="identify" data-to="scope" d="M450 518 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="506" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">顺序</text>
+<path data-from="identify" data-to="layer" d="M250 573 V609" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<path data-from="layer" data-to="disabled" d="M450 666 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="654" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">不可用</text>
+<path data-from="layer" data-to="resolve" d="M250 721 V757" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="745" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">可用</text>
+<path data-from="resolve" data-to="ambiguous" d="M450 814 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="802" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">未定位</text>
+<path data-from="resolve" data-to="safety" d="M250 869 V905" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="893" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">已定位</text>
+<path data-from="store" data-to="safety" d="M540 992 H452" fill="none" stroke="#9a6228" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr1)" stroke-dasharray="6 5"/>
+<text x="495" y="985" font-size="15" font-weight="700" fill="#9a6228" data-fit="82" text-anchor="middle">六段</text>
+<path data-from="safety" data-to="store" d="M450 939 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="930" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">请求</text>
+<path data-from="safety" data-to="why" d="M250 1017 V1053" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="1041" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">核对结果</text>
+<path data-from="correct" data-to="why" d="M540 1140 H452" fill="none" stroke="#9a6228" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr1)" stroke-dasharray="6 5"/>
+<text x="495" y="1133" font-size="15" font-weight="700" fill="#9a6228" data-fit="82" text-anchor="middle">再核对</text>
+<path data-from="why" data-to="correct" d="M450 1087 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="1078" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">核验</text>
+<path data-from="why" data-to="resume" d="M250 1165 V1201" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="264" y="1189" font-size="15" font-weight="700" fill="#466785" data-fit="300" text-anchor="start">回到主线</text>
+<path data-from="resume" data-to="limits" d="M450 1258 H538" fill="none" stroke="#466785" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arr0)"/>
+<text x="495" y="1246" font-size="15" font-weight="700" fill="#466785" data-fit="82" text-anchor="middle">缺证</text>
+<g id="path" data-role="H" transform="translate(50,167)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">本次如何回答？</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">画像链整理近期用药和本轮提及的药名。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">药物支链只在分步分析中展开。</text>
+</g>
+<g id="direct" data-role="H" transform="translate(540,167)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">直答也能查说明书</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">对近期用药及识别出的药名查证，</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">将结果送入直答，不跑三步。</text>
+</g>
+<g id="change" data-role="H" transform="translate(50,315)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">药名集合变了且仍有药名吗？</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">对比前后两轮 drug_mention.names。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">仅用药描述变化不足以触发。</text>
+</g>
+<g id="skip" data-role="E" transform="translate(540,315)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#eaf0f6"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#32465f"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#32465f" data-fit="112" text-anchor="start">结果</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">不重跑药物三步</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">没有新药名集合，或本轮为空。</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">继续其余医学分析。</text>
+</g>
+<g id="identify" data-role="M" transform="translate(50,463)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#e6f7f2"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#006b62"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#006b62" data-fit="112" text-anchor="start">模型</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">第一步 · 识别药物</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">按药名逐个识别通用名或商品名。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">不从疾病或作用机制反猜药品。</text>
+</g>
+<g id="scope" data-role="H" transform="translate(540,463)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">插入位置</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">在工作假设复核之后，</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">临床分析与自审之前。</text>
+</g>
+<g id="layer" data-role="H" transform="translate(50,611)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">说明书层可用吗？</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">需要已启用的 L2、药品目录和安全段库。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">出厂为 reserved，需自行准备。</text>
+</g>
+<g id="disabled" data-role="X" transform="translate(540,611)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#fff3df"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#985415"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#985415" data-fit="112" text-anchor="start">分支</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">说明书依据不可用</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">未启用或缺库时先核对配置。</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">不能当作六段均已查过。</text>
+</g>
+<g id="resolve" data-role="H" transform="translate(50,759)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">能定位到对应说明书吗？</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">按药名查目录或使用已知 set_id。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">多候选时核对药名、盐名与版本。</text>
+</g>
+<g id="ambiguous" data-role="X" transform="translate(540,759)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#fff3df"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#985415"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#985415" data-fit="112" text-anchor="start">分支</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">保留不确定性</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">核对全名或说明书编号。</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">不随意挑选相似商品名。</text>
+</g>
+<g id="safety" data-role="M" transform="translate(50,907)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#e6f7f2"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#006b62"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#006b62" data-fit="112" text-anchor="start">模型</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">第二步 · 核对六段</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">请求 fetch_safety，逐项核对返回的原文。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">没有原文的栏目注明“未检索到”。</text>
+</g>
+<g id="store" data-role="H" transform="translate(540,907)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">按编号直取 · 图 05</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">按 set_id 和栏目从本地库读取，</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">不经向量或全文排名。</text>
+</g>
+<g id="why" data-role="M" transform="translate(50,1055)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#e6f7f2"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#006b62"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#006b62" data-fit="112" text-anchor="start">模型</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">第三步 · 解释依据</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">若用户问原因，依据说明书说明。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">缺失部分不能用教材推测补齐。</text>
+</g>
+<g id="correct" data-role="H" transform="translate(540,1055)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#ecf5ff"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#14579a"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#14579a" data-fit="112" text-anchor="start">程序</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">核对说明书编号</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">按本轮已查到的药逐一核对。</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">不符时在步数上限内重查。</text>
+</g>
+<g id="resume" data-role="E" transform="translate(50,1203)">
+<rect x="0" y="0" width="400" height="110" rx="13" fill="#eaf0f6"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#32465f"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#32465f" data-fit="112" text-anchor="start">结果</text>
+<text x="18" y="50" font-size="22" font-weight="700" fill="#122c46" data-fit="368" text-anchor="start">返回医学链 · 图 02</text>
+<text x="18" y="76" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">继续临床分析、自审、总结和出口检查。</text>
+<text x="18" y="97" font-size="17" font-weight="400" fill="#263f57" data-fit="368" text-anchor="start">保留证据缺口与不确定性。</text>
+</g>
+<g id="limits" data-role="X" transform="translate(540,1203)">
+<rect x="0" y="0" width="312" height="110" rx="13" fill="#fff3df"/>
+<rect x="0" y="12" width="5" height="86" rx="2" fill="#985415"/>
+<text x="18" y="23" font-size="14" font-weight="700" fill="#985415" data-fit="112" text-anchor="start">分支</text>
+<text x="18" y="50" font-size="20" font-weight="700" fill="#122c46" data-fit="280" text-anchor="start">不能据此判定安全</text>
+<text x="18" y="76" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">未命中或缺段不代表无风险。</text>
+<text x="18" y="97" font-size="16" font-weight="400" fill="#263f57" data-fit="280" text-anchor="start">不足以支持具体剂量建议。</text>
+</g>
+<rect x="40" y="1345" width="800" height="1" rx="0" fill="#ccd8e3"/>
+<text x="40" y="1379" font-size="16" font-weight="500" fill="#425975" data-fit="800" text-anchor="start">药物支链核查说明书依据。修改固定档案仍须经过图 03 的用户确认。</text>
+</svg>

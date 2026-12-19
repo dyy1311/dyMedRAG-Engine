@@ -101,6 +101,54 @@ Fixed record fields may be left blank. The user directory stores health.json and
 | trackers | erection_log | spectrum erectile_dysfunction |
 | trackers | intercourse_log | spectrum erectile_dysfunction, premature_ejaculation, male_infertility |
 
+## Portrait slots
+
+Inputs are the message, patient data and prior portrait. No textbook search runs here. [Open slot map](assets/portrait-slots.svg)
+
+With no new facts, `keep` carries the prior value forward. Use 未提供 for an unreported fact and preserve explicit denials separately. Portrait slots have empty `evidence_ids`.
+
+| Slot | What it holds | Evidence ID requirement |
+|---|---|---|
+| `presentation.main_symptoms` | Main symptoms as reported | — |
+| `presentation.contradictions` | Conflicting statements in the account | — |
+| `presentation.accompanying_symptoms` | Accompanying symptoms | — |
+| `presentation.current_status` | Current state and timing | — |
+| `treatment.current_plan` | Current treatment plan | — |
+| `treatment.previous_treatment` | Prior treatment | — |
+| `treatment.treatment_effect` | Reported response to treatment | — |
+| `treatment.drug_review` | Recent medication entries and changes | — |
+| `drug_mention.names` | Names from recent use and this question | — |
+| `investigation_view.findings` | Findings present in the input | — |
+| `investigation_view.trends` | Changes across reported tests | — |
+| `history_view.past` | Past history provided in the input | — |
+
+## Medical slots
+
+Stepwise analysis uses personal facts and visible evidence. Only needed slots are revisited. [Open slot map](assets/medical-slots.svg)
+
+ID means a visible evidence identifier. The two set_id fields require a label ID. These rules apply to ordinary entries. Host-defined skip messages are handled separately. The spelling `clinical.drug_indentity` matches the code.
+
+| Slot | What it holds | Evidence ID requirement |
+|---|---|---|
+| `mechanism.symptoms` | Possible origins of the symptoms | ID |
+| `mechanism.system` | Organs or systems involved | ID |
+| `mechanism.process` | Processes linking the findings | ID |
+| `mechanism.basis` | Basic science behind the mechanism | ID |
+| `diagnosis.primary` | Leading hypothesis for clinical review | ID |
+| `diagnosis.differential` | Alternative explanations | ID |
+| `diagnosis.suspected` | Possibilities still unconfirmed | — |
+| `diagnosis.review_notes` | Review notes and open issues | — |
+| `clinical.drug_indentity` | Identity of each drug | — |
+| `clinical.drug_info` | Six label sections and any gaps | set_id |
+| `clinical.drug_guide` | Explanation grounded in the label | set_id |
+| `clinical.guideline_treatment` | Applicable guideline principles | ID |
+| `clinical.frontier` | Recent research and its limits | ID |
+| `summary.self_review` | Checks and corrections before synthesis | — |
+| `summary.disease_principle` | Synthesis of disease mechanisms | ID |
+| `summary.judgment` | Assessment based on the evidence | — |
+| `summary.final_summary` | Answer material for the main loop | — |
+| `summary.if_next` | Next personal fact to ask about | — |
+
 ---
 
 [Project glossary](14-glossary.md) · [Tools and commands](16-tool-reference.md)

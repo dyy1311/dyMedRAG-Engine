@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" viewBox="0 0 880 1405" width="880" height="1405" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title id="title">Six safety sections in one label</title><desc id="desc">Synthetic example. One set_id returns four sections with text and two with no text.</desc>
+<rect x="0" y="0" width="880" height="1405" rx="22" fill="#fbfcfe"/>
+<rect x="0" y="0" width="880" height="138" rx="20" fill="#122c46"/>
+<rect x="0" y="100" width="880" height="38" rx="0" fill="#122c46"/>
+<text x="40" y="36" font-size="16" font-weight="700" fill="#93e3d1" data-fit="790" text-anchor="start">MEDIRAG    /    ONE QUERY</text>
+<text x="840" y="38" font-size="20" font-weight="700" fill="#93e3d1" data-fit="120" text-anchor="end">05   /   07</text>
+<text x="40" y="78" font-size="32" font-weight="700" fill="#ffffff" data-fit="790" text-anchor="start">Six safety sections in one label</text>
+<text x="40" y="114" font-size="18" font-weight="400" fill="#e0edff" data-fit="790" text-anchor="start">Synthetic example. One set_id returns four sections with text and two with no text.</text>
+<rect x="40" y="166" width="800" height="121" rx="14" fill="#e9f3ff"/>
+<text x="64" y="196" font-size="15" font-weight="700" fill="#14579a" data-fit="790" text-anchor="start">LOOKUP  /  LOCAL L2 LABEL DATABASE</text>
+<text x="64" y="236" font-size="25" font-weight="700" fill="#122c46" data-fit="740" text-anchor="start" font-family="DejaVu Sans Mono, monospace">set_id  +  section_type</text>
+<text x="64" y="267" font-size="18" font-weight="400" fill="#243e58" data-fit="790" text-anchor="start">Read each section separately. Join nonempty text in ordinal order.</text>
+<path d="M440 287V305 M240 305H640 M240 305V324 M640 305V324" stroke="#537798" stroke-width="2.4" fill="none"/><path d="M234 320h12l-6 9z M634 320h12l-6 9z" fill="#537798"/>
+<g id="boxed_warning" data-field="boxed_warning" data-status="missing" transform="translate(40,331)">
+<rect x="0" y="0" width="390" height="198" rx="14" fill="#eaf0f6"/>
+<rect x="1" y="1" width="388" height="196" rx="13" fill="#ffffff"/>
+<rect x="18" y="16" width="46" height="32" rx="8" fill="#122c46"/>
+<text x="41" y="38" font-size="17" font-weight="700" fill="#ffffff" data-fit="40" text-anchor="middle">01</text>
+<rect x="177" y="16" width="195" height="32" rx="16" fill="#fff2da"/>
+<text x="274" y="38" font-size="15" font-weight="700" fill="#975214" data-fit="182" text-anchor="middle">missing   ·   No text</text>
+<text x="19" y="86" font-size="23" font-weight="700" fill="#122c46" data-fit="352" text-anchor="start">Boxed warning</text>
+<text x="19" y="116" font-size="16" font-weight="500" fill="#14579a" data-fit="352" text-anchor="start" font-family="DejaVu Sans Mono, monospace">boxed_warning</text>
+<text x="19" y="151" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">Highlights major risks such as death or</text>
+<text x="19" y="176" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">serious injury. Not all labels have a box.</text>
+</g>
+<g id="contraindications" data-field="contraindications" data-status="ok" transform="translate(450,331)">
+<rect x="0" y="0" width="390" height="198" rx="14" fill="#eaf0f6"/>
+<rect x="1" y="1" width="388" height="196" rx="13" fill="#ffffff"/>
+<rect x="18" y="16" width="46" height="32" rx="8" fill="#122c46"/>
+<text x="41" y="38" font-size="17" font-weight="700" fill="#ffffff" data-fit="40" text-anchor="middle">02</text>
+<rect x="177" y="16" width="195" height="32" rx="16" fill="#dff5eb"/>
+<text x="274" y="38" font-size="15" font-weight="700" fill="#006b62" data-fit="182" text-anchor="middle">ok   ·   Text found</text>
+<text x="19" y="86" font-size="23" font-weight="700" fill="#122c46" data-fit="352" text-anchor="start">Contraindications</text>
+<text x="19" y="116" font-size="16" font-weight="500" fill="#14579a" data-fit="352" text-anchor="start" font-family="DejaVu Sans Mono, monospace">contraindications</text>
+<text x="19" y="151" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">Specifies when the product must not</text>
+<text x="19" y="176" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">be used. Check each stated condition.</text>
+</g>
+<g id="warnings_and_cautions" data-field="warnings_and_cautions" data-status="ok" transform="translate(40,549)">
+<rect x="0" y="0" width="390" height="198" rx="14" fill="#eaf0f6"/>
+<rect x="1" y="1" width="388" height="196" rx="13" fill="#ffffff"/>
+<rect x="18" y="16" width="46" height="32" rx="8" fill="#122c46"/>
+<text x="41" y="38" font-size="17" font-weight="700" fill="#ffffff" data-fit="40" text-anchor="middle">03</text>
+<rect x="177" y="16" width="195" height="32" rx="16" fill="#dff5eb"/>
+<text x="274" y="38" font-size="15" font-weight="700" fill="#006b62" data-fit="182" text-anchor="middle">ok   ·   Text found</text>
+<text x="19" y="86" font-size="23" font-weight="700" fill="#122c46" data-fit="352" text-anchor="start">Warnings and precautions</text>
+<text x="19" y="116" font-size="16" font-weight="500" fill="#14579a" data-fit="352" text-anchor="start" font-family="DejaVu Sans Mono, monospace">warnings_and_cautions</text>
+<text x="19" y="151" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">Describes risks and how to monitor or</text>
+<text x="19" y="176" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">limit them. A precaution is not a ban.</text>
+</g>
+<g id="adverse_reactions" data-field="adverse_reactions" data-status="ok" transform="translate(450,549)">
+<rect x="0" y="0" width="390" height="198" rx="14" fill="#eaf0f6"/>
+<rect x="1" y="1" width="388" height="196" rx="13" fill="#ffffff"/>
+<rect x="18" y="16" width="46" height="32" rx="8" fill="#122c46"/>
+<text x="41" y="38" font-size="17" font-weight="700" fill="#ffffff" data-fit="40" text-anchor="middle">04</text>
+<rect x="177" y="16" width="195" height="32" rx="16" fill="#dff5eb"/>
+<text x="274" y="38" font-size="15" font-weight="700" fill="#006b62" data-fit="182" text-anchor="middle">ok   ·   Text found</text>
+<text x="19" y="86" font-size="23" font-weight="700" fill="#122c46" data-fit="352" text-anchor="start">Adverse reactions</text>
+<text x="19" y="116" font-size="16" font-weight="500" fill="#14579a" data-fit="352" text-anchor="start" font-family="DejaVu Sans Mono, monospace">adverse_reactions</text>
+<text x="19" y="151" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">Reports reactions and available rates.</text>
+<text x="19" y="176" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">A list alone cannot prove individual cause.</text>
+</g>
+<g id="drug_interactions" data-field="drug_interactions" data-status="missing" transform="translate(40,767)">
+<rect x="0" y="0" width="390" height="198" rx="14" fill="#eaf0f6"/>
+<rect x="1" y="1" width="388" height="196" rx="13" fill="#ffffff"/>
+<rect x="18" y="16" width="46" height="32" rx="8" fill="#122c46"/>
+<text x="41" y="38" font-size="17" font-weight="700" fill="#ffffff" data-fit="40" text-anchor="middle">05</text>
+<rect x="177" y="16" width="195" height="32" rx="16" fill="#fff2da"/>
+<text x="274" y="38" font-size="15" font-weight="700" fill="#975214" data-fit="182" text-anchor="middle">missing   ·   No text</text>
+<text x="19" y="86" font-size="23" font-weight="700" fill="#122c46" data-fit="352" text-anchor="start">Drug interactions</text>
+<text x="19" y="116" font-size="16" font-weight="500" fill="#14579a" data-fit="352" text-anchor="start" font-family="DejaVu Sans Mono, monospace">drug_interactions</text>
+<text x="19" y="151" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">Describes how combinations may affect</text>
+<text x="19" y="176" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">effects or risks. Absence is not clearance.</text>
+</g>
+<g id="use_in_specific_populations" data-field="use_in_specific_populations" data-status="ok" transform="translate(450,767)">
+<rect x="0" y="0" width="390" height="198" rx="14" fill="#eaf0f6"/>
+<rect x="1" y="1" width="388" height="196" rx="13" fill="#ffffff"/>
+<rect x="18" y="16" width="46" height="32" rx="8" fill="#122c46"/>
+<text x="41" y="38" font-size="17" font-weight="700" fill="#ffffff" data-fit="40" text-anchor="middle">06</text>
+<rect x="177" y="16" width="195" height="32" rx="16" fill="#dff5eb"/>
+<text x="274" y="38" font-size="15" font-weight="700" fill="#006b62" data-fit="182" text-anchor="middle">ok   ·   Text found</text>
+<text x="19" y="86" font-size="23" font-weight="700" fill="#122c46" data-fit="352" text-anchor="start">Use in specific populations</text>
+<text x="19" y="116" font-size="16" font-weight="500" fill="#14579a" data-fit="352" text-anchor="start" font-family="DejaVu Sans Mono, monospace">use_in_specific_populations</text>
+<text x="19" y="151" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">Covers pregnancy, lactation and age</text>
+<text x="19" y="176" font-size="17" font-weight="400" fill="#243e58" data-fit="352" text-anchor="start">groups. Check where evidence is limited.</text>
+</g>
+<text x="40" y="1021" font-size="25" font-weight="700" fill="#122c46" data-fit="790" text-anchor="start">How to read this result</text>
+<rect x="40" y="1042" width="390" height="132" rx="13" fill="#e6f7f2"/>
+<text x="58" y="1080" font-size="21" font-weight="700" fill="#006b62" data-fit="352" text-anchor="start">4 sections with text</text>
+<text x="58" y="1115" font-size="17" font-weight="400" fill="#122c46" data-fit="352" text-anchor="start">Keep the label ID and source text.</text>
+<text x="58" y="1144" font-size="17" font-weight="400" fill="#122c46" data-fit="352" text-anchor="start">Verify the version and context.</text>
+<rect x="450" y="1042" width="390" height="132" rx="13" fill="#fff3df"/>
+<text x="468" y="1080" font-size="21" font-weight="700" fill="#975214" data-fit="352" text-anchor="start">2 sections without text</text>
+<text x="468" y="1115" font-size="17" font-weight="400" fill="#122c46" data-fit="352" text-anchor="start">Boxed warning and interactions are missing.</text>
+<text x="468" y="1144" font-size="17" font-weight="400" fill="#122c46" data-fit="352" text-anchor="start">Neither risk can be ruled out.</text>
+<rect x="40" y="1198" width="800" height="115" rx="14" fill="#122c46"/>
+<text x="62" y="1235" font-size="21" font-weight="700" fill="#93e3d1" data-fit="790" text-anchor="start">First confirm that the lookup ran</text>
+<text x="62" y="1267" font-size="18" font-weight="400" fill="#ffffff" data-fit="750" text-anchor="start">Check for disabled L2, an unresolved name or a missing local database.</text>
+<text x="62" y="1295" font-size="18" font-weight="400" fill="#ffffff" data-fit="750" text-anchor="start">A missing section is meaningful only in the context of a completed lookup.</text>
+<rect x="40" y="1345" width="800" height="1" rx="0" fill="#ccd8e3"/>
+<text x="40" y="1379" font-size="16" font-weight="500" fill="#425975" data-fit="790" text-anchor="start">Sections follow project field order. This illustration does not describe a real product.</text>
+</svg>

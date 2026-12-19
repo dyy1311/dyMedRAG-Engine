@@ -101,6 +101,54 @@
 | trackers | erection_log | spectrum erectile_dysfunction |
 | trackers | intercourse_log | spectrum erectile_dysfunction, premature_ejaculation, male_infertility |
 
+## 画像链槽位
+
+原话、可用的个人资料和上轮画像共同提供事实。画像链不检索教材。 [查看槽位图](assets/portrait-slots.svg)
+
+本轮没有新事实时，`keep` 沿用上轮内容。材料缺失时写“未提供”，不要改成否认。画像槽的 `evidence_ids` 为空。
+
+| 槽位 | 记录内容 | 证据编号要求 |
+|---|---|---|
+| `presentation.main_symptoms` | 本人描述的主要症状 | — |
+| `presentation.contradictions` | 原话中相互矛盾的描述 | — |
+| `presentation.accompanying_symptoms` | 伴随出现的其他症状 | — |
+| `presentation.current_status` | 目前状态及时间限定 | — |
+| `treatment.current_plan` | 当前治疗方案 | — |
+| `treatment.previous_treatment` | 此前接受过的治疗 | — |
+| `treatment.treatment_effect` | 本人报告的治疗效果 | — |
+| `treatment.drug_review` | 近期用药原行及明确的停药等变化 | — |
+| `drug_mention.names` | 近期用药及本轮识别出的药名集合 | — |
+| `investigation_view.findings` | 材料中已有的检查发现 | — |
+| `investigation_view.trends` | 多次检查反映的变化趋势 | — |
+| `history_view.past` | 材料提供的既往病史 | — |
+
+## 医学链槽位
+
+使用本轮画像和可见证据。下列顺序对应分步分析，不代表每轮都会重填全部槽位。 [查看槽位图](assets/medical-slots.svg)
+
+下表的 ID 指本轮可见证据编号。标有 set_id 的两项还需包含说明书编号。规则适用于正常填入的内容，程序指定的跳过文本另行处理。字段名 `clinical.drug_indentity` 保留项目的实际拼写。
+
+| 槽位 | 记录内容 | 证据编号要求 |
+|---|---|---|
+| `mechanism.symptoms` | 从症状定位可能的病理生理起点 | ID |
+| `mechanism.system` | 涉及的器官或系统 | ID |
+| `mechanism.process` | 连接表现的变化过程 | ID |
+| `mechanism.basis` | 解释机制的基础医学依据 | ID |
+| `diagnosis.primary` | 主要工作假设，仍需医师确认 | ID |
+| `diagnosis.differential` | 需要鉴别的其他解释 | ID |
+| `diagnosis.suspected` | 仍待核实的可能性 | — |
+| `diagnosis.review_notes` | 复核发现与疑点 | — |
+| `clinical.drug_indentity` | 逐药核对药品身份 | — |
+| `clinical.drug_info` | 说明书六段及缺失项 | set_id |
+| `clinical.drug_guide` | 结合说明书解释原因 | set_id |
+| `clinical.guideline_treatment` | 适用的指南治疗原则 | ID |
+| `clinical.frontier` | 前沿研究及证据局限 | ID |
+| `summary.self_review` | 汇总前检查并提出修正 | — |
+| `summary.disease_principle` | 综合全链解释疾病原理 | ID |
+| `summary.judgment` | 结合证据形成的综合判断 | — |
+| `summary.final_summary` | 交给主循环的回答材料 | — |
+| `summary.if_next` | 下一条需要追问的个人事实 | — |
+
 ---
 
 [项目词典](14-glossary.md) · [工具与命令](16-tool-reference.md)

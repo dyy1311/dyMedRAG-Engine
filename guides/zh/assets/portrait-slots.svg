@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh" viewBox="0 0 880 1405" width="880" height="1405" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title id="title">画像链 · 12 个个人事实槽位</title><desc id="desc">原话、可用的个人资料和上轮画像共同提供事实。画像链不检索教材。</desc>
+<rect x="0" y="0" width="880" height="1405" rx="22" fill="#fbfcfe"/>
+<rect x="0" y="0" width="880" height="138" rx="20" fill="#122c46"/>
+<rect x="0" y="100" width="880" height="38" rx="0" fill="#122c46"/>
+<text x="40" y="36" font-size="16" font-weight="700" fill="#93e3d1" data-fit="798">MEDIRAG    /    一次查询</text>
+<text x="753" y="38" font-size="20" font-weight="700" fill="#93e3d1" data-fit="100">06   /   07</text>
+<text x="40" y="78" font-size="32" font-weight="700" fill="#fff" data-fit="798">画像链 · 12 个个人事实槽位</text>
+<text x="40" y="114" font-size="18" font-weight="400" fill="#e0edff" data-fit="798">原话、可用的个人资料和上轮画像共同提供事实。画像链不检索教材。</text>
+<rect x="40" y="166" width="800" height="41" rx="9" fill="#e6f7f2"/>
+<text x="58" y="193" font-size="19" font-weight="700" fill="#006b62" data-fit="752">01   症状与现状</text>
+<g data-slot="presentation.main_symptoms" data-evidence="none">
+<text x="55" y="243.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">presentation.main_symptoms</text>
+<text x="412" y="243.0" font-size="17" font-weight="400" fill="#25415d" data-fit="410">本人描述的主要症状</text>
+<rect x="52" y="266" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="presentation.contradictions" data-evidence="none">
+<text x="55" y="303.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">presentation.contradictions</text>
+<text x="412" y="303.0" font-size="17" font-weight="400" fill="#25415d" data-fit="410">原话中相互矛盾的描述</text>
+<rect x="52" y="326" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="presentation.accompanying_symptoms" data-evidence="none">
+<text x="55" y="363.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">presentation.accompanying_symptoms</text>
+<text x="412" y="363.0" font-size="17" font-weight="400" fill="#25415d" data-fit="410">伴随出现的其他症状</text>
+<rect x="52" y="386" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="presentation.current_status" data-evidence="none">
+<text x="55" y="423.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">presentation.current_status</text>
+<text x="412" y="423.0" font-size="17" font-weight="400" fill="#25415d" data-fit="410">目前状态及时间限定</text>
+<rect x="52" y="446" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="461" width="800" height="41" rx="9" fill="#e6f7f2"/>
+<text x="58" y="488" font-size="19" font-weight="700" fill="#006b62" data-fit="752">02   治疗与实际用药</text>
+<g data-slot="treatment.current_plan" data-evidence="none">
+<text x="55" y="538.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">treatment.current_plan</text>
+<text x="412" y="538.0" font-size="17" font-weight="400" fill="#25415d" data-fit="410">当前治疗方案</text>
+<rect x="52" y="561" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="treatment.previous_treatment" data-evidence="none">
+<text x="55" y="598.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">treatment.previous_treatment</text>
+<text x="412" y="598.0" font-size="17" font-weight="400" fill="#25415d" data-fit="410">此前接受过的治疗</text>
+<rect x="52" y="621" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="treatment.treatment_effect" data-evidence="none">
+<text x="55" y="658.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">treatment.treatment_effect</text>
+<text x="412" y="658.0" font-size="17" font-weight="400" fill="#25415d" data-fit="410">本人报告的治疗效果</text>
+<rect x="52" y="681" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="treatment.drug_review" data-evidence="none">
+<text x="55" y="718.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">treatment.drug_review</text>
+<text x="412" y="718.0" font-size="17" font-weight="400" fill="#25415d" data-fit="410">近期用药原行及明确的停药等变化</text>
+<rect x="52" y="741" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="756" width="800" height="41" rx="9" fill="#fff1dc"/>
+<text x="58" y="783" font-size="19" font-weight="700" fill="#975214" data-fit="752">03   药名提及</text>
+<g data-slot="drug_mention.names" data-evidence="none">
+<text x="55" y="833.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">drug_mention.names</text>
+<text x="412" y="833.0" font-size="17" font-weight="400" fill="#25415d" data-fit="410">近期用药及本轮识别出的药名集合</text>
+<rect x="52" y="856" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="871" width="800" height="41" rx="9" fill="#e6f7f2"/>
+<text x="58" y="898" font-size="19" font-weight="700" fill="#006b62" data-fit="752">04   检查资料</text>
+<g data-slot="investigation_view.findings" data-evidence="none">
+<text x="55" y="948.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">investigation_view.findings</text>
+<text x="412" y="948.0" font-size="17" font-weight="400" fill="#25415d" data-fit="410">材料中已有的检查发现</text>
+<rect x="52" y="971" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<g data-slot="investigation_view.trends" data-evidence="none">
+<text x="55" y="1008.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">investigation_view.trends</text>
+<text x="412" y="1008.0" font-size="17" font-weight="400" fill="#25415d" data-fit="410">多次检查反映的变化趋势</text>
+<rect x="52" y="1031" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="1046" width="800" height="41" rx="9" fill="#e6f7f2"/>
+<text x="58" y="1073" font-size="19" font-weight="700" fill="#006b62" data-fit="752">05   既往情况</text>
+<g data-slot="history_view.past" data-evidence="none">
+<text x="55" y="1123.0" font-size="16" font-weight="500" fill="#122c46" data-fit="345" font-family="DejaVu Sans Mono, monospace">history_view.past</text>
+<text x="412" y="1123.0" font-size="17" font-weight="400" fill="#25415d" data-fit="410">材料提供的既往病史</text>
+<rect x="52" y="1146" width="776" height="1" rx="0" fill="#dce5eb"/>
+</g>
+<rect x="40" y="1222" width="800" height="142" rx="13" fill="#122c46"/>
+<text x="62" y="1260" font-size="21" font-weight="700" fill="#93e3d1" data-fit="798">如何处理沿用和缺失？</text>
+<text x="62" y="1298" font-size="18" font-weight="400" fill="#fff" data-fit="750">keep 沿用上轮内容。“未提供”不等于明确否认。个人事实不附检索证据编号。</text>
+<text x="62" y="1333" font-size="18" font-weight="400" fill="#fff" data-fit="750">这 12 项属于会话画像。修改固定档案仍须用户确认。</text>
+</svg>
