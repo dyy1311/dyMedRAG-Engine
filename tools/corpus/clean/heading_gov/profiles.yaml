@@ -1,0 +1,43 @@
+patterns:
+  boiler: (?i)^(Learning Objectives?|Chapter Objectives?|Learning Activities?|Learning Outcomes?|External Website|Report
+    an Error|Check Your Understanding|Chapter Outline|Key Terms|Chapter Summary|Chapter Review|Review Questions|Suggested
+    Reading|Critical Thinking Questions|References|Answer Key|Index|Appendix|Preface|PREFACE|Acknowledgments?|About
+    the Author.*|About the Contributors|openstax\s*Stick!|Study where you want|Clinical Safety and Procedures|SAFETY
+    ALERT|SPECIAL CONSIDERATIONS|ANSWER KEY)
+  cn_boiler: ^(本节数字资源|本节目标测试|本章小结|本篇思维导图|学习目标|思考题|插入框)
+  connection: (?i)^(?:(?:clinical |evolution |career |visual |everyday )?connection|link to learning)
+  drop_box: (?i)^(chapter outline|interactive link( questions)?|key terms|glossary|image descriptions|review questions|critical
+    thinking questions|references|suggested reading|index|answer key|exercises?|practice problems|detailed licensing|about
+    the authors?|about the contributors?|table\s+\d+\.\d+|figure\s+\d+\.\d+)\s*$
+  drop_head: (?i)^(learning objectives?|learning outcomes?|chapter objectives?)\s*$
+  content_box: (?i)^(clinical (tip|focus)|client teaching guidelines|fda black box warning|unfolding case study|disease
+    profile|case in point|micro connections?|disorders? of the( .{0,60})?|aging and the( .{0,60})?|trending today|homeostatic
+    imbalances?|life-?stage context|safety alert|special considerations|nursing care plans?|therapeutic procedures|memory
+    anchor|learning activit(y|ies)|common laboratory and diagnostic tests|medical interventions?|nursing interventions?|interventions?|.{0,20}\s?connection)\s*(?:\.{2,}|…)?\s*$
+defaults:
+  priority: secondary
+  default: by_original
+  toc:
+    enabled: true
+    levels:
+    - - ^(绪\s*论|引\s*言)$
+      - 1
+    - - ^第\s*[一二三四五六七八九十百零〇\d]+\s*[篇章]
+      - 1
+    - - ^(上|下|中)篇
+      - 1
+    - - ^第\s*[一二三四五六七八九十百零〇\d]+\s*节
+      - 2
+    - - ^[一二三四五六七八九十]{1,3}、
+      - 3
+    - - ^（[一二三四五六七八九十]{1,3}）
+      - 3
+    - - ^\d+\.\d+\.\d+
+      - 3
+    - - ^\d+\.\d+\s
+      - 2
+    - - ^(CHAPTER|Chapter|UNIT|Unit|PART|Part)\s+\d+
+      - 1
+    - - ^\d+\.\s
+      - 1
+books: {}

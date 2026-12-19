@@ -1,0 +1,148 @@
+runtime:
+  profile: cloud
+  providers:
+    embedding:
+      provider: cloud
+      model: qwen3-vl-embedding
+      dim: 1024
+      base_url: ''
+      api_key_env: DASHSCOPE_API_KEY_FOR_MEDIRAG
+    embedding_baseline:
+      provider: cloud
+      model: BAAI/bge-m3
+      dim: 1024
+      base_url: ''
+      api_key_env: MEDIRAG_EMBED_KEY
+    rerank:
+      provider: cloud
+      model: qwen3.7-text-rerank
+      base_url: ''
+      api_key_env: DASHSCOPE_API_KEY_FOR_MEDIRAG
+    llm_wiki:
+      provider: cloud
+      model: deepseek-flash
+      base_url: https://api.deepseek.com
+      api_key_env: DEEPSEEK_API_KEY_FOR_MEDIRAG
+    llm:
+      provider: cloud
+      model: deepseek-flash
+      base_url: https://api.deepseek.com
+      api_key_env: DEEPSEEK_API_KEY_FOR_MEDIRAG
+    llm_final:
+      provider: cloud
+      model: deepseek-v4-pro
+      base_url: https://api.deepseek.com
+      api_key_env: DEEPSEEK_API_KEY_FOR_MEDIRAG
+    llm_for_thought_chain:
+      provider: cloud
+      model: deepseek-flash
+      base_url: https://api.deepseek.com
+      api_key_env: DEEPSEEK_API_KEY
+    llm_session_main:
+      provider: cloud
+      model: deepseek-flash
+      base_url: https://api.deepseek.com
+      api_key_env: DEEPSEEK_API_KEY_FOR_MEDIRAG
+    llm_portrait_chain:
+      provider: cloud
+      model: deepseek-flash
+      base_url: https://api.deepseek.com
+      api_key_env: DEEPSEEK_API_KEY_FOR_MEDIRAG
+    llm_analysis_chain:
+      provider: cloud
+      model: deepseek-flash
+      base_url: https://api.deepseek.com
+      api_key_env: DEEPSEEK_API_KEY_FOR_MEDIRAG
+    llm_archive_change:
+      provider: cloud
+      model: deepseek-flash
+      base_url: https://api.deepseek.com
+      api_key_env: DEEPSEEK_API_KEY_FOR_MEDIRAG
+    parser:
+      provider: local
+      engine: mineru
+    vector_store:
+      provider: local
+      url: http://127.0.0.1:6333
+  contracts:
+    embedding_dim: 1024
+    embedding_normalize: l2
+    embedding_distance: cosine
+    max_context_tokens: 8192
+    timeout_sec: 30
+    max_retries: 2
+    retry_backoff_sec: 1.5
+    max_batch_size: 32
+  audit:
+    enforce_cloud_fields: false
+    cloud_forbidden_fields:
+    - slots
+    - patient
+    - age
+    - sex
+    - labs
+    - bmi
+    - free_text_diagnosis
+    - identity
+    - pe
+    - current
+    - trackers
+    - age_band
+    - timezone
+    - at
+    - value
+    - note
+    - height_cm
+    - weight_kg
+    - vision_left
+    - vision_right
+    - hearing_left
+    - hearing_right
+    - left_upper_muscle_strength
+    - right_upper_muscle_strength
+    - left_lower_muscle_strength
+    - right_lower_muscle_strength
+    - skin
+    - pe_other
+    - past_history
+    - personal_history
+    - disclosed_symptoms
+    - past_meds
+    - surgery
+    - major_disease_treatment
+    - chief_complaint
+    - recent_meds
+    - allergies
+    - diagnosis_anchor
+    - history
+    - investigations
+    - laboratory
+    - imaging
+    - ancillary
+    - pathology
+    - glucose_log
+    - bp_log
+    - dyspnea_cough_sputum_log
+    - angina_log
+    - ejaculation_time_log
+    - erection_log
+    - intercourse_log
+    allowed_cloud_fields:
+    - question
+    - descriptors
+    - evidence
+    log_payload_hashes_only: true
+  fallback:
+    on_timeout: error
+    on_rate_limit: error
+    on_provider_error: error
+  logging:
+    event_fields:
+    - capability
+    - provider
+    - model
+    - latency_ms
+    - retries
+    - degraded
+    - payload_hash
+    store_raw_text: false

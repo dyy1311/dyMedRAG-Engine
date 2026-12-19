@@ -1,0 +1,1 @@
+"""wiki 目录树披露。禁止在 tools/retrieval 内复制本包。"""

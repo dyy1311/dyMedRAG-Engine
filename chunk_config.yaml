@@ -1,0 +1,97 @@
+version: 1
+paths:
+  chunk_root: ./chunk
+  segment_dir: segment
+  manifests_dir: manifests
+  reports_dir: reports
+source:
+  excluded_groups:
+  - l4_statpearls
+  excluded_layers:
+  - L2
+  - L3
+  - L5
+  - L6
+segment:
+  repeat_n: 8
+  toc_min_lines: 5
+  header_meta_lines: 9
+  cover_candidate_ratio: 0.05
+  cover_max_lines: 300
+  cover_max_block_lines: 120
+  cover_min_markers: 2
+  rule_confidence: 1.0
+  exclude_body_dir: pro_doc
+qa:
+  q11_noise_max: 0.005
+  q11_repeat_max: 0.005
+  q11_page_number_max: 0.002
+  q12_sample_n: 10
+  q16_mislabel_max: 0.07
+  q16_offtopic_max: 0.22
+  q16_offtopic_hard_max: 0.1
+  still_unknown_gate: false
+  exit_seed: 20261031
+  exit_l1_l4_per_group: 8
+  exit_l5_l6_per_group: 16
+  exit_l1_l4_max: 0.1
+  exit_l5_l6_max: 0.05
+body_review:
+  shorttext_max_chars: 1000
+  longtext_per_region: 5
+  context_lines: 2
+  batch_units_min: 8
+  batch_units_max: 16
+  body_reclassify_max: 0.15
+  body_reclassify_max_overrides: {}
+  expansion_targets:
+  - off_topic
+  - exercise
+  - references
+  - boilerplate
+  - preface
+  - contributors
+  - back_matter
+  expansion_per_work: 6
+  expansion_max_rounds: 2
+  expansion_pool_limit: 5000
+  guard_per_type: 5
+  guard_harm_max: 0.05
+  unknown_max_window_chars: 6000
+  unknown_context_lines: 2
+  unknown_join_gap: 3
+l5_6:
+  rules:
+    rule_confidence: 1.0
+    header_max_lines: 12
+    heading_max_chars: 80
+    heading_next_min_chars: 100
+    heading_lookahead: 5
+    decl_short_max_chars: 120
+    decl_tail_ratio: 0.5
+    legend_max_chars: 400
+  qa:
+    body_sample_per_doc: 12
+    body_sample_seed: 20261029
+    expansion_targets:
+    - off_topic
+    - boilerplate
+    - references
+    expansion_per_work: 6
+    expansion_max_rounds: 2
+    expansion_pool_limit: 5000
+    body_reclassify_max: 0.15
+    context_lines: 2
+    batch_units_min: 8
+    batch_units_max: 16
+    guard_per_type: 3
+    unknown_max_window_chars: 6000
+    unknown_context_lines: 2
+    unknown_join_gap: 3
+run:
+  archive_keep: 3
+  manifest_lock_timeout_s: 5
+reports:
+  paths:
+    qa: reports/qa_{run_id}.json
+    integrity: reports/integrity_{run_id}.json

@@ -1,0 +1,439 @@
+update_cycle:
+  l1: 180d
+  l2: 14d
+  l3: yearly
+  l4: monthly
+  l5: quarterly
+  l6: weekly
+patrol:
+  hash_mode: quick
+  completeness_check: false
+  remind_ahead_days: 3
+  enabled_checks:
+  - inbox
+  - integrity
+  - license
+  - tags
+  - cycles
+disease_spectra:
+- hypertension
+- diabetes
+- stroke
+- male_infertility
+- erectile_dysfunction
+- prostatic_hyperplasia
+- premature_ejaculation
+- varicocele
+- coronary_artery_disease
+- copd
+mesh_terms_path: corpus/terminology/mesh/mesh_terms.jsonl
+tier_thresholds:
+  tier4_abstract_hits: 5
+  tier5_body_hits: 10
+  tier6_total_hits: 10
+  inclusion_tier: 5
+quota:
+  default: 20
+  overrides:
+    hypertension: 30
+    diabetes: 30
+tie_break_order:
+- hit_counts
+- spectrum_order
+journals:
+  whitelist_tier_a:
+  - New England Journal of Medicine
+  - The Lancet
+  - Lancet
+  - Lancet Oncology
+  - Lancet Neurology
+  - Lancet Diabetes & Endocrinology
+  - Lancet Global Health
+  - JAMA
+  - BMJ
+  - Nature Medicine
+  - Nature Reviews Cardiology
+  - Nature Reviews Endocrinology
+  - Cell
+  - Cell Metabolism
+  - Circulation
+  - European Heart Journal
+  - Journal of the American College of Cardiology
+  - JACC
+  - Annals of Internal Medicine
+  - Diabetes Care
+  - Journal of Clinical Investigation
+  - Circulation Research
+  - European Urology
+  whitelist_tier_b:
+  - Stroke
+  - Hypertension
+  - Journal of Hypertension
+  - International Journal of Stroke
+  - Cerebrovascular Diseases
+  - Diabetes
+  - Diabetologia
+  - Journal of Urology
+  - BJU International
+  - Urology
+  - Andrology
+  - Asian Journal of Andrology
+  - Journal of Sexual Medicine
+  - Sexual Medicine
+  - Fertility and Sterility
+  - Human Reproduction
+  blacklist: []
+  if_range: null
+fetch:
+  l5_years_window: 5
+  l6_years_window: 2
+  l6_incremental_days: 7
+  recall_candidate_base: 50
+  recall_candidate_htn_dm: 75
+  recall_levels:
+  - title_kw
+  - abstract
+  - fulltext
+  l5_pub_types:
+  - Review
+  - Randomized Controlled Trial
+  min_body_chars: 200
+  request_interval_sec: 0.5
+  search_page_size: 50
+  http_defaults:
+    timeout: 60
+    retries: 3
+    backoff: 1.5
+    user_agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
+  profiles:
+    patholines:
+      book_title: Patholines
+      license: CC BY 4.0
+      allowed_domains:
+      - patholines.org
+      chapter_pattern: ^/(Autopsy|Skin|Soft_tissues|Brain|Oral|Thyroid|Esophagus|Heart|Breast|Lungs|Lymph_nodes|Liver|Gallbladder|Appendix|Gastrointestinal_canal|Adrenals|Kidneys|Male_reproductive_system|Female_reproductive_system|Cornea|Nasal_cavity_and_paranasal_sinuses|Parathyroid_glands|Urinary_bladder|Digit|Bone|Bone_marrow|Pituitary|Peritoneal_fluid|Cerebrospinal_fluid|Salivary_glands)/?$
+      content_selector: div.mw-parser-output
+      title_selector: h1
+      delay: 1.0
+      max_pages: 40
+      min_chars: 200
+    openstax_biology_2e:
+      book_title: Biology 2e
+      license: CC BY 4.0
+      allowed_domains:
+      - openstax.org
+      chapter_pattern: ^/books/biology-2e/pages/[0-9]+-
+      content_selector: main.page-content
+      title_selector: h1
+      delay: 0.8
+      max_pages: 60
+      min_chars: 200
+cleaning:
+  statpearls_clean_flags:
+    ingest:
+      drop_figures: true
+      drop_references: true
+      clean_inline_citations: true
+    fallback:
+      drop_figures: true
+      drop_references: false
+      clean_inline_citations: false
+qa:
+  pass_threshold: 0.995
+  noise_ratio_max: 0.0005
+  sample:
+    anomaly: 5
+    strata: 3
+    random: 5
+license:
+  accepted:
+  - CC BY (PMC OA)
+  - CC BY 4.0
+  - CC BY 3.0
+  - CC BY-SA 4.0
+  - CC BY-SA
+  - CC BY-NC 4.0
+  - CC BY-NC-SA 4.0
+  - CC BY-NC-ND 4.0
+  - Public Domain
+  - CC0 1.0
+  - U.S. Government Work
+  - WHO ICD License
+  - EAU License
+  - MSF Free Distribution
+  - unknown
+  - All Rights Reserved
+  - Unspecified in Source
+  - CC BY 4.0 / CC BY-NC-SA 4.0 (mixed)
+  review_required:
+  - Unspecified in Source
+  - CC BY 4.0 / CC BY-NC-SA 4.0 (mixed)
+  demo_enabled: true
+  require_source_url: true
+structure:
+  corpus_root: ./corpus
+  state_dirs:
+  - raw
+  - parsed
+  - cleaned
+  - quality
+  - ingest
+  - archive
+  inbox_dir: _inbox
+  exempt_dir: literature_exempt
+  manifest: docs/MANIFEST.json
+  paths:
+    l1_anatomy_raw: raw/l1_anatomy
+    l1_anatomy_parsed: parsed/l1_anatomy
+    l1_anatomy_ingest: ingest/l1_anatomy
+    l1_microbiology_raw: raw/l1_microbiology
+    l1_microbiology_parsed: parsed/l1_microbiology
+    l1_microbiology_ingest: ingest/l1_microbiology
+    l1_pathology_raw: raw/l1_pathology
+    l1_pathology_parsed: parsed/l1_pathology
+    l1_pathology_ingest: ingest/l1_pathology
+    l1_pathophysiology_raw: raw/l1_pathophysiology
+    l1_pathophysiology_parsed: parsed/l1_pathophysiology
+    l1_pathophysiology_ingest: ingest/l1_pathophysiology
+    l1_pharmacology_raw: raw/l1_pharmacology
+    l1_pharmacology_parsed: parsed/l1_pharmacology
+    l1_pharmacology_ingest: ingest/l1_pharmacology
+    l1_physiology_raw: raw/l1_physiology
+    l1_physiology_parsed: parsed/l1_physiology
+    l1_physiology_ingest: ingest/l1_physiology
+    l1_biochemistry: ingest/l1_biochemistry
+    l1_cell_biology: ingest/l1_cell_biology
+    l1_immunology_raw: raw/l1_immunology
+    l1_immunology_parsed: parsed/l1_immunology
+    l1_immunology_ingest: ingest/l1_immunology
+    l1_biostatistics_raw: raw/l1_biostatistics
+    l1_biostatistics_parsed: parsed/l1_biostatistics
+    l1_biostatistics_ingest: ingest/l1_biostatistics
+    l1_nutrition_raw: raw/l1_nutrition
+    l1_nutrition_parsed: parsed/l1_nutrition
+    l1_nutrition_ingest: ingest/l1_nutrition
+    l1_neuroscience_raw: raw/l1_neuroscience
+    l1_neuroscience_parsed: parsed/l1_neuroscience
+    l1_neuroscience_ingest: ingest/l1_neuroscience
+    l1_histology_raw: raw/l1_histology
+    l1_histology_parsed: parsed/l1_histology
+    l1_histology_ingest: ingest/l1_histology
+    l1_genetics_raw: raw/l1_genetics
+    l1_genetics_parsed: parsed/l1_genetics
+    l1_genetics_ingest: ingest/l1_genetics
+    l1_biostatistics: ingest/l1_biostatistics
+    l1_nutrition: ingest/l1_nutrition
+    l1_neuroscience: ingest/l1_neuroscience
+    l1_behavioral_medicine: ingest/l1_behavioral_medicine
+    l1_geriatrics: ingest/l1_geriatrics
+    l1_imaging_anatomy: ingest/l1_imaging_anatomy
+    l2_spl: raw/l2_spl
+    l3_terminology: ingest/l3_terminology
+    l3_mesh: ingest/l3_terminology/mesh
+    l3_icd11: ingest/l3_terminology/icd11
+    l3_umls: ingest/l3_terminology/umls
+    l3_wikidata_raw: raw/l3_terminology/wikidata
+    l3_wikidata: ingest/l3_terminology/wikidata
+    l3_hpo_raw: raw/l3_terminology/hpo
+    l3_hpo: ingest/l3_terminology/hpo
+    l4_guidelines_ingest: ingest/l4_guidelines
+    l4_guidelines_raw: raw/l4_guidelines
+    l4_clinical_textbook_raw: raw/l4_clinical_textbook
+    l4_clinical_textbook_parsed: parsed/l4_clinical_textbook
+    l4_clinical_textbook_cleaned: cleaned/l4_clinical_textbook
+    l4_clinical_textbook_ingest: ingest/l4_clinical_textbook
+    l4_statpearls_raw: raw/l4_statpearls
+    l4_statpearls_clean: cleaned/l4_statpearls
+    l4_statpearls_ingest: ingest/l4_statpearls
+    l5_literature: ingest/l5_literature
+    l6_literature: ingest/l6_literature
+    l5_archive: archive/l5_literature
+    l6_archive: archive/l6_literature
+  corpus_id_source_codes:
+    L1: TEX
+    L2: SPL
+    L3:
+    - MESH
+    - ICD
+    - WD
+    - HPO
+    L4:
+    - SP
+    - GDL
+    - CTB
+    L5: LIT
+    L6: LIT
+  manifest_filename_convention:
+    layer: _manifest.jsonl
+    archive: archive_manifest.jsonl
+    lifecycle: lifecycle_index.jsonl
+iterative:
+  factor:
+    journal_rank_enabled: true
+    year_enabled: true
+    study_rank_enabled: true
+    citations_enabled: true
+l2_sections:
+  schema_version: 1
+  manifest_summary_fields:
+  - sections_path
+  - section_count
+  - section_types
+  - section_coverage
+  codes:
+    34066-1: boxed_warning
+    34070-3: contraindications
+    34071-1: warnings_and_cautions
+    34072-9: warnings_and_cautions
+    42232-9: warnings_and_cautions
+    43685-7: warnings_and_cautions
+    34084-4: adverse_reactions
+    34073-7: drug_interactions
+    34074-5: drug_interactions
+    34081-0: use_in_specific_populations
+    42228-7: use_in_specific_populations
+    34080-2: use_in_specific_populations
+    34082-8: use_in_specific_populations
+    34079-4: use_in_specific_populations
+    77290-5: use_in_specific_populations
+    77291-3: use_in_specific_populations
+    88828-9: use_in_specific_populations
+    88829-7: use_in_specific_populations
+    34077-8: use_in_specific_populations
+    34078-6: use_in_specific_populations
+    69759-9: use_in_specific_populations
+    43684-0: use_in_specific_populations
+    34067-9: indications
+    55105-1: indications
+    34068-7: dosage_and_administration
+    43678-2: dosage_forms_and_strengths
+    34089-3: description
+    55106-9: description
+    51727-6: description
+    34069-5: how_supplied
+    44425-7: how_supplied
+    34090-1: clinical_pharmacology
+    43679-0: clinical_pharmacology
+    43681-6: clinical_pharmacology
+    43682-4: clinical_pharmacology
+    49489-8: clinical_pharmacology
+    66106-6: clinical_pharmacology
+    88830-5: clinical_pharmacology
+    34092-7: clinical_studies
+    90374-0: clinical_studies
+    90375-7: clinical_studies
+    34083-6: nonclinical_toxicology
+    34091-9: nonclinical_toxicology
+    43680-8: nonclinical_toxicology
+    34088-5: overdosage
+    50741-8: overdosage
+    42227-9: drug_abuse_and_dependence
+    34085-1: drug_abuse_and_dependence
+    34086-9: drug_abuse_and_dependence
+    34087-7: drug_abuse_and_dependence
+    34076-0: information_for_patients
+    42230-3: information_for_patients
+    42231-1: information_for_patients
+    59845-8: information_for_patients
+    38056-8: information_for_patients
+    88436-1: information_for_patients
+    68498-5: information_for_patients
+    34093-5: references
+    48780-1: administrative
+    48779-3: administrative
+    43683-2: administrative
+    51945-4: package_label
+  title_first_codes:
+  - 42229-5
+  title_patterns:
+  - pattern: ^boxed warning
+    type: boxed_warning
+  - pattern: ^indications?( and usage)?$
+    type: indications
+  - pattern: ^dosage and administration
+    type: dosage_and_administration
+  - pattern: ^dosage forms and strengths$
+    type: dosage_forms_and_strengths
+  - pattern: ^contraindications?$
+    type: contraindications
+  - pattern: ^warnings?( and precautions| and cautions)?$
+    type: warnings_and_cautions
+  - pattern: ^general( precautions)?$
+    type: warnings_and_cautions
+  - pattern: ^adverse reactions?$
+    type: adverse_reactions
+  - pattern: ^drug interactions?$
+    type: drug_interactions
+  - pattern: ^use in specific populations$|^special populations$
+    type: use_in_specific_populations
+  - pattern: ^pediatric use$|^pregnancy$|^nursing mothers$|^lactation$|^geriatric use$
+    type: use_in_specific_populations
+  - pattern: ^renal impairment$|^hepatic impairment$|^labor and delivery$
+    type: use_in_specific_populations
+  - pattern: ^females and males of reproductive potential$|^teratogenic effects$|^nonteratogenic effects$|^risk
+      summary$
+    type: use_in_specific_populations
+  - pattern: ^usage in pregnancy$
+    type: use_in_specific_populations
+  - pattern: ^overdosage
+    type: overdosage
+  - pattern: ^actions?$
+    type: clinical_pharmacology
+  - pattern: ^description$|^active ingredients?$|^inactive ingredients?$
+    type: description
+  - pattern: ^clinical pharmacology|^mechanism of action$|^pharmacokinetics|^pharmacodynamics$
+    type: clinical_pharmacology
+  - pattern: ^microbiology$|^immunogenicity$|^pharmacogenomics$
+    type: clinical_pharmacology
+  - pattern: ^clinical studies$|^clinical trials?$|^clinical trials experience$
+    type: clinical_studies
+  - pattern: ^postmarketing experience$|^post marketing experience$
+    type: clinical_studies
+  - pattern: ^nonclinical toxicology$|^non clinical toxicology$|^carcinogenesis|^animal toxicology
+    type: nonclinical_toxicology
+  - pattern: ^drug abuse and dependence|^controlled substance$|^abuse$|^dependence$
+    type: drug_abuse_and_dependence
+  - pattern: ^how supplied|^storage( and handling)?$
+    type: how_supplied
+  - pattern: ^information for patients|^patient counseling|^patient information|^medication guide|^instructions
+      for use
+    type: information_for_patients
+  - pattern: ^references$
+    type: references
+  - pattern: ^recent major changes?|^full prescribing information contents
+    type: administrative
+  - pattern: ^highlights of prescribing information
+    type: administrative
+  - pattern: ^repackaging information$|^packaging information$|^rx only$
+    type: administrative
+  - pattern: ^package label|^principal display panel
+    type: package_label
+  - pattern: ^virology$
+    type: clinical_pharmacology
+  - pattern: ^active inactive$
+    type: description
+  - pattern: ^precautions$
+    type: warnings_and_cautions
+  - pattern: ^maximum recommended dosages?$
+    type: dosage_and_administration
+  - pattern: ^adults?$|^children$
+    type: dosage_and_administration
+  - pattern: ^metabolism$
+    type: clinical_pharmacology
+  - pattern: ^potential adverse effects$
+    type: adverse_reactions
+  - pattern: ^handling and disposal$|^sterilization storage and technical procedures$
+    type: how_supplied
+  - pattern: ^laboratory tests$
+    type: warnings_and_cautions
+  - pattern: ^purpose:?$
+    type: indications
+  - pattern: ^questions( or comments)?$
+    type: administrative
+  - pattern: ^keep out of reach of children
+    type: warnings_and_cautions
+  - pattern: ^drug facts$
+    type: administrative
+  - pattern: ^non contraceptive health benefits$
+    type: indications
+  fallback: other

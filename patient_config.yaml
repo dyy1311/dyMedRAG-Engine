@@ -1,0 +1,193 @@
+schema_version: 1
+patient_sources:
+- file
+- session
+- registered
+log_record:
+  fields:
+  - at
+  - value
+  - note
+  at:
+    type: string
+    format: '%Y-%m-%d %H:%M'
+    timezone: identity.timezone
+  value:
+    type: string
+  note:
+    type: string
+    required: false
+field_labels:
+  age_band:
+    zh: 年龄段
+    en: age band
+  sex:
+    zh: 性别
+    en: sex
+  timezone:
+    zh: 时区
+    en: timezone
+  height_cm:
+    zh: 身高厘米
+    en: height in cm
+  weight_kg:
+    zh: 体重千克
+    en: weight in kg
+  vision_left:
+    zh: 左眼视力
+    en: left-eye vision
+  vision_right:
+    zh: 右眼视力
+    en: right-eye vision
+  hearing_left:
+    zh: 左耳听力
+    en: left-ear hearing
+  hearing_right:
+    zh: 右耳听力
+    en: right-ear hearing
+  left_upper_muscle_strength:
+    zh: 左上肢肌力
+    en: left upper-limb strength
+  right_upper_muscle_strength:
+    zh: 右上肢肌力
+    en: right upper-limb strength
+  left_lower_muscle_strength:
+    zh: 左下肢肌力
+    en: left lower-limb strength
+  right_lower_muscle_strength:
+    zh: 右下肢肌力
+    en: right lower-limb strength
+  skin:
+    zh: 皮肤
+    en: skin
+  pe_other:
+    zh: 其他体格情况
+    en: other physical findings
+  past_history:
+    zh: 既往史
+    en: past history
+  personal_history:
+    zh: 个人史
+    en: personal history
+  disclosed_symptoms:
+    zh: 既往对话中提到的症状
+    en: symptoms mentioned in prior conversation
+  past_meds:
+    zh: 既往用药
+    en: past medications
+  surgery:
+    zh: 手术史
+    en: surgical history
+  major_disease_treatment:
+    zh: 重大疾病与治疗史
+    en: major disease and treatment history
+  chief_complaint:
+    zh: 近期情况
+    en: recent situation
+  recent_meds:
+    zh: 近期用药
+    en: recent medications
+  allergies:
+    zh: 过敏史
+    en: allergies
+  diagnosis_anchor:
+    zh: 医疗机构已给诊断
+    en: diagnosis already given by a medical institution
+  laboratory:
+    zh: 实验室检查
+    en: laboratory tests
+  imaging:
+    zh: 影像检查
+    en: imaging
+  ancillary:
+    zh: 辅助检查
+    en: ancillary tests
+  pathology:
+    zh: 病理检查
+    en: pathology
+  glucose_log:
+    zh: 血糖记录
+    en: glucose log
+  bp_log:
+    zh: 血压记录
+    en: blood pressure log
+  dyspnea_cough_sputum_log:
+    zh: 憋喘咳嗽咳痰记录
+    en: dyspnea cough sputum log
+  angina_log:
+    zh: 心绞痛发作记录
+    en: angina attack log
+  ejaculation_time_log:
+    zh: 射精时间记录
+    en: ejaculation time log
+  erection_log:
+    zh: 勃起情况记录
+    en: erection log
+  intercourse_log:
+    zh: 同房情况记录
+    en: intercourse log
+patient:
+  identity:
+  - age_band
+  - sex
+  - timezone
+  pe:
+  - height_cm
+  - weight_kg
+  - vision_left
+  - vision_right
+  - hearing_left
+  - hearing_right
+  - left_upper_muscle_strength
+  - right_upper_muscle_strength
+  - left_lower_muscle_strength
+  - right_lower_muscle_strength
+  - skin
+  - pe_other
+  history:
+  - past_history
+  - personal_history
+  - disclosed_symptoms
+  - past_meds
+  - surgery
+  - major_disease_treatment
+  current:
+  - chief_complaint
+  - recent_meds
+  - allergies
+  - diagnosis_anchor
+  investigations:
+  - laboratory
+  - imaging
+  - ancillary
+  - pathology
+tracker_spectrum_from:
+- current.diagnosis_anchor
+- history
+trackers:
+  glucose_log:
+    open: always
+  bp_log:
+    open: always
+  dyspnea_cough_sputum_log:
+    open: spectrum
+    spectra:
+    - copd
+  angina_log:
+    open: spectrum
+    spectra:
+    - coronary_artery_disease
+  ejaculation_time_log:
+    open: spectrum
+    spectra:
+    - premature_ejaculation
+  erection_log:
+    open: spectrum
+    spectra:
+    - erectile_dysfunction
+  intercourse_log:
+    open: spectrum
+    spectra:
+    - erectile_dysfunction
+    - premature_ejaculation
+    - male_infertility

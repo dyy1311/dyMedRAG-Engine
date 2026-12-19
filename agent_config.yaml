@@ -1,0 +1,893 @@
+schema_version: 1
+loop:
+  chain: true
+  answer_lang: zh
+  max_step: 99
+  observation_chars: 99999
+  observation_hits: 3
+  observation_hit_chars: 24000
+  tool_chars: 99999
+  evidence_cap: 40
+  evidence_safety_cap: 5
+  evidence_safety_section_chars: 50000
+  stream: true
+  enable_thinking: false
+  reasoning_effort: high
+  thinking_budget:
+    low: 1024
+    high: 8192
+    max: 32768
+  recursion_factor: 2
+  recursion_extra: 8
+  opening_query_chars: 9999
+  self_review_min_confidence: 0.8
+  each_max_step: 3
+  archive_change_max_step: 3
+  json_fail_limit: 3
+  frontier_ask:
+  - 前沿
+  - 新进展
+  - 最新研究
+  emergency_marks:
+  - 突然
+  - 完全抬不起来
+  - 持续不缓解
+  - 大汗
+  - 意识不清
+  - 指氧
+  - 指尖氧饱和度
+  - 血氧饱和度
+  - 胸痛持续不缓解
+  - 压榨性胸痛
+  - 胸痛伴大汗
+  - 口角歪斜
+  - 单侧肢体无力
+  - 言语不清
+  - 突发剧烈头痛
+  - 呼吸困难
+  - 端坐呼吸
+  - 口唇发紫
+  - 窒息感
+  - 指氧持续低于94%
+  - 晕厥
+  - 接近晕倒
+  - 意识模糊
+  - 嗜睡难唤醒
+  - 烦躁胡言乱语
+  - 皮肤湿冷
+  - 脉搏细速
+  - 血压持续高于180
+  - 血压低于90
+  - 心率持续大于120
+  - 心率低于50
+  - 大出血不止
+  - 呕血
+  - 咳血
+  - 黑便伴头晕
+  - 严重过敏反应
+  - 面舌喉肿胀
+  - 严重烧伤
+  - 开放性骨折
+  - 高处坠落
+  - 车祸伤
+  - 癫痫持续发作
+  - 中毒
+  - 药物过量
+  - 剧烈腹痛伴冷汗
+  - 持续呕吐无法进水
+  - 自杀念头
+  - 伤人念头
+  rethink_repair_rounds: 10
+  llm_timeout_sec: 180
+  trace: full
+  trace_excerpt_books: 6
+  trace_excerpt_hits: 2
+  trace_excerpt_chars: 160
+  trace_event_chars: 400
+  turn_hang_books: 468
+slot_intent:
+  treatment:
+  - 怎么办
+  - 怎么治
+  - 如何治疗
+  - 怎么治疗
+  - 怎样治疗
+  - 治疗方案
+  - 用什么药
+  - 吃什么药
+  - 什么药
+  - 能不能吃
+  - 不能吃
+  - 能不能用
+  - 能否服用
+  - 该不该用
+  - 怎么用药
+  - 如何用药
+  - 要不要吃
+  - 要不要用
+  - 怎么处理
+  - how to treat
+  - how do i treat
+  - what treatment
+  - treatment plan
+  - which drug
+  - what medication
+  - can i take
+  - should i take
+  - how to manage
+  mechanism:
+  - 如何鉴别
+  - 怎么鉴别
+  - 怎样鉴别
+  - 鉴别诊断
+  - 如何区分
+  - 怎么区分
+  - 有什么区别
+  - 什么区别
+  - 机制
+  - 原理
+  - 病理生理
+  - 为什么
+  - 为何
+  - 是什么
+  - 怎么回事
+  - how to distinguish
+  - differential diagnosis
+  - what's the difference
+  - what is the difference
+  - mechanism
+  - pathophysiology
+  - why does
+  - what is
+  - how does it work
+host_prefills:
+  texts:
+    finish_skip:
+      zh: 模型认为当前查询不涉及此槽位，跳过该思维槽位
+      en: The model judged this query does not involve this slot; skip this thinking slot
+    step_turn_cap:
+      zh: 超过单步轮数上限，本槽未形成有效填写
+      en: Exceeded the per-step turn cap; this slot was not filled effectively
+  opening:
+  - id: no_spectrum_frontier
+    when: no_spectrum
+    fill:
+      clinical.frontier:
+        zh: 未命中疾病谱，前沿信息无文献支撑，跳过该槽位
+        en: No disease spectrum hit; frontier information has no literature support; skip this slot
+  - id: mechanism_treatment
+    when: slot_intent_mechanism
+    fill:
+      clinical.guideline_treatment:
+        zh: 机制题不涉及治疗，跳过该槽位
+        en: Mechanism questions do not involve treatment; skip this slot
+  - id: mechanism_frontier
+    when: mechanism_no_frontier
+    fill:
+      clinical.frontier:
+        zh: 本问未要求前沿。未验证。
+        en: This question did not ask for frontier. Unverified.
+thinking_guide:
+  inject_mode: current_and_next
+  mechanism_order:
+  - symptoms
+  - system
+  - process
+  - basis
+  disease_principle: after_full_chain
+  portrait_chain:
+    tools: []
+    system_prompt:
+      zh: '你在整理用户的个人情况。本步列出的个人槽地位相同，按本轮原话、个体情况和上一轮已采用的个人画像逐槽填写，一次 patch 交齐。 原话里的事实写入对应槽：症状、现状、治疗经过、检查与化验、既往史各自入槽。材料里没有的写「未提供」，不要写成否认、正常或具体病史。上一轮已有正文而本轮没有新事实时，该槽只写
+        keep，不要把上一轮正文再写一遍，也不要改成「未提供」。这个人身上仍然成立的旧事实要留在新正文里，换一个部位或病名不是删掉它们的理由。 临床评分和次数只有原话或档案原文里出现过才能写。近期用药的原行由宿主写入
+        treatment.drug_review。没有停药、也没有新开的正在服用的药，该槽只写 keep。停药只写「药名 已停药」。新开的药只另写一行。drug_mention.names 只写 keep。只是被问到、没有在用的药不要写入
+        drug_review。止痛片、感冒药、消炎药这类称呼不要写入。 禁止编造，禁止检索，禁止向用户提问。evidence_ids 必须是空列表。动作只有 patch 或 finish。
+
+        '
+      en: 'You are organizing the user''s personal facts. The listed slots are equal. Fill each from this turn''s
+        words, the patient record, and the last adopted portrait, in one patch. Put each fact in its own slot: symptoms,
+        current status, treatment course, tests, and past history. Write 未提供 when the materials do not contain a
+        fact. Do not turn that into a denial, a normal finding, or a made-up history. If the previous turn already
+        has text and this turn adds no new fact, write only the token keep. Do not copy the previous paragraph.
+        Facts that are still true of this person stay in a rewritten slot. A different body part or disease name
+        is not a reason to delete them. Scores and counts may be written only when they appear in the utterance
+        or the record. The host writes current-medication lines into treatment.drug_review. If nothing was stopped
+        and no new drug was started, write only keep. A stopped drug is only "name 已停药". A newly started drug is
+        only one extra line. drug_mention.names is only keep. A drug that is only asked about does not go in drug_review.
+        Do not write a dosage form or a drug class. Do not invent, retrieve, or ask the user. evidence_ids must
+        be an empty list. Actions are patch or finish.
+
+        '
+    steps:
+    - id: personal_facts
+      fill:
+      - presentation.main_symptoms
+      - presentation.contradictions
+      - presentation.accompanying_symptoms
+      - presentation.current_status
+      - treatment.current_plan
+      - treatment.previous_treatment
+      - treatment.treatment_effect
+      - treatment.drug_review
+      - drug_mention.names
+      - investigation_view.findings
+      - investigation_view.trends
+      - history_view.past
+      ask:
+        zh: 逐槽看本轮原话，一次交齐列出的个人槽。原话里的事实写入对应槽；没有新事实就只写 keep，材料里没有就写「未提供」。这个人身上仍然成立的旧事实留在新正文里。近期用药原行由宿主写入 treatment.drug_review；没有停药也没有新开药时该槽只写
+          keep。停药只写「药名 已停药」。drug_mention.names 只写 keep。止痛片这类称呼不要写入。
+        en: Read this turn against each listed slot and fill them in one patch. Put facts in the matching slot.
+          Write only keep when nothing new was said, or 未提供 when the materials never had it. Facts still true of
+          this person stay in a rewritten slot. The host writes current-medication lines into treatment.drug_review.
+          Write keep when nothing was stopped and no new drug was started. A stopped drug is only "name 已停药". drug_mention.names
+          is only keep. Do not write a dosage form or a drug class.
+      search_recommend: []
+  medical_chain:
+    tools:
+    - wiki_catalog
+    - wiki_disclose
+    - wiki_assemble
+    - wiki_hang
+    - retrieve
+    - retrieve_sparse
+    - retrieve_dense
+    - fetch_safety
+    - lookup_text
+    system_prompt:
+      full:
+        zh: '你在填写医学画像。个人画像已经由宿主写好，不要改个人画像槽，也不要把「未提供」改写成具体病史。 开场召回已由宿主检索，不要重写开场查询句，不要把机制、诊断、总结或差异再检索一遍。 按当前步使用检索工具。证据编号必须来自本轮可见召回。
+          面向用户的正文只写 summary.final_summary。追问留到之后单独填写，不要写进正文。 不要确诊，不要开医嘱。动作只有 tool、patch、finish。
+
+          '
+        en: 'You are filling the medical portrait. The personal portrait is already written by the host; do not
+          change those slots, and do not turn 未提供 into a concrete history. Opening recall was retrieved by the host.
+          Do not rewrite that query, and do not search again with mechanism, diagnosis, summary, or the diff. Use
+          retrieval for the current step. Evidence ids must come from this turn''s visible recall. User-facing prose
+          goes only in summary.final_summary. Handle any follow-up in a separate step after the summary. Keep it
+          out of the prose. Do not confirm a diagnosis or write a prescription. Actions are tool, patch, and finish.
+
+          '
+      rewrite:
+        zh: '你在复写已有医学画像。个人画像不要改。 宿主差异里，变了的个人槽给出上一轮和这一轮正文，没变的槽写 keep；药物块给出 is_change 和两边药行。不含再上一轮。 只 patch 当前步点到的槽。药物三槽是否出现由宿主决定，不要自行补上未列出的药物槽。
+          同一问题的补充，final_summary 只补本轮新事实。本窗口若是另一个问题，第一段只回答本窗口这句，上一轮仍然成立的事实不超过两句。个人槽里的旧化验留在画像里。本轮没有重写的治疗槽，不要把治疗正文新增进答案。
+          证据编号必须来自本轮可见召回。面向用户的正文只写 summary.final_summary。不要确诊，不要开医嘱。 动作只有 tool、patch、finish。
+
+          '
+        en: 'You are rewriting an existing medical portrait. Do not change the personal portrait. In the host diff,
+          a changed personal slot shows the last text and the current text; an unchanged slot is keep. The drug
+          block has is_change and both drug lines. There is no earlier round. Patch only the current step. Whether
+          the three drug slots appear is decided by the host; do not add drug slots that were not listed. If this
+          turn continues the same question, final_summary only adds the new facts. If this window is a different
+          question, the first paragraph answers only this utterance, and facts from the previous question that are
+          still true take at most two sentences. Old lab values stay in the portrait. Do not add treatment text
+          for slots that were not rewritten this turn. Evidence ids must come from this turn''s visible recall.
+          User-facing prose goes only in summary.final_summary. Do not confirm a diagnosis or write a prescription.
+          Actions are tool, patch, and finish.
+
+          '
+    steps:
+    - id: mechanism_symptoms
+      fill:
+      - mechanism.symptoms
+      ask:
+        zh: 从症状出发，关键表现对应什么病理生理起点？证据编号必须来自本轮可见召回。
+        en: Starting from the symptoms, what pathophysiological starting point do they correspond to? Evidence ids
+          must come from this turn's visible recall.
+      search_recommend:
+      - medirag_l1_pathophysiology
+      - medirag_l1_physiology
+      - medirag_l1_pathology
+    - id: mechanism_system
+      fill:
+      - mechanism.system
+      ask:
+        zh: 问题定位到哪一个人体系统？
+        en: Which body system does this problem localize to?
+      search_recommend:
+      - medirag_l1_anatomy
+      - medirag_l1_physiology
+    - id: mechanism_process
+      fill:
+      - mechanism.process
+      ask:
+        zh: 关键病理生理过程是什么？
+        en: What is the key pathophysiological process?
+      search_recommend:
+      - medirag_l1_pathophysiology
+      - medirag_l1_physiology
+      - medirag_l1_pathology
+    - id: mechanism_basis
+      fill:
+      - mechanism.basis
+      ask:
+        zh: 要回到哪一层解剖、生理或生化基础？
+        en: Which layer of anatomy, physiology, or biochemistry should we return to?
+      search_recommend:
+      - medirag_l1_anatomy
+      - medirag_l1_physiology
+      - medirag_l1_biochemistry
+      - medirag_l1_cell_biology
+    - id: review_diagnosis
+      fill:
+      - diagnosis.primary
+      - diagnosis.differential
+      - diagnosis.suspected
+      - diagnosis.review_notes
+      ask:
+        zh: 写出内部工作诊断：主诊断、鉴别、怀疑和复核。
+        en: Write the internal working diagnosis, differentials, suspected diagnoses, and review notes.
+      search_recommend:
+      - medirag_l4_clinical
+      - medirag_l5_{spectrum}
+      - medirag_l6_{spectrum}
+    - id: clinical
+      fill:
+      - clinical.guideline_treatment
+      - clinical.frontier
+      ask:
+        zh: 若 guideline_treatment 已是「机制题不涉及治疗，跳过该槽位」，原样保留。否则按指南写治疗原则，没有说明书 set_id 时不要写「说明书写了」。用户没有问前沿、新进展或最新研究时，frontier
+          只写「本问未要求前沿。未验证。」
+        en: If guideline_treatment is already the mechanism skip sentence, keep it. Otherwise write the guideline
+          principle, and do not claim the label said something without a set_id. If the user did not ask about frontier
+          or the latest research, frontier is only one unverified sentence saying the question did not ask for it.
+      search_recommend:
+      - medirag_l4_clinical
+      - medirag_l5_{spectrum}
+      - medirag_l6_{spectrum}
+    - id: self_review
+      fill:
+      - summary.self_review
+      ask:
+        zh: 汇总前自我审查。需要回填就 patch 当前允许的旧槽，不要提前结束。
+        en: Self-review before the summary. Patch an allowed earlier slot if needed. Do not finish early.
+      search_recommend: []
+    - id: final_summary
+      fill:
+      - summary.disease_principle
+      - summary.judgment
+      - summary.final_summary
+      ask:
+        zh: 全链汇总。面向用户的正文只写 summary.final_summary。急症第一句写立刻就医。未检索到的药不写剂量。档案和原话没有的评分不要写。不要确诊，不要开医嘱，不要写入下一步询问。
+        en: Summarize the chain. User-facing prose goes only in summary.final_summary. An emergency starts with
+          get care now. Do not dose a drug that was not found. Do not invent scores. Do not confirm a diagnosis,
+          write a prescription, or include the next question.
+      search_recommend: []
+    - id: if_next
+      fill:
+      - summary.if_next
+      ask:
+        zh: 下一步你会向用户询问哪一条个人事实？不需要再问就写「无需询问」。不要把这句话写进 final_summary。
+        en: What one personal fact would you ask next? If nothing needs asking, write 无需询问. Do not put this sentence
+          into final_summary.
+      search_recommend: []
+  drug_lookup_steps:
+  - id: identify
+    fill:
+    - clinical.drug_indentity
+    ask:
+      zh: 按 drug_mention.names 的药名逐个确定通用名或商品名。一个药名一次查询，先查说明书，不要用机制链猜安全。不要改查 treatment.drug_review。
+      en: For each name in drug_mention.names, identify the generic or brand name. Look up one drug per call, from
+        the label, not from the mechanism chain. Do not switch to treatment.drug_review.
+    search_recommend: []
+  - id: safety
+    tool: fetch_safety
+    fill:
+    - clinical.drug_info
+    ask:
+      zh: 该药的安全六段检索到了什么？缺段写未检索到。
+      en: What did the six safety sections retrieve? Write not found for missing sections.
+    search_recommend: []
+  - id: why
+    fill:
+    - clinical.drug_guide
+    ask:
+      zh: 若用户问为什么能用或不能用，结合说明书写进 clinical.drug_guide，仍以说明书为准。
+      en: If the user asks why a drug can or cannot be used, write clinical.drug_guide from the label; the label
+        remains authoritative.
+    search_recommend: []
+portrait:
+  groups:
+    presentation:
+    - main_symptoms
+    - contradictions
+    - accompanying_symptoms
+    - current_status
+    treatment:
+    - current_plan
+    - previous_treatment
+    - treatment_effect
+    - drug_review
+    investigation_view:
+    - findings
+    - trends
+    history_view:
+    - past
+    drug_mention:
+    - names
+    diagnosis:
+    - primary
+    - differential
+    - suspected
+    - review_notes
+    mechanism:
+    - symptoms
+    - system
+    - process
+    - basis
+    clinical:
+    - guideline_treatment
+    - drug_indentity
+    - drug_info
+    - drug_guide
+    - frontier
+    summary:
+    - self_review
+    - disease_principle
+    - judgment
+    - final_summary
+    - if_next
+  evidence_required:
+  - diagnosis.primary
+  - diagnosis.differential
+  - mechanism.symptoms
+  - mechanism.system
+  - mechanism.process
+  - mechanism.basis
+  - clinical.guideline_treatment
+  - clinical.drug_info
+  - clinical.drug_guide
+  - clinical.frontier
+  - summary.disease_principle
+  evidence_set_id:
+  - clinical.drug_info
+  - clinical.drug_guide
+  rewrite_order:
+  - mechanism.symptoms
+  - mechanism.system
+  - mechanism.process
+  - mechanism.basis
+  - diagnosis.primary
+  - diagnosis.differential
+  - diagnosis.suspected
+  - diagnosis.review_notes
+  - clinical.guideline_treatment
+  - clinical.frontier
+  - clinical.drug_indentity
+  - clinical.drug_info
+  - clinical.drug_guide
+  - summary.self_review
+  - summary.disease_principle
+  - summary.judgment
+  - summary.final_summary
+  - summary.if_next
+fill_chain_tools:
+  wiki_catalog:
+    impl: tools.wiki.catalog.catalog
+    host_injected:
+    - repo
+    purpose:
+      zh: 列出知识库里有哪些书、哪些疾病主题。每条带 unit_id，下一步用 wiki_disclose 看章节目。
+      en: List the books and disease topics in the knowledge base. Each item has a unit_id; next use wiki_disclose
+        to see chapters.
+    when_to_use:
+      zh: '还不知道该看哪本书或哪个疾病主题时调用。不要用它取正文。 开场 hang 已有该书 unit_id 时不要 catalog，直接 wiki_disclose 或 wiki_assemble。
+
+        '
+      en: 'Call when you do not yet know which book or disease topic to open. Do not use it for body text. If the
+        opening hang chain already has a unit_id for that book, skip catalog and call wiki_disclose or wiki_assemble.
+
+        '
+    how_it_works: 'catalog(repo, corpus_id=None) 列出书根和疾病主题，每条带 unit_id。不读正文、不写盘。 不填 corpus_id 时列出全部书和主题；填了只看那一本书。教材书根带章目录
+      children；疾病主题不在这一层展开论文。
+
+      '
+    produces: '每个节点含可直接填入 wiki_disclose.unit_id 的 unit_id、标题、摘要。 教材书根 children 是章的 unit_id + 标题。疾病主题 children 为空。
+
+      '
+    depends: tools.wiki.disclose.disclose；WikiStore；vector/unit
+    observation: 'CLI stdout 是 JSON {"n": N, "items": [...]}；库函数 catalog() 仍返回 list[dict]，与 CLI 同一投影，Agent 走库函数不经过
+      CLI。 条数等于书根加库内有文献的疾病谱数。书根章目录在 items[].children，不在 unit_abstract。
+
+      '
+    args:
+      corpus_id:
+        type: string
+        required: false
+        how_to_fill:
+          zh: '只填召回里已经出现过的书号 corpus_id，只看这一本。 不知道有哪些书时不要填，让目录先列出来。不要编造未见过的书号。
+
+            '
+          en: 'Fill only a corpus_id that already appeared in the recall; look at that one book only. If you do
+            not know which books exist, omit it and let the catalog list them first. Do not invent a book id.
+
+            '
+  wiki_disclose:
+    impl: tools.wiki.disclose.disclose
+    host_injected:
+    - repo
+    purpose:
+      zh: 看某一本书或某一个目录节点下面有哪些章/节。只要标题和摘要，不要正文。
+      en: Show the chapters or sections under one book or one catalog node. Titles and abstracts only, not body
+        text.
+    when_to_use:
+      zh: '已经有 unit_id（本轮已有书目、hang 链、catalog 或上一跳 disclose）时，先看子节点或兄弟节标题，再决定 wiki_assemble。 同一 unit_id 只披露一次；子节已列出就
+        wiki_assemble，不要再 disclose 该父节点。 不要用它搜全文。同一本书缺邻居节就 disclose，不要 retrieve。取某一节正文用 wiki_assemble。
+
+        '
+      en: 'When you already have a unit_id (this turn''s book index, hang chain, catalog, or a previous disclose),
+        look at child or sibling titles before wiki_assemble. Disclose a unit_id only once; once children are listed,
+        wiki_assemble, do not disclose that parent again. Do not use it to search the whole library. If the same
+        book is missing a neighbor, disclose; do not retrieve. Use wiki_assemble for one section''s body.
+
+        '
+    how_it_works: 'disclose(repo, level=None, corpus_id=None, unit_id=None) 两种模式二选一，同时给就报错。 填 unit_id：返回该节点直接子节的
+      unit_id、标题、摘要。填 corpus_id+level：按整本书看某一层目录。 列总目录用 wiki_catalog，不要把 level 填 0。两者都缺由宿主变成一条错误本轮事件。
+
+      '
+    produces: 该层或该父节点直接子节点列表，每条含 unit_id、unit_level、unit_title、unit_abstract。
+    depends: tools.wiki.disclose；WikiStore
+    observation: 整段超 loop.tool_chars 截断并声明。
+    args:
+      unit_id:
+        type: string
+        required: false
+        how_to_fill:
+          zh: '抄 hang.chain 任意一层，不必是书根。看兄弟节抄倒数第二层（父节点）；看子节抄当前叶。 只填已有书目、hang 链、catalog 或上一跳 disclose 里出现过的 unit_id，禁止编造。
+            填了就不要填 corpus_id 和 level。
+
+            '
+          en: 'Copy any hang.chain layer, not only the book root. For sibling sections copy the second-to-last node
+            (parent); for children copy the current leaf. Fill only a unit_id from the book index, hang chain, catalog,
+            or the previous disclose; do not invent one. If you fill this, omit corpus_id and level.
+
+            '
+      corpus_id:
+        type: string
+        required: false
+        how_to_fill:
+          zh: '按整本书看某一层目录时填召回里出现过的书号。一本一调。 已填 unit_id 时不要填。不要一次塞多本。
+
+            '
+          en: 'When viewing one layer of a whole book, fill a book id that appeared in the recall. One book per
+            call. Omit if unit_id is already filled. Do not pass multiple books at once.
+
+            '
+      level:
+        type: int
+        required: false
+        enum:
+        - 1
+        - 2
+        - 3
+        how_to_fill:
+          zh: '1=章，2=节，3=最细标题。与书号合用看该书整层。 第一次对该书填 1。看过章题再升到 2 或 3。已填 unit_id 时不要填。不要传 0。
+
+            '
+          en: '1=chapter, 2=section, 3=finest title. Combined with a book id this views one whole layer. First call
+            on a book uses 1. After seeing chapter titles, raise to 2 or 3. Omit if unit_id is filled. Do not pass
+            0.
+
+            '
+  wiki_assemble:
+    impl: tools.wiki.assemble.assemble
+    host_injected:
+    - repo
+    purpose:
+      zh: 按 unit_id 取出某一节已经挂上的正文，用来写证据。有 unit_id 时优先用它，不要再检索。
+      en: Fetch the body text already attached to one section by unit_id, for citing as evidence. Prefer this over
+        searching again when you have a unit_id.
+    when_to_use:
+      zh: '已有书目、hang 链、catalog 或 disclose 里已经有 unit_id，当前步需要该节原文时调用。这是看某一节全文的首选，不要为此再 retrieve。 不要对整本书根把 assemble_text
+        设为 true。最细一层默认就有正文；上面的章默认只有摘要和子标题。
+
+        '
+      en: 'Call when a unit_id is already in the book index, hang chain, catalog, or disclose and this step needs
+        that section''s source text. This is the first choice for one section''s body; do not retrieve for that.
+        Do not set assemble_text=true on a whole-book root. The finest layer already has body text; chapters above
+        it default to abstract and child titles.
+
+        '
+    how_it_works: 'assemble(repo, unit_id, assemble_text=False) 按 unit_id 取该节点。 没有子节点视为最细一层，按顺序装正文。有子节点时默认只回摘要和子标题；assemble_text=true
+      才装该章下全部正文并打警告。 不改文件。超长由宿主截断。
+
+      '
+    produces: unit_id、标题、摘要、child_titles、texts[]（text_id + 正文）。
+    depends: tools.wiki.assemble；WikiStore；vector/text
+    observation: 整段超 loop.tool_chars 截断并声明。
+    args:
+      unit_id:
+        type: string
+        required: true
+        how_to_fill:
+          zh: '从本轮已有书目或 hang.chain 每层、或 catalog / disclose 本轮事件抄 unit_id。不要用 text_id 冒充。
+
+            '
+          en: 'Copy a unit_id from this turn''s book index, any hang.chain layer, or catalog / disclose this turn.
+            Do not pass a text_id as if it were a unit_id.
+
+            '
+      assemble_text:
+        type: bool
+        required: false
+        enum:
+        - false
+        - true
+        how_to_fill:
+          zh: '缺省 false。只在目标是章或书、摘要不够、必须看该章下全部正文时填 true。最细一层不必填。
+
+            '
+          en: 'Default false. Set true only when the target is a chapter or book, the abstract is not enough, and
+            you must see every body block under it. The finest layer does not need this.
+
+            '
+  wiki_hang:
+    impl: tools.wiki.hang.hang
+    host_injected:
+    - repo
+    purpose:
+      zh: 给已经拿到的 text_id 补上它所在书的章/节路径，每层带标题和 unit_id。
+      en: For text_ids you already have, attach the in-book chapter/section path, with a title and unit_id on every
+        layer.
+    when_to_use:
+      zh: '开场检索的命中已经挂过链。后来 retrieve 拿到新的 text_id、需要知道它在哪一章时再调。 不要对同一批 id 反复 hang。不要用 hang 代替 wiki_disclose 看全书目录。
+
+        '
+      en: 'Opening hits are already hung. Call again when a later retrieve yields new text_ids and you need to know
+        which chapter they sit in. Do not hang the same ids repeatedly. Do not use hang instead of wiki_disclose
+        to view a whole-book catalog.
+
+        '
+    how_it_works: 'hang(repo, text_ids, corpus_ids=可选) 按最细一层分组，拼出从书根到该节的 chain（每层 unit_id + 标题 + 摘要）和本叶命中正文。 同叶多条命中合并。text_ids
+      空则报错。
+
+      '
+    produces: 每叶一份 chain 加 texts。
+    depends: tools.wiki.hang；WikiStore
+    observation: 与现 hang 包同构。
+    args:
+      text_ids:
+        type: list[string]
+        required: true
+        how_to_fill:
+          zh: '只填召回里出现过的 text_id。可多个。不要填 unit_id。不要填未检索到的 id。
+
+            '
+          en: 'Fill only text_ids that appeared in the recall. Multiple allowed. Do not fill unit_id. Do not fill
+            ids that were not retrieved.
+
+            '
+  retrieve:
+    impl: tools.retrieval.retrieve.retrieve
+    host_injected:
+    - sparse_conn
+    - dense_search
+    - query_vector
+    - stopwords
+    - candidate_k
+    - topk
+    - rrf_k
+    - commercial
+    - license_policy
+    - sparse_k
+    - min_should_match
+    purpose:
+      zh: 用新的检索句在文库里搜相关段落（关键词和意思一起搜）。
+      en: Search the library for relevant passages with a new query (keyword and meaning together).
+    when_to_use:
+      zh: '仅当开场召回和追加召回里没有任何相关 corpus_id（没有任何一本相关书）时才调用，必须改写检索句。禁止用同一问句再搜。 同一本书缺另一节：wiki_disclose（看兄弟抄 hang 倒数第二层），再
+        wiki_assemble。已有该叶正文则直接 patch。药品安全用 fetch_safety。只想看书内目录用 wiki_catalog 或 wiki_disclose。
+
+        '
+      en: 'Call only when opening and appended recall contain no relevant corpus_id (no related book at all); you
+        must rewrite the query. Do not search again with the same question. If the same book is missing another
+        section: wiki_disclose (copy the hang parent for siblings) then wiki_assemble. If that leaf''s body is already
+        in recall, patch. For drug safety use fetch_safety. For an in-book outline use wiki_catalog or wiki_disclose.
+
+        '
+    how_it_works: '宿主用你给的 query 做词表对齐、分词和嵌入，再在指定表里把关键词命中与向量近邻合成一份排序。 不填 collections 时宿主用本步建议表，没有建议则用开场那份表名单。不要点名药品说明书库或术语库。
+
+      '
+    produces: 按表名分组的命中列表，每条含 text_id、叶 unit_id、截断正文。
+    depends: tools.retrieval.retrieve
+    observation: 每表条数 loop.observation_hits，正文 loop.observation_hit_chars；整段 loop.tool_chars。
+    args:
+      query:
+        type: string
+        required: true
+        how_to_fill:
+          zh: '写面向当前缺口的检索句（例如「早泄 射精潜伏期 5-羟色胺」），不要原样重复用户口语，不要把预想药名或方案塞进 query。不要把槽位键名写进 query。
+
+            '
+          en: 'Write a retrieval sentence aimed at the current gap (for example "premature ejaculation latency serotonin");
+            do not repeat the user''s spoken wording as-is, and do not stuff expected drug names or plans into the
+            query. Do not put slot key names into query.
+
+            '
+      collections:
+        type: list[string]
+        required: false
+        enum_from: n4_collections
+        how_to_fill:
+          zh: '缺省不填，宿主按本步建议的表搜。若填，每一项必须是参数枚举里的表名（medirag_l1_* 教材、medirag_l4_* 临床、medirag_l5_* / medirag_l6_* 文献）。禁止
+            core、guideline、wiki。
+
+            '
+          en: 'Omit by default; the host searches the tables suggested for this step. If you fill it, each item
+            must be in the argument enum (medirag_l1_* textbooks, medirag_l4_* clinical, medirag_l5_* / medirag_l6_*
+            papers). Forbidden: core, guideline, wiki.
+
+            '
+  retrieve_sparse:
+    impl: tools.retrieval.retrieve.retrieve_sparse
+    host_injected:
+    - sparse_conn
+    - stopwords
+    - candidate_k
+    - topk
+    - commercial
+    - license_policy
+    - sparse_k
+    - min_should_match
+    purpose:
+      zh: 只按关键词精确搜，不看意思相近的段落。
+      en: Search by exact keywords only; ignore passages that are merely similar in meaning.
+    when_to_use:
+      zh: '药名、术语、条文编号需要一字不差命中，而普通检索被意思相近的段落带偏时调用。不要代替 fetch_safety。不要用它代替 wiki_assemble。
+
+        '
+      en: 'Call when a drug name, term, or clause number must match exactly and ordinary search is pulled off by
+        similar-meaning passages. Do not use this instead of fetch_safety. Do not use it instead of wiki_assemble.
+
+        '
+    how_it_works: '宿主对 query 分词后只按关键词打分取前若干条，不做向量近邻、不与另一路合成。不填 collections 时规则与 retrieve 相同。
+
+      '
+    produces: 按表名分组的命中，只含关键词名次。
+    depends: tools.retrieval.retrieve.retrieve_sparse
+    observation: 每表条数 loop.observation_hits，正文 loop.observation_hit_chars；整段 loop.tool_chars。
+    args:
+      query:
+        type: string
+        required: true
+        how_to_fill:
+          zh: '写面向关键词的检索句，保留专名与数字。不要把槽位键名写进 query。
+
+            '
+          en: 'Write a keyword-oriented retrieval sentence; keep proper names and numbers. Do not put slot key names
+            into query.
+
+            '
+      collections:
+        type: list[string]
+        required: false
+        enum_from: n4_collections
+        how_to_fill:
+          zh: '缺省不填。若填，每一项必须是参数枚举里的表名，规则与 retrieve 相同。
+
+            '
+          en: 'Omit by default. If you fill it, each item must be in the argument enum, same rule as retrieve.
+
+            '
+  retrieve_dense:
+    impl: tools.retrieval.retrieve.retrieve_dense
+    host_injected:
+    - dense_search
+    - query_vector
+    - candidate_k
+    - topk
+    - commercial
+    - license_policy
+    purpose:
+      zh: 只按意思相近搜，不要求词面相同。
+      en: Search by similar meaning only; the wording does not have to match.
+    when_to_use:
+      zh: '问的是机制或同义说法、关键词对不上时调用。不要用它查药品说明书。不要用它代替 wiki_assemble。
+
+        '
+      en: 'Call when the question is a mechanism or a synonym and the keywords do not match. Do not use this for
+        drug-label safety sections. Do not use it instead of wiki_assemble.
+
+        '
+    how_it_works: '宿主把 query 做成向量，只按意思远近取前若干条，不做关键词打分。不填 collections 时规则与 retrieve 相同。
+
+      '
+    produces: 按表名分组的命中，只含向量名次。
+    depends: tools.retrieval.retrieve.retrieve_dense
+    observation: 每表条数 loop.observation_hits，正文 loop.observation_hit_chars；整段 loop.tool_chars。
+    args:
+      query:
+        type: string
+        required: true
+        how_to_fill:
+          zh: '写面向意思的检索句。不要把槽位键名写进 query。
+
+            '
+          en: 'Write a meaning-oriented retrieval sentence. Do not put slot key names into query.
+
+            '
+      collections:
+        type: list[string]
+        required: false
+        enum_from: n4_collections
+        how_to_fill:
+          zh: '缺省不填。若填，每一项必须是参数枚举里的表名，规则与 retrieve 相同。
+
+            '
+          en: 'Omit by default. If you fill it, each item must be in the argument enum, same rule as retrieve.
+
+            '
+  fetch_safety:
+    impl: tools.retrieval.l2.fetch_safety
+    host_injected:
+    - db_path
+    - section_types
+    purpose:
+      zh: 按药名或药品 set_id 直接取出说明书里的安全六段（黑框警告、禁忌等），不搜教材。
+      en: Fetch the six drug-label safety sections (boxed warning, contraindications, and so on) by drug name or
+        set_id; do not search textbooks.
+    when_to_use:
+      zh: '用户问能不能用某药，或药物审查需要说明书时必须调用。禁止用教材猜测禁忌、相互作用或特殊人群。缺段如实写未检索到。
+
+        '
+      en: 'Must call when the user asks whether a drug can be used, or when the drug-review step needs the label.
+        Do not guess contraindications, interactions, or special populations from textbooks. Write not found for
+        missing sections.
+
+        '
+    how_it_works: '一次查一种药。给中文药名时宿主先译成英文再匹配。命中六段写入追加召回；patch 药物证据槽时 evidence_ids 抄这条 set_id。 0 命中或多候选时本轮事件里说明，不擅自挑选。多候选从
+      candidates 抄一条 set_id 再调。
+
+      '
+    produces: kind、set_id、drug_name，以及六段字典（键为 section_type，值为 status 与 text）。
+    depends: tools.retrieval.l2.fetch_safety；vector/index/v1/l2_safety.sqlite；A4 spl_drugs.jsonl；L3 中英词表
+    observation: kind=drug 与 set_id、drug_name、固定六段；缺段 status=missing。多候选返回 candidates，不取段。
+    args:
+      set_id:
+        type: string
+        required: true
+        how_to_fill:
+          zh: '一次一个药名或 set_id；中文宿主先译。多候选从 candidates 抄 set_id（优先单方/商品名），禁止中文重试、禁止编造名单外 id。召回已有 set_id 就原样抄。仍无法区分则不要编造，本步写未检索到。patch
+            药物证据槽时 evidence_ids 只填这条 set_id，不要贴教材 text_id。
+
+            '
+          en: 'One drug name or set_id per call; the host translates Chinese first. With multiple candidates, copy
+            a set_id from candidates (prefer single-ingredient / brand name); do not retry in Chinese; do not invent
+            an id outside the list. If the recall already has a set_id, copy it as-is. If you still cannot tell
+            them apart, do not invent an id; write that it was not found. When patching drug evidence slots, evidence_ids
+            may only contain this set_id; do not paste a textbook text_id.
+
+            '
+  lookup_text:
+    impl: tools.retrieval.join.fetch_texts
+    host_injected:
+    - repo
+    - sparse_conn
+    purpose:
+      zh: 凭已有 text_id 取出未截断的原文和出处行号。
+      en: Fetch the untruncated source text and line numbers from a text_id you already have.
+    when_to_use:
+      zh: '已经有 text_id，截断正文不够或需要出处时调用。不要用它代替检索。不要编造未见过的 id。
+
+        '
+      en: 'Call when you already have a text_id and need the untruncated source or a citation. Do not use this instead
+        of search. Do not invent an id that has not appeared.
+
+        '
+    how_it_works: '按 text_id 找回对应书篇和切片行。返回原文、出处路径和行号。找不到不编造。
+
+      '
+    produces: 与入参顺序一致的切片列表。
+    depends: tools.retrieval.join.fetch_texts；sparse.sqlite；vector/text
+    observation: 整段超 loop.tool_chars 截断并声明。
+    args:
+      text_ids:
+        type: list[string]
+        required: true
+        how_to_fill:
+          zh: '只填召回或已填槽 evidence_ids 里出现过的 text_id。可多个。不要填 unit_id。不要编造。
+
+            '
+          en: 'Fill only text_ids that appeared in the recall or already filled slot evidence_ids. Multiple allowed.
+            Do not fill unit_id. Do not invent ids.
+
+            '

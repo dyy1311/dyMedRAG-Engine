@@ -1,0 +1,15 @@
+# 调试界面监听。只绑本机回环。从 Windows 端查看时用 SSH 端口转发，不要改成对外地址。
+bind: 127.0.0.1
+port: 8765
+# 前端提交的问题字数上限。超出直接拒绝，不截断。
+query_max_chars: 4000
+# 思考流式通道空闲多少秒写一行 keepalive。须 >= 1。
+stream_idle_sec: 1
+# 调试和用户服务在后台检查本机定位库。0 停用自动维护。
+lookup_refresh_sec: 60
+# 登录壳。不跑模型。与调试服务端口分开。
+shell_port: 8766
+# 一个登录用户的服务进程。与调试服务、登录壳端口都分开。
+user_port: 8767
+# 登录密码校验的 PBKDF2-HMAC-SHA256 迭代次数。
+password_iterations: 200000

@@ -1,0 +1,624 @@
+schema_version: 1
+collections:
+  l1:
+  - name: medirag_l1_anatomy
+    subject: l1_anatomy
+    route_policy: always_core
+    status: active
+  - name: medirag_l1_physiology
+    subject: l1_physiology
+    route_policy: always_core
+    status: active
+  - name: medirag_l1_biochemistry
+    subject: l1_biochemistry
+    route_policy: always_core
+    status: active
+  - name: medirag_l1_pathology
+    subject: l1_pathology
+    route_policy: always_core
+    status: active
+  - name: medirag_l1_pathophysiology
+    subject: l1_pathophysiology
+    route_policy: always_core
+    status: active
+  - name: medirag_l1_pharmacology
+    subject: l1_pharmacology
+    route_policy: always_core
+    status: active
+  - name: medirag_l1_cell_biology
+    subject: l1_cell_biology
+    route_policy: always_core
+    status: active
+  - name: medirag_l1_microbiology
+    subject: l1_microbiology
+    route_policy: hit
+    status: active
+  - name: medirag_l1_immunology
+    subject: l1_immunology
+    route_policy: hit
+    status: active
+  - name: medirag_l1_genetics
+    subject: l1_genetics
+    route_policy: hit
+    status: active
+  - name: medirag_l1_histology
+    subject: l1_histology
+    route_policy: hit
+    status: active
+  - name: medirag_l1_biostatistics
+    subject: l1_biostatistics
+    route_policy: hit
+    status: active
+  - name: medirag_l1_nutrition
+    subject: l1_nutrition
+    route_policy: hit
+    status: active
+  - name: medirag_l1_neuroscience
+    subject: l1_neuroscience
+    route_policy: hit
+    status: reserved
+  l2:
+    name: medirag_l2_spl
+    subject: drug
+    route_policy: exact_setid
+    status: reserved
+  l3:
+    name: medirag_l3_terminology
+    subject: terminology
+    route_policy: preprocess
+    status: reserved
+  l4:
+    name: medirag_l4_clinical
+    subject: clinical
+    route_policy: always_core
+    status: active
+  l5:
+    pattern: medirag_l5_{disease}
+    route_policy: disease
+    status: active
+    disease_keys_source: corpus_config.disease_spectra
+  l6:
+    pattern: medirag_l6_{disease}
+    route_policy: disease
+    status: active
+    disease_keys_source: corpus_config.disease_spectra
+unit_levels:
+  names:
+  - document
+  - chapter
+  - section
+  - subsection
+  default_depth: 4
+  allowed_depths:
+  - 3
+  - 4
+payload_profiles:
+  text_chunk:
+    required:
+    - record_type
+    - layer
+    - collection
+    - subject
+    - source_type
+    - reference_role
+    - license
+    - license_status
+    - year_status
+    - work_title
+    - source_path
+    - text_id
+    - corpus_id
+    - content_hash
+    layer_required:
+      L2:
+      - set_id
+      - section_type
+      - entity_type
+      - entity_keys
+      L5:
+      - citation
+      L6:
+      - citation
+      - updated_at
+    nullable:
+    - year
+    - edition
+    - url
+    - vector_id
+    - unit_id
+    - ancestor_unit_ids
+    - chunk_index
+    - line_start
+    - line_end
+    - chunk_title
+    - chapter
+    - section
+    - section_type
+    - section_code
+    - section_raw_title
+    - entity_type
+    - entity_keys
+    - entity_ids
+    - set_id
+    - citation
+    - updated_at
+    - primary_disease
+    - hit_tier
+    - content_type
+    - system_ids
+    - system_labels
+    - topic_ids
+    - topic_labels
+  knowledge_unit:
+    required:
+    - record_type
+    - layer
+    - collection
+    - subject
+    - source_type
+    - reference_role
+    - license
+    - license_status
+    - year_status
+    - work_title
+    - source_path
+    - corpus_id
+    - unit_id
+    - ancestor_unit_ids
+    - unit_level
+    - unit_level_name
+    - child_unit_ids
+    - member_text_ids
+    - unit_path
+    - unit_title
+    - abstract_source
+    nullable:
+    - vector_id
+    - parent_unit_id
+    - unit_title_path
+    - unit_abstract
+    - line_start
+    - line_end
+    - content_hash
+    - year
+    - edition
+    - url
+    - citation
+    - updated_at
+    - primary_disease
+    - hit_tier
+enums:
+  record_type:
+  - text_chunk
+  - knowledge_unit
+  layer:
+  - L1
+  - L2
+  - L3
+  - L4
+  - L5
+  - L6
+  source_type:
+  - textbook
+  - clinical_reference
+  - guideline
+  - review
+  - frontier
+  - terminology
+  - drug_label
+  reference_role:
+  - primary
+  - supplementary
+  - not_applicable
+  year_status:
+  - known
+  - unknown
+  - not_applicable
+  license_status:
+  - known
+  - demo
+  entity_type:
+  - drug
+  - disease
+  - term
+  question_intent:
+  - medical
+  - non_medical
+  content_type:
+  - body
+  - container
+  - administrative
+  - package_label
+  - cover
+  - copyright
+  - toc
+  - heading
+  - preface
+  - acknowledgements
+  - contributors
+  - index
+  - appendix
+  - references
+  - exercise
+  - navigation
+  - boilerplate
+  - blank
+  - off_topic
+  - back_matter
+  - unknown_need_review
+  - need_human
+  - table
+  decided_by:
+  - rule
+  - model
+  - human_exclude
+  - human
+  blocked_reason:
+  - body_reclassify_over_limit
+  - input_error
+  - coverage_error
+  - fingerprint_mismatch
+  - ledger_invalid
+  - qa_failed
+  chunk_status:
+  - pending
+  - ready
+  - failed
+  section_type:
+  - boxed_warning
+  - indications
+  - dosage_and_administration
+  - dosage_forms_and_strengths
+  - contraindications
+  - warnings_and_cautions
+  - adverse_reactions
+  - drug_interactions
+  - use_in_specific_populations
+  - overdosage
+  - description
+  - clinical_pharmacology
+  - clinical_studies
+  - nonclinical_toxicology
+  - drug_abuse_and_dependence
+  - how_supplied
+  - information_for_patients
+  - references
+  - administrative
+  - package_label
+  - container
+  - other
+safety_section_types:
+- boxed_warning
+- contraindications
+- warnings_and_cautions
+- adverse_reactions
+- drug_interactions
+- use_in_specific_populations
+field_policies:
+  license:
+    required: true
+    usage: filter
+  year:
+    required: false
+    usage: display
+  reference_role:
+    required: true
+    usage: evidence_label
+  url:
+    required: false
+    usage: provenance
+  entity_keys:
+    required: false
+    usage: exact_lookup
+  section_type:
+    required: false
+    usage: safety_routing
+license_policy:
+  valid_values:
+  - CC BY (PMC OA)
+  - CC BY 4.0
+  - CC BY 3.0
+  - CC BY-SA 4.0
+  - CC BY-SA
+  - CC BY-NC 4.0
+  - CC BY-NC-SA 4.0
+  - CC BY-NC-ND 4.0
+  - Public Domain
+  - CC0 1.0
+  - U.S. Government Work
+  - WHO ICD License
+  - EAU License
+  - MSF Free Distribution
+  - unknown
+  - All Rights Reserved
+  review_required:
+  - Unspecified in Source
+  - CC BY 4.0 / CC BY-NC-SA 4.0 (mixed)
+  commercial_excluded:
+  - NC
+  - ND
+  exclude_status:
+  - demo
+  mixed_license: strictest
+payload:
+  chunk_fields:
+  - corpus_id
+  - layer
+  - source_type
+  - license
+  - license_status
+  - year
+  - reference_role
+  l5_l6_extra:
+  - primary_disease
+  - hit_tier
+  l6_extra:
+  - updated_at
+  advice_boundary_source_types:
+  - guideline
+  - review
+  reference_role_by_layer:
+    L1: primary
+    L2: primary
+    L3: not_applicable
+    L4: primary
+    L5: primary
+    L6: supplementary
+  reference_role_locked_layers:
+  - L3
+  - L6
+field_ownership:
+  inherited_from_corpus:
+  - corpus_id
+  - layer
+  - subject
+  - source_type
+  - reference_role
+  - license
+  - license_status
+  - year
+  - year_status
+  - edition
+  - work_title
+  - source_path
+  - url
+  - set_id
+  - primary_disease
+  - hit_tier
+  - citation
+  - updated_at
+  structural_from_corpus:
+  - section_type
+  - section_code
+  - section_raw_title
+  rag_only:
+  - record_type
+  - collection
+  - text_id
+  - vector_id
+  - unit_id
+  - parent_unit_id
+  - ancestor_unit_ids
+  - unit_level
+  - unit_level_name
+  - unit_path
+  - unit_title
+  - unit_title_path
+  - child_unit_ids
+  - member_text_ids
+  - abstract_source
+  - chunk_index
+  - line_start
+  - line_end
+  - content_hash
+  - chunk_title
+  - chapter
+  - section
+  - entity_type
+  - entity_keys
+  - entity_ids
+  - system_ids
+  - system_labels
+  - topic_ids
+  - topic_labels
+  - unit_abstract
+  - disease_mentions
+  - content_type
+chunking:
+  exclude_leaf_titles:
+  - Key Terms
+  - Glossary
+  - Contributors
+  - Contributor Information
+  - Author Contributions
+  - Author Information
+  - 术语
+  - 名词解释
+  - 关键词
+  - 贡献者
+  - 作者简介
+  - Review Questions
+  - Critical Thinking Questions
+  - Interactive Link Questions
+  - Interactive Link
+  - External Website
+  - Image Descriptions
+  - Chapter Objectives
+  - 练习题
+  - 复习题
+wiki:
+  hang_mode: mandatory
+  hang_divisor: 1
+route_disease_aliases:
+  hypertension:
+  - 高血压
+  - 高血压病
+  - 血压高
+  - 血压升高
+  - 血压偏高
+  diabetes:
+  - Diabetes
+  - 糖尿病
+  - 血糖高
+  - 血糖升高
+  - 血糖偏高
+  - 高血糖
+  - 消渴
+  - 2型糖尿病
+  - 1型糖尿病
+  - 二型糖尿病
+  - 一型糖尿病
+  stroke:
+  - 脑卒中
+  - 脑中风
+  - 中风
+  - 卒中
+  - 脑梗
+  - 脑梗塞
+  - 脑梗死
+  - 脑出血
+  - 脑血管意外
+  - 脑血栓
+  male_infertility:
+  - 男性不育
+  - 男性不孕
+  - 少精
+  - 弱精
+  - 无精
+  - 少弱精
+  - 精子少
+  - 精液少
+  - 精子质量差
+  - 精液质量差
+  erectile_dysfunction:
+  - 勃起功能障碍
+  - 阳痿
+  - 硬不起来
+  - 硬度不够
+  - 硬度差
+  - 勃起困难
+  - 勃不起
+  - 举而不坚
+  - 不能勃起
+  - 勃起障碍
+  prostatic_hyperplasia:
+  - 前列腺增生
+  - 良性前列腺增生
+  - BPH
+  - 前列腺肥大
+  - 良性前列腺肥大
+  premature_ejaculation:
+  - 早泄
+  - 射精快
+  - 射精过快
+  - 同房时间短
+  - 性交时间短
+  - premature ejaculation
+  - 早射
+  - 秒射
+  - 射得快
+  - 一插就射
+  - 刚进去就射
+  - 控制不住射精
+  varicocele:
+  - 精索静脉曲张
+  - 精索静脉曲张症
+  - 阴囊蚯蚓
+  - 阴囊蚯蚓状
+  coronary_artery_disease:
+  - CAD
+  - CHD
+  - coronary heart disease
+  - ischemic heart disease
+  - 冠心病
+  - 冠状动脉粥样硬化性心脏病
+  - 心绞痛
+  - 心肌缺血
+  - 心梗
+  - 心肌梗死
+  - 冠脉狭窄
+  - 冠状动脉粥样硬化
+  copd:
+  - COPD
+  - chronic obstructive pulmonary disease
+  - chronic obstructive lung disease
+  - 慢阻肺
+  - 慢性阻塞性肺病
+  - 慢性阻塞性肺疾病
+  - 老慢支
+  - 肺气肿
+route_hit_aliases:
+  l1_microbiology:
+  - 微生物
+  - 微生物学
+  - 细菌
+  - 病毒
+  - 真菌
+  - 幽门螺杆菌
+  - Helicobacter
+  - microbiology
+  l1_immunology:
+  - 免疫学
+  - 抗体
+  - 抗原
+  - 细胞因子
+  - immunology
+  l1_genetics:
+  - 遗传学
+  - 基因突变
+  - 染色体
+  - genetics
+  l1_histology:
+  - 组织学
+  - 胚胎学
+  - 上皮组织
+  - histology
+  - embryology
+  l1_biostatistics:
+  - 生物统计
+  - 统计学
+  - 置信区间
+  - p值
+  - p-value
+  - biostatistics
+  l1_nutrition:
+  - 营养学
+  - 膳食
+  - 蛋白质
+  - 维生素
+  - nutrition
+wiki_abstract:
+  max_chars: 120
+  child_abstract_max: 20
+  descendant_char_max: 4000
+index:
+  id: v1
+  dense:
+    store: qdrant
+    embedding_slot: embedding
+  sparse:
+    store: sqlite_fts5
+    tokenizer: jieba
+    userdict: vector/lexicon/v1.txt
+    stopword: vector/index/v1/stopwords.txt
+  fusion:
+    method: rrf
+    k: 60
+  archive_pool:
+    dense: false
+    sparse: false
+retrieval:
+  candidate_k: 50
+  sparse_k: 10
+  min_should_match: 2
+  topk: 5
+  rerank:
+    enabled: true
+    workers: 3
+    keep: 3
+    max_doc_chars: 30000
+    instruct: Given a web search query, retrieve relevant passages that answer the query.
+  terms:
+  - corpus/ingest/l3_terminology/icd11/icd11_terms.jsonl
+  - corpus/ingest/l3_terminology/wikidata/wikidata_terms.jsonl
+  - corpus/ingest/l3_terminology/hpo/hpo_terms.jsonl

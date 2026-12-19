@@ -1,0 +1,1 @@
+"""知识下钻与意图路由。只填 retrieve(collections=...)，不复制 N4。"""

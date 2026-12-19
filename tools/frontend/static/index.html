@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>dyMed AI Chatbot</title>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <header class="mast">
+    <div>
+      <h1>dyMed AI Chatbot</h1>
+      <p class="lead">对话框里写这一句。同一主题里，填链开启走个人画像链和医学画像链；填链关闭则不改画像，按原话和诊断锚点召回后直接回答，并把本轮召回收入桶。追问只记入补充窗口，用户确认后才跑。另一主题会换题。</p>
+    </div>
+    <p id="turn-flag" class="turn-flag"></p>
+  </header>
+  <form id="run-form" class="controls">
+    <label class="field-query">这一句
+      <textarea name="query" placeholder="写首轮问题、追问或补充"></textarea>
+    </label>
+    <label>意图
+      <select name="intent">
+        <option value="medical">医学</option>
+        <option value="non_medical">非医学</option>
+      </select>
+    </label>
+    <label>填链
+      <select name="chain">
+        <option value="on">开启</option>
+        <option value="off">关闭，开场后直答</option>
+      </select>
+    </label>
+    <p class="hint">个体档案：下面选了文件就是载入，留在「不载入」则这一轮没有档案。</p>
+    <label>思考强度
+      <select name="reasoning_effort">
+        <option value="low">低</option>
+        <option value="high">高</option>
+        <option value="max">最高</option>
+      </select>
+    </label>
+    <label>思考开关
+      <select name="enable_thinking">
+        <option value="off">关</option>
+        <option value="on">开</option>
+      </select>
+    </label>
+    <label>回答语言
+      <select name="answer_lang">
+        <option value="zh">中文</option>
+        <option value="en">英文</option>
+      </select>
+    </label>
+    <label>个体槽
+      <select name="patient"></select>
+    </label>
+    <div class="actions">
+      <button type="button" data-action="first_full">新主题</button>
+      <button type="button" data-action="followup">追问</button>
+      <button type="button" data-action="confirm">用户确认</button>
+      <button type="button" data-action="new_full">另一主题</button>
+    </div>
+    <label>追踪
+      <select name="trace">
+        <option value="full">full 思维与动作</option>
+        <option value="compact">compact 槽位与总结</option>
+      </select>
+    </label>
+    <label>一句一链
+      <input type="checkbox" name="one_sentence_chain">
+    </label>
+    <label>填槽步长
+      <select name="fill_mode">
+        <option value="comprehensive">综合</option>
+        <option value="detailed">详细</option>
+      </select>
+    </label>
+    <p class="hint field-query">同一主题先点「追问」只记入窗口。点「用户确认」后，填链开启才跑两条画像链；填链关闭则直接回答。一句一链默认关。开关可以在同一主题里来回换。</p>
+    <p id="pending-note" class="hint field-query">补充窗口是空的。</p>
+    <p id="run-status" role="status"></p>
+  </form>
+  <section id="skeleton" class="skeleton" aria-label="会话函数是否已填"></section>
+  <main class="board">
+    <section class="col memory" aria-label="两份记忆">
+      <h2>长期槽</h2>
+      <p id="patient-source" class="hint">选个体槽文件后，档案会先出现在这里。</p>
+      <dl id="patient"></dl>
+      <h2>这次会话</h2>
+      <dl id="session-meta"></dl>
+      <h2>画像三态</h2>
+      <p class="hint">每一槽列出 previous、last、current。空格表示这一态还没有正文。</p>
+      <div id="tri-state"></div>
+      <h2>画像链</h2>
+      <p id="portrait-intent" class="hint">还没有跑画像链。</p>
+      <dl id="portrait-followup"></dl>
+      <h2>会话 query</h2>
+      <div id="previous-echo"></div>
+      <h2>会话日志</h2>
+      <pre id="session-log" class="hint"></pre>
+      <h2>最后一轮模型原文</h2>
+      <pre id="model-raw" class="hint"></pre>
+      <h2>宿主解析</h2>
+      <p class="hint">复写判断点名要重填的槽。compact 只在思考过程里留下槽位、证据和总结。</p>
+      <pre id="host-parse" class="hint"></pre>
+    </section>
+    <section class="col ledger" aria-label="填链顺序">
+      <details id="think-box" class="think-box" open>
+        <summary>思考过程</summary>
+        <p id="think-empty" class="hint">full 会写下思维、动作和工具。compact 只留下槽位、证据和总结。</p>
+        <div id="trace"></div>
+      </details>
+      <h2>画像</h2>
+      <ol id="steps"></ol>
+      <h2>用户可见的收口</h2>
+      <p id="public-answer" class="answer"></p>
+      <h2>内部工作槽</h2>
+      <p id="internal" class="internal"></p>
+    </section>
+    <section class="col books" aria-label="召回">
+      <details class="books-box" open>
+      <summary>召回桶</summary>
+      <div id="bucket"></div>
+      </details>
+      <details class="books-box">
+      <summary>本轮开场召回</summary>
+      <div id="opening"></div>
+      </details>
+      <details class="books-box">
+      <summary>本轮追加召回</summary>
+      <div id="appended"></div>
+      </details>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
