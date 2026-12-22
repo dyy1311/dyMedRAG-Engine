@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 632" width="1080" height="632" role="img" aria-labelledby="arch-title arch-description">
+<title id="arch-title">主 Agent、医学分析链与宿主的调用关系</title>
+<desc id="arch-description">主 Agent 调用医学分析链，接收结果并改写，再交宿主审核。画像链更新会话画像，档案变更链只提出建议。</desc>
+<defs><marker id="arch-end" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="9" refY="6" orient="auto">
+<path d="M0 0 L10 6 L0 12 Z" fill="#567487"/></marker></defs>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+
+<rect x="0" y="0" width="1080" height="632" rx="12" fill="#f1f6f8" stroke="none" stroke-width="1.5"/>
+<text x="24" y="43" font-size="26" font-weight="700" text-anchor="start" fill="#102e45">分步问答的调用关系</text>
+<text x="1056" y="43" font-size="21" font-weight="400" text-anchor="end" fill="#29495e">箭头指向接收方</text>
+<rect x="20" y="67" width="268" height="181" rx="11" fill="white" stroke="#c9dbe2" stroke-width="1.5"/>
+<rect x="20" y="67" width="268" height="52" rx="9" fill="#d6efea" stroke="none" stroke-width="1.5"/>
+<text x="154.0" y="102" font-size="26" font-weight="700" text-anchor="middle" fill="#006d62">医学分析链</text>
+<text x="154.0" y="154" font-size="22" font-weight="700" text-anchor="middle" fill="#006d62">医学子 Agent</text>
+<text x="154.0" y="190" font-size="22" font-weight="400" text-anchor="middle" fill="#29495e">结合画像和检索原文</text>
+<text x="154.0" y="221" font-size="22" font-weight="400" text-anchor="middle" fill="#29495e">返回总结和后续问题</text>
+<rect x="406" y="67" width="268" height="181" rx="11" fill="white" stroke="#c9dbe2" stroke-width="1.5"/>
+<rect x="406" y="67" width="268" height="52" rx="9" fill="#dfecf9" stroke="none" stroke-width="1.5"/>
+<text x="540.0" y="102" font-size="26" font-weight="700" text-anchor="middle" fill="#1d558b">主 Agent</text>
+<text x="540.0" y="154" font-size="22" font-weight="700" text-anchor="middle" fill="#1d558b">任务选择与回答改写</text>
+<text x="540.0" y="190" font-size="22" font-weight="400" text-anchor="middle" fill="#29495e">接收医学分析结果</text>
+<text x="540.0" y="221" font-size="22" font-weight="400" text-anchor="middle" fill="#29495e">组织成面向用户的答稿</text>
+<rect x="792" y="67" width="268" height="181" rx="11" fill="white" stroke="#c9dbe2" stroke-width="1.5"/>
+<rect x="792" y="67" width="268" height="52" rx="9" fill="#e0e9ed" stroke="none" stroke-width="1.5"/>
+<text x="926.0" y="102" font-size="26" font-weight="700" text-anchor="middle" fill="#102e45">Python 宿主</text>
+<text x="926.0" y="154" font-size="22" font-weight="700" text-anchor="middle" fill="#102e45">工具校验与出口审核</text>
+<text x="926.0" y="190" font-size="22" font-weight="400" text-anchor="middle" fill="#29495e">通过后展示回答</text>
+<text x="926.0" y="221" font-size="22" font-weight="400" text-anchor="middle" fill="#29495e">未通过则说明原因</text>
+<text x="347.0" y="114" font-size="23" font-weight="700" text-anchor="middle" fill="#102e45">调用</text>
+<text x="347.0" y="193" font-size="23" font-weight="700" text-anchor="middle" fill="#102e45">回传</text>
+<path d="M405 132 H292" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<path d="M289 208 H402" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<text x="733.0" y="114" font-size="23" font-weight="700" text-anchor="middle" fill="#102e45">送审</text>
+<text x="733.0" y="193" font-size="23" font-weight="700" text-anchor="middle" fill="#102e45">退回</text>
+<path d="M675 132 H788" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<path d="M791 208 H678" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<path d="M112 341 V251" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<path d="M500 341 V287 H230 V251" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<path d="M921 341 V251" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<rect x="55" y="277" width="114" height="32" rx="0" fill="#f1f6f8" stroke="none" stroke-width="1.5"/>
+<text x="112" y="301" font-size="21" font-weight="700" text-anchor="middle" fill="#29495e">会话画像</text>
+<rect x="308" y="270" width="114" height="32" rx="0" fill="#f1f6f8" stroke="none" stroke-width="1.5"/>
+<text x="365" y="294" font-size="21" font-weight="700" text-anchor="middle" fill="#29495e">检索证据</text>
+<rect x="864" y="277" width="114" height="32" rx="0" fill="#f1f6f8" stroke="none" stroke-width="1.5"/>
+<text x="921" y="301" font-size="21" font-weight="700" text-anchor="middle" fill="#29495e">档案提案</text>
+<rect x="20" y="341" width="310" height="189" rx="10" fill="white" stroke="#d0dfe4" stroke-width="1.5"/>
+<rect x="40" y="362" width="6" height="27" rx="2" fill="#006d62" stroke="none" stroke-width="1.5"/>
+<text x="60" y="385" font-size="24" font-weight="700" text-anchor="start" fill="#006d62">画像链（子 Agent）</text>
+<text x="40" y="429" font-size="22" font-weight="400" text-anchor="start" fill="#29495e">依据用户原话和上轮画像</text>
+<text x="40" y="464" font-size="22" font-weight="400" text-anchor="start" fill="#29495e">更新 12 个个人事实字段</text>
+<text x="40" y="499" font-size="22" font-weight="400" text-anchor="start" fill="#29495e">不执行医学检索</text>
+<rect x="346" y="341" width="388" height="189" rx="10" fill="white" stroke="#d0dfe4" stroke-width="1.5"/>
+<rect x="366" y="362" width="6" height="27" rx="2" fill="#1d558b" stroke="none" stroke-width="1.5"/>
+<text x="386" y="385" font-size="24" font-weight="700" text-anchor="start" fill="#1d558b">医学检索工具</text>
+<text x="366" y="429" font-size="22" font-weight="400" text-anchor="start" fill="#29495e">SQLite FTS5 与 Qdrant 混合召回</text>
+<text x="366" y="464" font-size="22" font-weight="400" text-anchor="start" fill="#29495e">保留原文编号、来源和版本</text>
+<text x="366" y="499" font-size="22" font-weight="400" text-anchor="start" fill="#29495e">按需补查药品说明书</text>
+<rect x="750" y="341" width="310" height="189" rx="10" fill="white" stroke="#d0dfe4" stroke-width="1.5"/>
+<rect x="770" y="362" width="6" height="27" rx="2" fill="#8e481d" stroke="none" stroke-width="1.5"/>
+<text x="790" y="385" font-size="24" font-weight="700" text-anchor="start" fill="#8e481d">档案变更链</text>
+<text x="770" y="429" font-size="22" font-weight="400" text-anchor="start" fill="#29495e">对照已有档案和用户原话</text>
+<text x="770" y="464" font-size="22" font-weight="400" text-anchor="start" fill="#29495e">生成提案，等待用户确认</text>
+<text x="770" y="499" font-size="22" font-weight="400" text-anchor="start" fill="#29495e">由宿主执行写入</text>
+<rect x="20" y="550" width="1040" height="62" rx="10" fill="#102e45" stroke="none" stroke-width="1.5"/>
+<text x="540" y="590" font-size="22" font-weight="500" text-anchor="middle" fill="white">直答模式也更新会话画像并检索资料，跳过分步医学分析。两种路径均由宿主审核。</text>
+</g></svg>

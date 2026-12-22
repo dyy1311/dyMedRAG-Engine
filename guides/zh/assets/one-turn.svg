@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 714" width="1080" height="714" role="img" aria-labelledby="turn-title turn-description">
+<title id="turn-title">一轮对话中的医学回答与档案变更</title>
+<desc id="turn-description">主 Agent 调用医学分析链。画像链整理个人事实，医学分析链回传材料，主 Agent 改写后由宿主审核。档案变更另行确认。</desc>
+<defs><marker id="turn-end" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="9" refY="6" orient="auto">
+<path d="M0 0 L10 6 L0 12 Z" fill="#567487"/></marker></defs>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+
+<rect x="0" y="0" width="1080" height="714" rx="12" fill="#f1f6f8" stroke="none" stroke-width="1.5"/>
+<rect x="20" y="18" width="1040" height="82" rx="10" fill="#102e45" stroke="none" stroke-width="1.5"/>
+<text x="43" y="69" font-size="29" font-weight="700" text-anchor="start" fill="white">主 Agent</text>
+<text x="205" y="68" font-size="25" font-weight="400" text-anchor="start" fill="white">识别两项任务，调用医学分析链回答问题，并请求核对档案。</text>
+<path d="M323 100 V130" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#turn-end)"/>
+<path d="M855 100 V130" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#turn-end)"/>
+<text x="42" y="157" font-size="24" font-weight="700" text-anchor="start" fill="#006d62">A   医学问答   /   分步分析</text>
+<text x="680" y="157" font-size="24" font-weight="700" text-anchor="start" fill="#8e481d">B   档案变更   /   用户确认</text>
+<rect x="20" y="180" width="606" height="102" rx="10" fill="white" stroke="#cedfe6" stroke-width="1.5"/>
+<rect x="37" y="197" width="49" height="36" rx="7" fill="#e1f2ef" stroke="none" stroke-width="1.5"/>
+<text x="61.5" y="223" font-size="21" font-weight="700" text-anchor="middle" fill="#006d62">01</text>
+<text x="100" y="223" font-size="25" font-weight="700" text-anchor="start" fill="#006d62">画像链（子 Agent）整理个人事实</text>
+<text x="100" y="259" font-size="22.5" font-weight="400" text-anchor="start" fill="#29495e">提取花粉过敏史，区分询问药物与正在用药。</text>
+<rect x="20" y="314" width="606" height="102" rx="10" fill="white" stroke="#cedfe6" stroke-width="1.5"/>
+<rect x="37" y="331" width="49" height="36" rx="7" fill="#e1f2ef" stroke="none" stroke-width="1.5"/>
+<text x="61.5" y="357" font-size="21" font-weight="700" text-anchor="middle" fill="#006d62">02</text>
+<text x="100" y="357" font-size="25" font-weight="700" text-anchor="start" fill="#006d62">医学分析链（子 Agent）检索与分析</text>
+<text x="100" y="393" font-size="22.5" font-weight="400" text-anchor="start" fill="#29495e">依据画像检索证据，将医学总结返回主 Agent。</text>
+<rect x="20" y="448" width="606" height="102" rx="10" fill="white" stroke="#cedfe6" stroke-width="1.5"/>
+<rect x="37" y="465" width="49" height="36" rx="7" fill="#e5eef9" stroke="none" stroke-width="1.5"/>
+<text x="61.5" y="491" font-size="21" font-weight="700" text-anchor="middle" fill="#1d558b">03</text>
+<text x="100" y="491" font-size="25" font-weight="700" text-anchor="start" fill="#1d558b">主 Agent 改写回答，交宿主审核</text>
+<text x="100" y="527" font-size="22.5" font-weight="400" text-anchor="start" fill="#29495e">根据说明书解释禁忌，注明缺少的依据。</text>
+<rect x="20" y="582" width="606" height="102" rx="10" fill="white" stroke="#cedfe6" stroke-width="1.5"/>
+<rect x="37" y="599" width="49" height="36" rx="7" fill="#e5eef9" stroke="none" stroke-width="1.5"/>
+<text x="61.5" y="625" font-size="21" font-weight="700" text-anchor="middle" fill="#1d558b">04</text>
+<text x="100" y="625" font-size="25" font-weight="700" text-anchor="start" fill="#1d558b">宿主审核后展示</text>
+<text x="100" y="661" font-size="22.5" font-weight="400" text-anchor="start" fill="#29495e">检查引用编号和越界表述，未通过则退回。</text>
+<path d="M323 282 v29" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#turn-end)"/>
+<path d="M323 416 v29" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#turn-end)"/>
+<path d="M323 550 v29" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#turn-end)"/>
+<rect x="654" y="180" width="406" height="146" rx="10" fill="#fffdf9" stroke="#e6d9ce" stroke-width="1.5"/>
+<text x="680" y="223" font-size="25" font-weight="700" text-anchor="start" fill="#8e481d">档案变更链提出修改</text>
+<text x="680" y="265" font-size="23" font-weight="400" text-anchor="start" fill="#29495e">将花粉过敏史与档案对照，</text>
+<text x="680" y="299" font-size="23" font-weight="400" text-anchor="start" fill="#29495e">列出建议更新的项目。</text>
+<rect x="654" y="359" width="406" height="146" rx="10" fill="#fffdf9" stroke="#e6d9ce" stroke-width="1.5"/>
+<text x="680" y="402" font-size="25" font-weight="700" text-anchor="start" fill="#8e481d">用户逐项确认</text>
+<text x="680" y="444" font-size="23" font-weight="400" text-anchor="start" fill="#29495e">可勾选需要保存的变更，</text>
+<text x="680" y="478" font-size="23" font-weight="400" text-anchor="start" fill="#29495e">也可取消本次更新。</text>
+<rect x="654" y="538" width="406" height="146" rx="10" fill="#fffdf9" stroke="#e6d9ce" stroke-width="1.5"/>
+<text x="680" y="581" font-size="25" font-weight="700" text-anchor="start" fill="#8e481d">宿主核验后写入</text>
+<text x="680" y="623" font-size="23" font-weight="400" text-anchor="start" fill="#29495e">核对提案编号，只保存</text>
+<text x="680" y="657" font-size="23" font-weight="400" text-anchor="start" fill="#29495e">用户已确认的项目。</text>
+<path d="M857 326 v30" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#turn-end)"/>
+<path d="M857 505 v30" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#turn-end)"/>
+</g></svg>

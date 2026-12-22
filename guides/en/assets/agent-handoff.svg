@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 632" width="1080" height="632" role="img" aria-labelledby="arch-title arch-description">
+<title id="arch-title">How the main agent, medical chain and host interact</title>
+<desc id="arch-description">The main agent requests a medical summary, rewrites it and submits the draft to the host. The portrait chain updates session facts. Record changes require confirmation.</desc>
+<defs><marker id="arch-end" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="9" refY="6" orient="auto">
+<path d="M0 0 L10 6 L0 12 Z" fill="#567487"/></marker></defs>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+
+<rect x="0" y="0" width="1080" height="632" rx="12" fill="#f1f6f8" stroke="none" stroke-width="1.5"/>
+<text x="24" y="43" font-size="26" font-weight="700" text-anchor="start" fill="#102e45">Stepwise medical answers</text>
+<text x="1056" y="43" font-size="21" font-weight="400" text-anchor="end" fill="#29495e">Arrows point to the recipient</text>
+<rect x="20" y="67" width="268" height="181" rx="11" fill="white" stroke="#c9dbe2" stroke-width="1.5"/>
+<rect x="20" y="67" width="268" height="52" rx="9" fill="#d6efea" stroke="none" stroke-width="1.5"/>
+<text x="154.0" y="102" font-size="26" font-weight="700" text-anchor="middle" fill="#006d62">Medical chain</text>
+<text x="154.0" y="154" font-size="19.5" font-weight="700" text-anchor="middle" fill="#006d62">Medical subagent</text>
+<text x="154.0" y="190" font-size="19.5" font-weight="400" text-anchor="middle" fill="#29495e">Uses facts and sources</text>
+<text x="154.0" y="221" font-size="19.5" font-weight="400" text-anchor="middle" fill="#29495e">Returns a summary</text>
+<rect x="406" y="67" width="268" height="181" rx="11" fill="white" stroke="#c9dbe2" stroke-width="1.5"/>
+<rect x="406" y="67" width="268" height="52" rx="9" fill="#dfecf9" stroke="none" stroke-width="1.5"/>
+<text x="540.0" y="102" font-size="26" font-weight="700" text-anchor="middle" fill="#1d558b">Main agent</text>
+<text x="540.0" y="154" font-size="19.5" font-weight="700" text-anchor="middle" fill="#1d558b">Selects tasks</text>
+<text x="540.0" y="190" font-size="19.5" font-weight="400" text-anchor="middle" fill="#29495e">Rewrites the summary</text>
+<text x="540.0" y="221" font-size="19.5" font-weight="400" text-anchor="middle" fill="#29495e">as a draft for the user</text>
+<rect x="792" y="67" width="268" height="181" rx="11" fill="white" stroke="#c9dbe2" stroke-width="1.5"/>
+<rect x="792" y="67" width="268" height="52" rx="9" fill="#e0e9ed" stroke="none" stroke-width="1.5"/>
+<text x="926.0" y="102" font-size="26" font-weight="700" text-anchor="middle" fill="#102e45">Python host</text>
+<text x="926.0" y="154" font-size="19.5" font-weight="700" text-anchor="middle" fill="#102e45">Checks tools and drafts</text>
+<text x="926.0" y="190" font-size="19.5" font-weight="400" text-anchor="middle" fill="#29495e">Shows approved replies</text>
+<text x="926.0" y="221" font-size="19.5" font-weight="400" text-anchor="middle" fill="#29495e">Explains rejections</text>
+<text x="347.0" y="114" font-size="23" font-weight="700" text-anchor="middle" fill="#102e45">Call</text>
+<text x="347.0" y="193" font-size="23" font-weight="700" text-anchor="middle" fill="#102e45">Result</text>
+<path d="M405 132 H292" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<path d="M289 208 H402" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<text x="733.0" y="114" font-size="23" font-weight="700" text-anchor="middle" fill="#102e45">Draft</text>
+<text x="733.0" y="193" font-size="23" font-weight="700" text-anchor="middle" fill="#102e45">Reject</text>
+<path d="M675 132 H788" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<path d="M791 208 H678" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<path d="M112 341 V251" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<path d="M500 341 V287 H230 V251" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<path d="M921 341 V251" fill="none" stroke="#567487" stroke-width="3" stroke-linejoin="round" marker-end="url(#arch-end)"/>
+<rect x="55" y="277" width="114" height="32" rx="0" fill="#f1f6f8" stroke="none" stroke-width="1.5"/>
+<text x="112" y="301" font-size="21" font-weight="700" text-anchor="middle" fill="#29495e">Portrait</text>
+<rect x="308" y="270" width="114" height="32" rx="0" fill="#f1f6f8" stroke="none" stroke-width="1.5"/>
+<text x="365" y="294" font-size="21" font-weight="700" text-anchor="middle" fill="#29495e">Evidence</text>
+<rect x="864" y="277" width="114" height="32" rx="0" fill="#f1f6f8" stroke="none" stroke-width="1.5"/>
+<text x="921" y="301" font-size="21" font-weight="700" text-anchor="middle" fill="#29495e">Proposal</text>
+<rect x="20" y="341" width="310" height="189" rx="10" fill="white" stroke="#d0dfe4" stroke-width="1.5"/>
+<rect x="40" y="362" width="6" height="27" rx="2" fill="#006d62" stroke="none" stroke-width="1.5"/>
+<text x="60" y="385" font-size="24" font-weight="700" text-anchor="start" fill="#006d62">Portrait subagent</text>
+<text x="40" y="429" font-size="19.5" font-weight="400" text-anchor="start" fill="#29495e">Reads input and prior facts</text>
+<text x="40" y="464" font-size="19.5" font-weight="400" text-anchor="start" fill="#29495e">Updates 12 session fields</text>
+<text x="40" y="499" font-size="19.5" font-weight="400" text-anchor="start" fill="#29495e">Does not retrieve sources</text>
+<rect x="346" y="341" width="388" height="189" rx="10" fill="white" stroke="#d0dfe4" stroke-width="1.5"/>
+<rect x="366" y="362" width="6" height="27" rx="2" fill="#1d558b" stroke="none" stroke-width="1.5"/>
+<text x="386" y="385" font-size="24" font-weight="700" text-anchor="start" fill="#1d558b">Retrieval tools</text>
+<text x="366" y="429" font-size="19.5" font-weight="400" text-anchor="start" fill="#29495e">Combine SQLite FTS5 and Qdrant</text>
+<text x="366" y="464" font-size="19.5" font-weight="400" text-anchor="start" fill="#29495e">Keep IDs, sources and versions</text>
+<text x="366" y="499" font-size="19.5" font-weight="400" text-anchor="start" fill="#29495e">Check drug labels as needed</text>
+<rect x="750" y="341" width="310" height="189" rx="10" fill="white" stroke="#d0dfe4" stroke-width="1.5"/>
+<rect x="770" y="362" width="6" height="27" rx="2" fill="#8e481d" stroke="none" stroke-width="1.5"/>
+<text x="790" y="385" font-size="24" font-weight="700" text-anchor="start" fill="#8e481d">Record change chain</text>
+<text x="770" y="429" font-size="19.5" font-weight="400" text-anchor="start" fill="#29495e">Checks input against records</text>
+<text x="770" y="464" font-size="19.5" font-weight="400" text-anchor="start" fill="#29495e">Proposes edits for approval</text>
+<text x="770" y="499" font-size="19.5" font-weight="400" text-anchor="start" fill="#29495e">The host saves selected edits</text>
+<rect x="20" y="550" width="1040" height="62" rx="10" fill="#102e45" stroke="none" stroke-width="1.5"/>
+<text x="540" y="590" font-size="19.5" font-weight="500" text-anchor="middle" fill="white">Direct answers also update the portrait and retrieve sources. Both paths require host review.</text>
+</g></svg>
